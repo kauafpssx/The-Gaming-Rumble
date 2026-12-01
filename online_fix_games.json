@@ -1,5 +1,5 @@
 {
-    "total": 1914,
+    "total": 1921,
     "downloads": [
         {
             "title": "10 Miles to Safety",
@@ -33495,37 +33495,37 @@
         },
         {
             "title": "BeamNG Drive",
-            "page": 77,
+            "page": 83,
             "url": "https://online-fix.me/games/racing/16506-beamng-drive-po-seti.html",
             "last_update": "2020-11-02T23:42:53+03:00",
             "release_date": "29.05.2015",
-            "update_info": "Обновлено 5 августа 2026, 19:37. Игра обновлена до версии 0.39.2.1.",
-            "update_date": "2026-08-05T19:37:00+03:00",
-            "formatted_update_date": "2026-08-05 19:37:00",
-            "scraped_at": "2026-08-06 20:55:54",
+            "update_info": "Обновлено Сегодня, 04:19. Игра обновлена до версии 0.40.6.0.312033. Добавлен Steam-Fix V2.",
+            "update_date": null,
+            "formatted_update_date": null,
+            "scraped_at": "2026-12-01 05:18:57",
             "steam": {
                 "steam_appid": 284160,
                 "match_score": 100,
                 "match_via": "canon",
-                "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/17f8af1312bc48e6cd90e5fb639d4981682af260/header.jpg?t=1785357623",
-                "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/727b938bf07eaf615baf2d9bb6ffebca1fa8b5d5/capsule_184x69.jpg?t=1785357623",
-                "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/9f530dfcc834c45239ac4a4156147f10a4baef15/page_bg_raw.jpg?t=1785357623",
+                "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/17f8af1312bc48e6cd90e5fb639d4981682af260/header.jpg?t=1792417797",
+                "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/727b938bf07eaf615baf2d9bb6ffebca1fa8b5d5/capsule_184x69.jpg?t=1792417797",
+                "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/9f530dfcc834c45239ac4a4156147f10a4baef15/page_bg_raw.jpg?t=1792417797",
                 "screenshots": [
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/ss_ae4c258e6f13ddf00ee8e72be8bd0b0fc5e67801.1920x1080.jpg?t=1785357623",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/ss_50b8ba7ff80d50af3bd6b1b4e326849555a952a2.1920x1080.jpg?t=1785357623",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/ss_e55bbb37fa7208d720d15e69c23c8d932283b4fe.1920x1080.jpg?t=1785357623",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/ss_ac6c91223f4f12662a9ae7c3a06e2c951a2551f0.1920x1080.jpg?t=1785357623",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/ss_1b129249ad662d242a81a34ee2fdcdcbe064eb32.1920x1080.jpg?t=1785357623",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/ss_9cff66c2f780d440c123c7f6307c3eb72d8aacc0.1920x1080.jpg?t=1785357623",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/ss_fb30bf82ea7220eb8348f4e893b6ce852c1d1d70.1920x1080.jpg?t=1785357623",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/ss_707b21b512dd1fe58e7ea9dcf63af386dd8dc883.1920x1080.jpg?t=1785357623",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/ss_db203ef0e5f31f424839c7d1018f3d725a5f8d92.1920x1080.jpg?t=1785357623",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/ss_cb1441c868e71b36fa4bdb35313274a4687894de.1920x1080.jpg?t=1785357623",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/ss_301f3a78e9b0d32026df499ccd3827ce4a0ea161.1920x1080.jpg?t=1785357623",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/ss_05f195d92421e71e7f0e1ce81420f8a1b6f2ce28.1920x1080.jpg?t=1785357623",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/ss_cef50bccea4a8d67bb1228937f0231d91d32d4af.1920x1080.jpg?t=1785357623",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/ss_4a7ebbd491e3520bd81c4e001a310c56fbb33053.1920x1080.jpg?t=1785357623",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/ss_82d3a9a113b92162377ed60ab0cf208d1ec5bded.1920x1080.jpg?t=1785357623"
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/ss_ae4c258e6f13ddf00ee8e72be8bd0b0fc5e67801.1920x1080.jpg?t=1792417797",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/ss_50b8ba7ff80d50af3bd6b1b4e326849555a952a2.1920x1080.jpg?t=1792417797",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/ss_e55bbb37fa7208d720d15e69c23c8d932283b4fe.1920x1080.jpg?t=1792417797",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/ss_ac6c91223f4f12662a9ae7c3a06e2c951a2551f0.1920x1080.jpg?t=1792417797",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/ss_1b129249ad662d242a81a34ee2fdcdcbe064eb32.1920x1080.jpg?t=1792417797",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/ss_9cff66c2f780d440c123c7f6307c3eb72d8aacc0.1920x1080.jpg?t=1792417797",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/ss_fb30bf82ea7220eb8348f4e893b6ce852c1d1d70.1920x1080.jpg?t=1792417797",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/ss_707b21b512dd1fe58e7ea9dcf63af386dd8dc883.1920x1080.jpg?t=1792417797",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/ss_db203ef0e5f31f424839c7d1018f3d725a5f8d92.1920x1080.jpg?t=1792417797",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/ss_cb1441c868e71b36fa4bdb35313274a4687894de.1920x1080.jpg?t=1792417797",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/ss_301f3a78e9b0d32026df499ccd3827ce4a0ea161.1920x1080.jpg?t=1792417797",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/ss_05f195d92421e71e7f0e1ce81420f8a1b6f2ce28.1920x1080.jpg?t=1792417797",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/ss_cef50bccea4a8d67bb1228937f0231d91d32d4af.1920x1080.jpg?t=1792417797",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/ss_4a7ebbd491e3520bd81c4e001a310c56fbb33053.1920x1080.jpg?t=1792417797",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/ss_82d3a9a113b92162377ed60ab0cf208d1ec5bded.1920x1080.jpg?t=1792417797"
                 ],
                 "movies": [
                     {
@@ -33662,6 +33662,22 @@
                         "description": "Um jogador"
                     },
                     {
+                        "id": 1,
+                        "description": "Multijogador"
+                    },
+                    {
+                        "id": 9,
+                        "description": "Co-op"
+                    },
+                    {
+                        "id": 39,
+                        "description": "Co-op, ecrã partilhado/dividido"
+                    },
+                    {
+                        "id": 24,
+                        "description": "Ecrã partilhado/dividido"
+                    },
+                    {
                         "id": 22,
                         "description": "Proezas Steam"
                     },
@@ -33730,6 +33746,10 @@
                         "description": "Remote Play Together"
                     },
                     {
+                        "id": 61,
+                        "description": "HDR disponível"
+                    },
+                    {
                         "id": 62,
                         "description": "Partilha de Biblioteca"
                     }
@@ -33750,167 +33770,141 @@
                 ]
             },
             "hoster_links": {
-                "FileDitch": [
-                    {
-                        "file_name": "BeamNGDrive_Fix_Repair_Steam_Generic.rar",
-                        "direct_link": "https://fileditchfiles.st/alpha23/2af5ed58c0688e1c193f/BeamNGDrive_Fix_Repair_Steam_Generic.rar"
-                    },
-                    {
-                        "file_name": "BeamNG.drive.v0.39.2.1-OFME.part01.rar",
-                        "direct_link": "https://fileditchfiles.st/alpha23/04e89a999e69f56aebd1/BeamNG.drive.v0.39.2.1-OFME.part01.rar"
-                    },
-                    {
-                        "file_name": "BeamNG.drive.v0.39.2.1-OFME.part02.rar",
-                        "direct_link": "https://fileditchfiles.st/alpha23/15333cee0d1b255e6ad2/BeamNG.drive.v0.39.2.1-OFME.part02.rar"
-                    },
-                    {
-                        "file_name": "BeamNG.drive.v0.39.2.1-OFME.part03.rar",
-                        "direct_link": "https://fileditchfiles.st/alpha23/aef4652bc1038d80b839/BeamNG.drive.v0.39.2.1-OFME.part03.rar"
-                    },
-                    {
-                        "file_name": "BeamNG.drive.v0.39.2.1-OFME.part04.rar",
-                        "direct_link": "https://fileditchfiles.st/alpha23/b57275d4549d85fad90e/BeamNG.drive.v0.39.2.1-OFME.part04.rar"
-                    },
-                    {
-                        "file_name": "BeamNG.drive.v0.39.2.1-OFME.part05.rar",
-                        "direct_link": "https://fileditchfiles.st/alpha23/45df84c0c71d9f25b46a/BeamNG.drive.v0.39.2.1-OFME.part05.rar"
-                    }
-                ],
                 "FileKeeper": [
                     {
-                        "file_name": "BeamNGDrive_Fix_Repair_Steam_Generic.rar",
-                        "direct_link": "https://filekeeper.net/ktj1wkgdh1ce"
+                        "file_name": "BeamNGDrive_Fix_Repair_Steam_V2_Generic.rar",
+                        "direct_link": "https://filekeeper.net/hseqx1sn60xs"
                     },
                     {
-                        "file_name": "BeamNG.drive.v0.39.2.1-OFME.part01.rar",
-                        "direct_link": "https://filekeeper.net/ln76om037hc7"
+                        "file_name": "BeamNG.drive.v0.40.6.0.312033-OFME.part01.rar",
+                        "direct_link": "https://filekeeper.net/hmvg6l3s74ri"
                     },
                     {
-                        "file_name": "BeamNG.drive.v0.39.2.1-OFME.part02.rar",
-                        "direct_link": "https://filekeeper.net/uto8kglpnras"
+                        "file_name": "BeamNG.drive.v0.40.6.0.312033-OFME.part02.rar",
+                        "direct_link": "https://filekeeper.net/0n8hz4s8cmy9"
                     },
                     {
-                        "file_name": "BeamNG.drive.v0.39.2.1-OFME.part03.rar",
-                        "direct_link": "https://filekeeper.net/vzbe17pfesyc"
+                        "file_name": "BeamNG.drive.v0.40.6.0.312033-OFME.part03.rar",
+                        "direct_link": "https://filekeeper.net/kz8syns3bf9g"
                     },
                     {
-                        "file_name": "BeamNG.drive.v0.39.2.1-OFME.part04.rar",
-                        "direct_link": "https://filekeeper.net/k0b7vp040lo8"
+                        "file_name": "BeamNG.drive.v0.40.6.0.312033-OFME.part04.rar",
+                        "direct_link": "https://filekeeper.net/pgkfvpige18s"
                     },
                     {
-                        "file_name": "BeamNG.drive.v0.39.2.1-OFME.part05.rar",
-                        "direct_link": "https://filekeeper.net/njui1027uzcp"
+                        "file_name": "BeamNG.drive.v0.40.6.0.312033-OFME.part05.rar",
+                        "direct_link": "https://filekeeper.net/ztv0k0l404cn"
                     }
                 ],
                 "Pixeldrain": [
                     {
-                        "file_name": "BeamNGDrive_Fix_Repair_Steam_Generic.rar",
-                        "direct_link": "https://pixeldrain.com/u/sSmPoFyF"
+                        "file_name": "BeamNGDrive_Fix_Repair_Steam_V2_Generic.rar",
+                        "direct_link": "https://pixeldrain.com/u/4drcUmxn"
                     },
                     {
-                        "file_name": "BeamNG.drive.v0.39.2.1-OFME.part01.rar",
-                        "direct_link": "https://pixeldrain.com/u/suMBbLnA"
+                        "file_name": "BeamNG.drive.v0.40.6.0.312033-OFME.part01.rar",
+                        "direct_link": "https://pixeldrain.com/u/bFvPF4cR"
                     },
                     {
-                        "file_name": "BeamNG.drive.v0.39.2.1-OFME.part02.rar",
-                        "direct_link": "https://pixeldrain.com/u/xY89Tz9w"
+                        "file_name": "BeamNG.drive.v0.40.6.0.312033-OFME.part02.rar",
+                        "direct_link": "https://pixeldrain.com/u/MZafgZAx"
                     },
                     {
-                        "file_name": "BeamNG.drive.v0.39.2.1-OFME.part03.rar",
-                        "direct_link": "https://pixeldrain.com/u/eQqKhNQy"
+                        "file_name": "BeamNG.drive.v0.40.6.0.312033-OFME.part03.rar",
+                        "direct_link": "https://pixeldrain.com/u/AMykXReW"
                     },
                     {
-                        "file_name": "BeamNG.drive.v0.39.2.1-OFME.part04.rar",
-                        "direct_link": "https://pixeldrain.com/u/6eXZzTiZ"
+                        "file_name": "BeamNG.drive.v0.40.6.0.312033-OFME.part04.rar",
+                        "direct_link": "https://pixeldrain.com/u/n8epbHSu"
                     },
                     {
-                        "file_name": "BeamNG.drive.v0.39.2.1-OFME.part05.rar",
-                        "direct_link": "https://pixeldrain.com/u/KAC7Qojb"
+                        "file_name": "BeamNG.drive.v0.40.6.0.312033-OFME.part05.rar",
+                        "direct_link": "https://pixeldrain.com/u/nhweFkCe"
                     }
                 ],
                 "Gofile": [
                     {
-                        "file_name": "BeamNGDrive_Fix_Repair_Steam_Generic.rar",
-                        "direct_link": "https://gofile.io/d/gpRDWd"
+                        "file_name": "BeamNGDrive_Fix_Repair_Steam_V2_Generic.rar",
+                        "direct_link": "https://gofile.io/d/uqAS7Z4Y"
                     },
                     {
-                        "file_name": "BeamNG.drive.v0.39.2.1-OFME.part01.rar",
-                        "direct_link": "https://gofile.io/d/ZM1Nim"
+                        "file_name": "BeamNG.drive.v0.40.6.0.312033-OFME.part01.rar",
+                        "direct_link": "https://gofile.io/d/Y9sgakx3"
                     },
                     {
-                        "file_name": "BeamNG.drive.v0.39.2.1-OFME.part02.rar",
-                        "direct_link": "https://gofile.io/d/opVLSR"
+                        "file_name": "BeamNG.drive.v0.40.6.0.312033-OFME.part02.rar",
+                        "direct_link": "https://gofile.io/d/7y3wn2V7"
                     },
                     {
-                        "file_name": "BeamNG.drive.v0.39.2.1-OFME.part03.rar",
-                        "direct_link": "https://gofile.io/d/3GVbNh"
+                        "file_name": "BeamNG.drive.v0.40.6.0.312033-OFME.part03.rar",
+                        "direct_link": "https://gofile.io/d/byW4dnAx"
                     },
                     {
-                        "file_name": "BeamNG.drive.v0.39.2.1-OFME.part04.rar",
-                        "direct_link": "https://gofile.io/d/NTAZF9"
+                        "file_name": "BeamNG.drive.v0.40.6.0.312033-OFME.part04.rar",
+                        "direct_link": "https://gofile.io/d/eqDGODbR"
                     },
                     {
-                        "file_name": "BeamNG.drive.v0.39.2.1-OFME.part05.rar",
-                        "direct_link": "https://gofile.io/d/wOPAZM"
+                        "file_name": "BeamNG.drive.v0.40.6.0.312033-OFME.part05.rar",
+                        "direct_link": "https://gofile.io/d/fsYakhVp"
                     }
                 ],
                 "VikingFile": [
                     {
-                        "file_name": "BeamNGDrive_Fix_Repair_Steam_Generic.rar",
-                        "direct_link": "https://vikingfile.com/f/6w8qMbmviL"
+                        "file_name": "BeamNGDrive_Fix_Repair_Steam_V2_Generic.rar",
+                        "direct_link": "https://vikingfile.com/f/QTWBngDNZY"
                     },
                     {
-                        "file_name": "BeamNG.drive.v0.39.2.1-OFME.part01.rar",
-                        "direct_link": "https://vikingfile.com/f/HWwsWkG6GP"
+                        "file_name": "BeamNG.drive.v0.40.6.0.312033-OFME.part01.rar",
+                        "direct_link": "https://vikingfile.com/f/sLy5GMiWEq"
                     },
                     {
-                        "file_name": "BeamNG.drive.v0.39.2.1-OFME.part02.rar",
-                        "direct_link": "https://vikingfile.com/f/l6YZJeS25Q"
+                        "file_name": "BeamNG.drive.v0.40.6.0.312033-OFME.part02.rar",
+                        "direct_link": "https://vikingfile.com/f/mWNGyPPbuE"
                     },
                     {
-                        "file_name": "BeamNG.drive.v0.39.2.1-OFME.part03.rar",
-                        "direct_link": "https://vikingfile.com/f/3o4xQMvGbm"
+                        "file_name": "BeamNG.drive.v0.40.6.0.312033-OFME.part03.rar",
+                        "direct_link": "https://vikingfile.com/f/9cUC4EvZ4u"
                     },
                     {
-                        "file_name": "BeamNG.drive.v0.39.2.1-OFME.part04.rar",
-                        "direct_link": "https://vikingfile.com/f/WKW9nB7fv1"
+                        "file_name": "BeamNG.drive.v0.40.6.0.312033-OFME.part04.rar",
+                        "direct_link": "https://vikingfile.com/f/tGMxsBXqt5"
                     },
                     {
-                        "file_name": "BeamNG.drive.v0.39.2.1-OFME.part05.rar",
-                        "direct_link": "https://vikingfile.com/f/WqU5JwC9Kq"
+                        "file_name": "BeamNG.drive.v0.40.6.0.312033-OFME.part05.rar",
+                        "direct_link": "https://vikingfile.com/f/KGwuFqzNWM"
                     }
                 ]
             },
-            "unique_hash": "ea95327c52832b5ef4486703521ebcf178e7691f",
-            "fileSize": "20.91 GB",
-            "magnet": "magnet:?xt=urn:btih:ea95327c52832b5ef4486703521ebcf178e7691f&dn=BeamNG%20Drive&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337",
-            "torrent_file": "https://raw.githubusercontent.com/kauafpssx/The-Gaming-Rumble/games/torrents/batch_77/BeamNG.drive.v0.39.2.1-OFME.torrent",
-            "created_at": "2026-08-05 13:13:10",
+            "unique_hash": "48cda25056b8d3be9eb2d804580b0ff01cc19b2a",
+            "fileSize": "21.62 GB",
+            "magnet": "magnet:?xt=urn:btih:48cda25056b8d3be9eb2d804580b0ff01cc19b2a&dn=BeamNG%20Drive&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337",
+            "torrent_file": "https://raw.githubusercontent.com/kauafpssx/The-Gaming-Rumble/games/torrents/batch_83/BeamNG.drive.v0.40.6.0.312033-OFME.torrent",
+            "created_at": "2026-11-30 21:50:16",
             "webdav_updated_at": "Unknown",
             "files": [
                 {
-                    "name": "BeamNG.drive.v0.39.2.1-OFME.part01.rar",
+                    "name": "BeamNG.drive.v0.40.6.0.312033-OFME.part01.rar",
                     "size": "5.00 GB"
                 },
                 {
-                    "name": "BeamNG.drive.v0.39.2.1-OFME.part02.rar",
+                    "name": "BeamNG.drive.v0.40.6.0.312033-OFME.part02.rar",
                     "size": "5.00 GB"
                 },
                 {
-                    "name": "BeamNG.drive.v0.39.2.1-OFME.part03.rar",
+                    "name": "BeamNG.drive.v0.40.6.0.312033-OFME.part03.rar",
                     "size": "5.00 GB"
                 },
                 {
-                    "name": "BeamNG.drive.v0.39.2.1-OFME.part04.rar",
+                    "name": "BeamNG.drive.v0.40.6.0.312033-OFME.part04.rar",
                     "size": "5.00 GB"
                 },
                 {
-                    "name": "BeamNG.drive.v0.39.2.1-OFME.part05.rar",
-                    "size": "922.01 MB"
+                    "name": "BeamNG.drive.v0.40.6.0.312033-OFME.part05.rar",
+                    "size": "1.61 GB"
                 },
                 {
-                    "name": "Fix Repair/BeamNGDrive_Fix_Repair_Steam_Generic.rar",
-                    "size": "13.18 MB"
+                    "name": "Fix Repair/BeamNGDrive_Fix_Repair_Steam_V2_Generic.rar",
+                    "size": "13.46 MB"
                 }
             ],
             "comment": ""
@@ -46768,6 +46762,243 @@
                 {
                     "name": "Fix Repair/Breakwaters_Fix_Repair_Steam_Generic.rar",
                     "size": "4.12 MB"
+                }
+            ],
+            "comment": ""
+        },
+        {
+            "title": "Brick By Brick Tidy Up The Small Town!",
+            "page": 1,
+            "url": "https://online-fix.me/games/puzzles/18308-brick-by-brick-tidy-up-the-small-town-po-seti.html",
+            "last_update": "2026-12-01T04:21:30+03:00",
+            "release_date": "15.10.2026",
+            "update_info": "",
+            "update_date": null,
+            "formatted_update_date": null,
+            "scraped_at": "2026-12-01 05:17:02",
+            "steam": {
+                "steam_appid": 5228920,
+                "match_score": 100,
+                "match_via": "canon",
+                "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5228920/8c57f18ab6a1940b328584fe5556f4c87839e1a0/header.jpg?t=1795935218",
+                "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5228920/999d76679b85624ff8d765b9f3e748073e3ee394/capsule_184x69.jpg?t=1795935218",
+                "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5228920/57c5ae6649c41afa5e442e63a40340e4afc9b21c/page_bg_raw.jpg?t=1795935218",
+                "screenshots": [
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5228920/647170e6eba8aa058034468d13a344736e4b262e/ss_647170e6eba8aa058034468d13a344736e4b262e.1920x1080.jpg?t=1795935218",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5228920/671e01b19c508b66209bb892bea0d05701c786ec/ss_671e01b19c508b66209bb892bea0d05701c786ec.1920x1080.jpg?t=1795935218",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5228920/10caf68824bb83de79b1283b260ea73a5fb6889f/ss_10caf68824bb83de79b1283b260ea73a5fb6889f.1920x1080.jpg?t=1795935218",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5228920/223fa2f52a70e721f0d724025abd18e67366d90f/ss_223fa2f52a70e721f0d724025abd18e67366d90f.1920x1080.jpg?t=1795935218",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5228920/20c4e69dc5218f510770a89b441a789e810eb431/ss_20c4e69dc5218f510770a89b441a789e810eb431.1920x1080.jpg?t=1795935218",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5228920/5e4d0c73a9d6229dab0f3643f14e81348001b355/ss_5e4d0c73a9d6229dab0f3643f14e81348001b355.1920x1080.jpg?t=1795935218",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5228920/ae0f6763e8edbfcf64bb245e344ffcea1c388d54/ss_ae0f6763e8edbfcf64bb245e344ffcea1c388d54.1920x1080.jpg?t=1795935218",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5228920/75bf2a8c11a78f20e2596369447ed7f479a6112e/ss_75bf2a8c11a78f20e2596369447ed7f479a6112e.1920x1080.jpg?t=1795935218",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5228920/c0da1f03bf15b5b01162a4a76674b96df7697514/ss_c0da1f03bf15b5b01162a4a76674b96df7697514.1920x1080.jpg?t=1795935218",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5228920/142f7c4e942a6bb4a1be08597078e33112b60864/ss_142f7c4e942a6bb4a1be08597078e33112b60864.1920x1080.jpg?t=1795935218"
+                ],
+                "movies": [
+                    {
+                        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257435127/a8ee148cde36106fc4fae19e8f8fb6ff5d0fd887/movie_600x337.jpg?t=1790941238",
+                        "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/5228920/1054155942/be4ae0d01835a849bd0f9ca934982f845926324a/1790939903/dash_h264.mpd?t=1790941238",
+                        "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/5228920/1054155942/be4ae0d01835a849bd0f9ca934982f845926324a/1790939903/hls_264_master.m3u8?t=1790941238"
+                    }
+                ],
+                "achievements_total": 16,
+                "achievements_highlighted": [
+                    {
+                        "icon": "3fa67c35d7ddb9069b321104f11ab439b817f0f4.jpg",
+                        "localized_name": "First Brick",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "First Brick",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5228920/3fa67c35d7ddb9069b321104f11ab439b817f0f4.jpg"
+                    },
+                    {
+                        "icon": "d012382cc6dac28868c7684146525eac11e9969b.jpg",
+                        "localized_name": "Solid Start",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Solid Start",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5228920/d012382cc6dac28868c7684146525eac11e9969b.jpg"
+                    },
+                    {
+                        "icon": "3d0e865a0597105ba958526c4275be7573a304c2.jpg",
+                        "localized_name": "A Thousand Bricks",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "A Thousand Bricks",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5228920/3d0e865a0597105ba958526c4275be7573a304c2.jpg"
+                    },
+                    {
+                        "icon": "6c2236341ace9292916a93c866b2564eebd5387f.jpg",
+                        "localized_name": "Our First Building",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Our First Building",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5228920/6c2236341ace9292916a93c866b2564eebd5387f.jpg"
+                    },
+                    {
+                        "icon": "640f4e87514b27bc6f6359a4cf5275fba2a268cb.jpg",
+                        "localized_name": "The Whole Town",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "The Whole Town",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5228920/640f4e87514b27bc6f6359a4cf5275fba2a268cb.jpg"
+                    },
+                    {
+                        "icon": "3bbc12dc77cd904a51dee77fb1d21de254ac35c4.jpg",
+                        "localized_name": "First Step",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "First Step",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5228920/3bbc12dc77cd904a51dee77fb1d21de254ac35c4.jpg"
+                    },
+                    {
+                        "icon": "7b63bf08211f9a0d81f9c866cca5a8ed71e3e2eb.jpg",
+                        "localized_name": "Getting the Hang of It",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Getting the Hang of It",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5228920/7b63bf08211f9a0d81f9c866cca5a8ed71e3e2eb.jpg"
+                    },
+                    {
+                        "icon": "b68dcf14237760ac772c173bc362d6f570746d07.jpg",
+                        "localized_name": "Master Builders",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Master Builders",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5228920/b68dcf14237760ac772c173bc362d6f570746d07.jpg"
+                    },
+                    {
+                        "icon": "feaac97c2c829772cfa009c999356b1e0004fc74.jpg",
+                        "localized_name": "I'll Carry It",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "I'll Carry It",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5228920/feaac97c2c829772cfa009c999356b1e0004fc74.jpg"
+                    },
+                    {
+                        "icon": "43982dd58b85e7277cf1b2d53e98310bd9428615.jpg",
+                        "localized_name": "Reaching New Heights",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Reaching New Heights",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5228920/43982dd58b85e7277cf1b2d53e98310bd9428615.jpg"
+                    }
+                ],
+                "ratings": {
+                    "pegi": null,
+                    "esrb": null
+                },
+                "release_date_steam": "15 out. 2026",
+                "short_description": "Brick By Brick é um relaxante jogo de arrumação, a solo ou em coop para até 5 jogadores. Recolhe, separa e coloca 18 490 tijolos para reconstruir uma vila encantadora. Desbloqueia habilidades úteis e vê os montes de tijolos tornarem-se edifícios. Um tijolo de cada vez!",
+                "short_description_native": "Brick By Brick é um relaxante jogo de arrumação, a solo ou em coop para até 5 jogadores. Recolhe, separa e coloca 18 490 tijolos para reconstruir uma vila encantadora. Desbloqueia habilidades úteis e vê os montes de tijolos tornarem-se edifícios. Um tijolo de cada vez!",
+                "price_brl": "R$ 18,59",
+                "is_free": false,
+                "pc_requirements": {
+                    "minimum": "Mínimos:\n\nSistema Operativo: Windows 10 de 64 bits\n\nProcessador:  Intel Core i7-4790k / AMD Ryzen 5 1500X\n\nMemória: 8 GB de RAM\n\nPlaca gráfica: NVIDIA GeForce GTX 980 Ti 6GB / AMD Radeon RX 6500XT\n\nDirectX: Versão 11\n\nEspaço no disco: Requer 2 GB de espaço livre",
+                    "recommended": "Recomendados:\n\nSistema Operativo: 64-bit Windows 11\n\nProcessador: Intel Core i7-8700 / AMD Ryzen 5 3600\n\nMemória: 16 GB de RAM\n\nPlaca gráfica: NVIDIA GeForce GTX 1080 / AMD Radeon RX 5700 XT\n\nDirectX: Versão 11\n\nEspaço no disco: Requer 2 GB de espaço livre"
+                },
+                "controller_support": "full",
+                "categories": [
+                    {
+                        "id": 2,
+                        "description": "Um jogador"
+                    },
+                    {
+                        "id": 1,
+                        "description": "Multijogador"
+                    },
+                    {
+                        "id": 9,
+                        "description": "Co-op"
+                    },
+                    {
+                        "id": 38,
+                        "description": "Co-op online"
+                    },
+                    {
+                        "id": 22,
+                        "description": "Proezas Steam"
+                    },
+                    {
+                        "id": 28,
+                        "description": "Compatibilidade total com comando"
+                    },
+                    {
+                        "id": 68,
+                        "description": "Controlos de volume independentes"
+                    },
+                    {
+                        "id": 80,
+                        "description": "#category_playable_at_your_own_pace"
+                    },
+                    {
+                        "id": 74,
+                        "description": "Jogável sem necessitar de ações rápidas ou precisas"
+                    },
+                    {
+                        "id": 57,
+                        "description": "Compatibilidade com DualSense"
+                    },
+                    {
+                        "id": 58,
+                        "description": "Compatibilidade com DualSense"
+                    },
+                    {
+                        "id": 79,
+                        "description": "Guardar progresso a qualquer momento"
+                    },
+                    {
+                        "id": 59,
+                        "description": "Compatibilidade com Steam Input"
+                    },
+                    {
+                        "id": 69,
+                        "description": "Som estéreo"
+                    },
+                    {
+                        "id": 23,
+                        "description": "Steam Cloud"
+                    },
+                    {
+                        "id": 25,
+                        "description": "Tabelas de liderança do Steam"
+                    },
+                    {
+                        "id": 62,
+                        "description": "Partilha de Biblioteca"
+                    }
+                ],
+                "genres": [
+                    {
+                        "id": "4",
+                        "description": "Casual"
+                    },
+                    {
+                        "id": "23",
+                        "description": "Indie"
+                    },
+                    {
+                        "id": "28",
+                        "description": "Simulação"
+                    }
+                ]
+            },
+            "hoster_links": null,
+            "unique_hash": "13dbed8f2aa3512d70c9e01ea95de5331f724759",
+            "fileSize": "1.90 GB",
+            "magnet": "magnet:?xt=urn:btih:13dbed8f2aa3512d70c9e01ea95de5331f724759&dn=Brick%20by%20Brick%20Tidy%20Up%20the%20Small%20Town%21&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337",
+            "torrent_file": "https://raw.githubusercontent.com/kauafpssx/The-Gaming-Rumble/games/torrents/batch_1/Brick.by.Brick.Tidy.Up.the.Small.Town%21.v1.7.1-OFME.torrent",
+            "created_at": "2026-11-30 21:49:26",
+            "webdav_updated_at": "Unknown",
+            "files": [
+                {
+                    "name": "Brick.by.Brick.Tidy.Up.the.Small.Town!.v1.7.1-OFME.rar",
+                    "size": "1.89 GB"
+                },
+                {
+                    "name": "Fix Repair/BrickbyBrickTidyUptheSmallTown_Fix_Repair_Steam_Generic.rar",
+                    "size": "10.74 MB"
                 }
             ],
             "comment": ""
@@ -71188,7 +71419,7 @@
             "update_info": "",
             "update_date": null,
             "formatted_update_date": null,
-            "scraped_at": "2026-11-29 20:39:51",
+            "scraped_at": "2026-12-01 05:19:13",
             "steam": {
                 "steam_appid": 293780,
                 "match_score": 100,
@@ -164869,6 +165100,210 @@
             "comment": ""
         },
         {
+            "title": "Grand Theft Timeline",
+            "page": 1,
+            "url": "https://online-fix.me/games/adventures/18309-grand-theft-timeline-po-seti.html",
+            "last_update": "2026-12-01T04:21:31+03:00",
+            "release_date": "19.11.2026",
+            "update_info": "",
+            "update_date": null,
+            "formatted_update_date": null,
+            "scraped_at": "2026-12-01 05:17:02",
+            "steam": {
+                "steam_appid": 4928450,
+                "match_score": 100,
+                "match_via": "canon",
+                "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4928450/9856eb60fb023ea4c10ed38270e8fbd0159522ed/header.jpg?t=1795111188",
+                "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4928450/2c4c1e67ef1544f3027b86c04837ed55ba5c0a29/capsule_184x69.jpg?t=1795111188",
+                "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/4928450?t=1795111188",
+                "screenshots": [
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4928450/c871084e7e243c97ee8f0213c33efcf3c1276734/ss_c871084e7e243c97ee8f0213c33efcf3c1276734.1920x1080.jpg?t=1795111188",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4928450/484c14f26f9c394132c4afe6f975aa949f87266e/ss_484c14f26f9c394132c4afe6f975aa949f87266e.1920x1080.jpg?t=1795111188",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4928450/a121f0c9e3374e07f56d4758393b9d6180d41c6d/ss_a121f0c9e3374e07f56d4758393b9d6180d41c6d.1920x1080.jpg?t=1795111188",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4928450/97a560d96c8931b68be888ac8d282d19f446ff50/ss_97a560d96c8931b68be888ac8d282d19f446ff50.1920x1080.jpg?t=1795111188",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4928450/242fb26ee9febbc53b9582bb68e01365e892eb60/ss_242fb26ee9febbc53b9582bb68e01365e892eb60.1920x1080.jpg?t=1795111188",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4928450/26bbd22ad658d03e6dd4b4c1f613600daeff1424/ss_26bbd22ad658d03e6dd4b4c1f613600daeff1424.1920x1080.jpg?t=1795111188",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4928450/9b383b5c91823e6337025256b3db44a3076669cb/ss_9b383b5c91823e6337025256b3db44a3076669cb.1920x1080.jpg?t=1795111188",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4928450/fd5f4e4d26ef3dda93975f06885513d60ad529c3/ss_fd5f4e4d26ef3dda93975f06885513d60ad529c3.1920x1080.jpg?t=1795111188",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4928450/1542f896e991f148b6b62003d937569a52b03aff/ss_1542f896e991f148b6b62003d937569a52b03aff.1920x1080.jpg?t=1795111188",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4928450/0f6965a0b14f310f20cb46a30d67b9faa2b6d537/ss_0f6965a0b14f310f20cb46a30d67b9faa2b6d537.1920x1080.jpg?t=1795111188",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4928450/872dac85fabb70333eabc3b80705244e2b54797b/ss_872dac85fabb70333eabc3b80705244e2b54797b.1920x1080.jpg?t=1795111188",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4928450/48c7af31bbf53ee6e1174876b3a0ac1aa1432eaa/ss_48c7af31bbf53ee6e1174876b3a0ac1aa1432eaa.1920x1080.jpg?t=1795111188",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4928450/7339c2afc5e879f2bf0a9771f6a9f4d06df5cae1/ss_7339c2afc5e879f2bf0a9771f6a9f4d06df5cae1.1920x1080.jpg?t=1795111188",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4928450/e1861d3ee286cffb79b72772959ac5160cfac050/ss_e1861d3ee286cffb79b72772959ac5160cfac050.1920x1080.jpg?t=1795111188",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4928450/2f63cc71dddca3f597b5f6f6391d487715daddc4/ss_2f63cc71dddca3f597b5f6f6391d487715daddc4.1920x1080.jpg?t=1795111188",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4928450/0092c23f798ff37a78806915828ea11f97de65b6/ss_0092c23f798ff37a78806915828ea11f97de65b6.1920x1080.jpg?t=1795111188",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4928450/eb81e57ba18f8666b90014dcc7712fceb4a4faef/ss_eb81e57ba18f8666b90014dcc7712fceb4a4faef.1920x1080.jpg?t=1795111188",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4928450/a30a17fd705d01da5d690090193b02fa250956e5/ss_a30a17fd705d01da5d690090193b02fa250956e5.1920x1080.jpg?t=1795111188",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4928450/92b5eb6c5cc886595f8c1251466da47f91309900/ss_92b5eb6c5cc886595f8c1251466da47f91309900.1920x1080.jpg?t=1795111188",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4928450/fed11089b1d77cadbae82fcee99d1857ddb46d3e/ss_fed11089b1d77cadbae82fcee99d1857ddb46d3e.1920x1080.jpg?t=1795111188",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4928450/0233122e4c45d5113ed17b3dc23b97bd78c1e7a9/ss_0233122e4c45d5113ed17b3dc23b97bd78c1e7a9.1920x1080.jpg?t=1795111188",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4928450/ab5711a9f30a83d7b23739db0eb2ce6fb4b19502/ss_ab5711a9f30a83d7b23739db0eb2ce6fb4b19502.1920x1080.jpg?t=1795111188",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4928450/cbc0ec8269684a37fd2b39edefcfc07bfe8fe77b/ss_cbc0ec8269684a37fd2b39edefcfc07bfe8fe77b.1920x1080.jpg?t=1795111188",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4928450/046f29d8ecede59221014f15aaa618b3adc1a00c/ss_046f29d8ecede59221014f15aaa618b3adc1a00c.1920x1080.jpg?t=1795111188",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4928450/d8d37352fecbf9fb8396a3dacbe12c81bea3489c/ss_d8d37352fecbf9fb8396a3dacbe12c81bea3489c.1920x1080.jpg?t=1795111188",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4928450/71aab87daeb393bcdc2ea4fef31e560f733200e9/ss_71aab87daeb393bcdc2ea4fef31e560f733200e9.1920x1080.jpg?t=1795111188",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4928450/b141595833984d40aab82bcd93da4c7add6a789a/ss_b141595833984d40aab82bcd93da4c7add6a789a.1920x1080.jpg?t=1795111188",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4928450/9224af91702800fe51904f718c5778bf85a852d7/ss_9224af91702800fe51904f718c5778bf85a852d7.1920x1080.jpg?t=1795111188",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4928450/23bac460f674c927357ce86923bc5ed7a5a46374/ss_23bac460f674c927357ce86923bc5ed7a5a46374.1920x1080.jpg?t=1795111188",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4928450/1b8c7d130ba04930c387af868bafbd79dc75feeb/ss_1b8c7d130ba04930c387af868bafbd79dc75feeb.1920x1080.jpg?t=1795111188",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4928450/9b474b2a5a1ed70bb17bda1e785a564d22c03952/ss_9b474b2a5a1ed70bb17bda1e785a564d22c03952.1920x1080.jpg?t=1795111188",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4928450/b315c8947ab084daf725072ad6f52f1afd070d93/ss_b315c8947ab084daf725072ad6f52f1afd070d93.1920x1080.jpg?t=1795111188",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4928450/4fcadf4288685c838c9a7bff7fff8be52c13907b/ss_4fcadf4288685c838c9a7bff7fff8be52c13907b.1920x1080.jpg?t=1795111188",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4928450/7dae3ba27c4a2d121d208941e6effd37c02f905f/ss_7dae3ba27c4a2d121d208941e6effd37c02f905f.1920x1080.jpg?t=1795111188",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4928450/00cc4dc07d871fb8ac6e3e8e8029f3640624b813/ss_00cc4dc07d871fb8ac6e3e8e8029f3640624b813.1920x1080.jpg?t=1795111188",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4928450/3a2b91204c3bd11e8f42c6cfdd23831eb1cf3343/ss_3a2b91204c3bd11e8f42c6cfdd23831eb1cf3343.1920x1080.jpg?t=1795111188",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4928450/3bcbeff2a8fcbfa35937957e3b59a7622a6a416b/ss_3bcbeff2a8fcbfa35937957e3b59a7622a6a416b.1920x1080.jpg?t=1795111188",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4928450/d5c4fdbd53b933b81688c60e695e4a5f77f3be4c/ss_d5c4fdbd53b933b81688c60e695e4a5f77f3be4c.1920x1080.jpg?t=1795111188",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4928450/64786d8af8a036d67ec76922026c0e3a6d55d48c/ss_64786d8af8a036d67ec76922026c0e3a6d55d48c.1920x1080.jpg?t=1795111188",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4928450/7f5826b485c54df963136d2c9a8b10fe7efe906c/ss_7f5826b485c54df963136d2c9a8b10fe7efe906c.1920x1080.jpg?t=1795111188"
+                ],
+                "movies": [
+                    {
+                        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257382792/c900837a8b132c478d0a79c87bbfd01e440049f7/movie_600x337.jpg?t=1792581957",
+                        "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/4928450/191501057/afe5b40fd571e69324b853db287bf84afda30e8c/1792518365/dash_h264.mpd?t=1792581957",
+                        "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/4928450/191501057/afe5b40fd571e69324b853db287bf84afda30e8c/1792518365/hls_264_master.m3u8?t=1792581957"
+                    },
+                    {
+                        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257472638/23bac460f674c927357ce86923bc5ed7a5a46374/movie_600x337.jpg?t=1792629205",
+                        "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/4928450/829221394/990a3a8a0fb4f79b7d862592b35bc8628c22d10f/1792599427/dash_h264.mpd?t=1792629205",
+                        "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/4928450/829221394/990a3a8a0fb4f79b7d862592b35bc8628c22d10f/1792599427/hls_264_master.m3u8?t=1792629205"
+                    }
+                ],
+                "achievements_total": null,
+                "achievements_highlighted": [],
+                "ratings": {
+                    "pegi": null,
+                    "esrb": null
+                },
+                "release_date_steam": "19 nov. 2026",
+                "short_description": "Assalto no tempo em co-op para 1 a 4+ jogadores com física, armas, chefes, arena, base, skins e bolsa! Rapta pessoas em 200+ mundos de história e ficção, leva-as para casa em jaulas e farma paradoxo na garagem. 25+ pacotes temáticos, 2.000+ NPCs e mods do Workshop!",
+                "short_description_native": "Assalto no tempo em co-op para 1 a 4+ jogadores com física, armas, chefes, arena, base, skins e bolsa! Rapta pessoas em 200+ mundos de história e ficção, leva-as para casa em jaulas e farma paradoxo na garagem. 25+ pacotes temáticos, 2.000+ NPCs e mods do Workshop!",
+                "price_brl": "R$ 28,89",
+                "is_free": false,
+                "pc_requirements": {
+                    "minimum": "Mínimos:\n\nRequer um sistema operativo e processador de 64 bits\n\nSistema Operativo: Windows 10+\n\nProcessador: Intel Core i5-7400 @ 3.3 GHz or AMD Ryzen 3 3300X\n\nMemória: 8 GB de RAM\n\nPlaca gráfica: NVIDIA GeForce GTX 1050-TI or AMD Radeon RX 5500 XT\n\nRede: Ligação à Internet de banda larga\n\nEspaço no disco: Requer 5 GB de espaço livre",
+                    "recommended": "Recomendados:\n\nRequer um sistema operativo e processador de 64 bits"
+                },
+                "controller_support": null,
+                "categories": [
+                    {
+                        "id": 2,
+                        "description": "Um jogador"
+                    },
+                    {
+                        "id": 1,
+                        "description": "Multijogador"
+                    },
+                    {
+                        "id": 9,
+                        "description": "Co-op"
+                    },
+                    {
+                        "id": 38,
+                        "description": "Co-op online"
+                    },
+                    {
+                        "id": 23,
+                        "description": "Steam Cloud"
+                    },
+                    {
+                        "id": 62,
+                        "description": "Partilha de Biblioteca"
+                    }
+                ],
+                "genres": [
+                    {
+                        "id": "1",
+                        "description": "Ação"
+                    },
+                    {
+                        "id": "25",
+                        "description": "Aventura"
+                    },
+                    {
+                        "id": "4",
+                        "description": "Casual"
+                    },
+                    {
+                        "id": "23",
+                        "description": "Indie"
+                    },
+                    {
+                        "id": "3",
+                        "description": "RPG"
+                    },
+                    {
+                        "id": "28",
+                        "description": "Simulação"
+                    },
+                    {
+                        "id": "70",
+                        "description": "Acesso Antecipado"
+                    }
+                ]
+            },
+            "hoster_links": {
+                "FileKeeper": [
+                    {
+                        "file_name": "GrandTheftTimeline_Fix_Repair_Steam_Generic.rar",
+                        "direct_link": "https://filekeeper.net/v0xv7vzxx6os"
+                    },
+                    {
+                        "file_name": "Grand.Theft.Timeline.Build.26112026-OFME.rar",
+                        "direct_link": "https://filekeeper.net/20kldn049zvy"
+                    }
+                ],
+                "Pixeldrain": [
+                    {
+                        "file_name": "GrandTheftTimeline_Fix_Repair_Steam_Generic.rar",
+                        "direct_link": "https://pixeldrain.com/u/eu3KC58s"
+                    },
+                    {
+                        "file_name": "Grand.Theft.Timeline.Build.26112026-OFME.rar",
+                        "direct_link": "https://pixeldrain.com/u/zGe1h5X7"
+                    }
+                ],
+                "Gofile": [
+                    {
+                        "file_name": "GrandTheftTimeline_Fix_Repair_Steam_Generic.rar",
+                        "direct_link": "https://gofile.io/d/eMddffZt"
+                    },
+                    {
+                        "file_name": "Grand.Theft.Timeline.Build.26112026-OFME.rar",
+                        "direct_link": "https://gofile.io/d/IA1lMn3t"
+                    }
+                ],
+                "VikingFile": [
+                    {
+                        "file_name": "GrandTheftTimeline_Fix_Repair_Steam_Generic.rar",
+                        "direct_link": "https://vikingfile.com/f/87TrbsINsn"
+                    },
+                    {
+                        "file_name": "Grand.Theft.Timeline.Build.26112026-OFME.rar",
+                        "direct_link": "https://vikingfile.com/f/MVzbyyvSIB"
+                    }
+                ]
+            },
+            "unique_hash": "9ae40ea047a0fa4b20e122f733ebfffab6d64f1d",
+            "fileSize": "4.82 GB",
+            "magnet": "magnet:?xt=urn:btih:9ae40ea047a0fa4b20e122f733ebfffab6d64f1d&dn=Grand%20Theft%20Timeline&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337",
+            "torrent_file": "https://raw.githubusercontent.com/kauafpssx/The-Gaming-Rumble/games/torrents/batch_1/Grand.Theft.Timeline.Build.26112026-OFME.torrent",
+            "created_at": "2026-11-30 21:54:38",
+            "webdav_updated_at": "Unknown",
+            "files": [
+                {
+                    "name": "Fix Repair/GrandTheftTimeline_Fix_Repair_Steam_Generic.rar",
+                    "size": "10.96 MB"
+                },
+                {
+                    "name": "Grand.Theft.Timeline.Build.26112026-OFME.rar",
+                    "size": "4.81 GB"
+                }
+            ],
+            "comment": ""
+        },
+        {
             "title": "Granny Escape Together",
             "page": 25,
             "url": "https://online-fix.me/games/horror/17653-granny-escape-together.html",
@@ -236391,7 +236826,7 @@
             "update_info": "",
             "update_date": null,
             "formatted_update_date": null,
-            "scraped_at": "2026-11-29 20:39:51",
+            "scraped_at": "2026-12-01 05:19:13",
             "steam": {
                 "steam_appid": 1912410,
                 "match_score": 100,
@@ -258303,6 +258738,295 @@
             "comment": ""
         },
         {
+            "title": "No Asteroids",
+            "page": 1,
+            "url": "https://online-fix.me/games/simulator/18313-no-asteroids-po-seti.html",
+            "last_update": "2026-12-01T04:21:37+03:00",
+            "release_date": "24.11.2026",
+            "update_info": "",
+            "update_date": null,
+            "formatted_update_date": null,
+            "scraped_at": "2026-12-01 05:17:01",
+            "steam": {
+                "steam_appid": 5527800,
+                "match_score": 100,
+                "match_via": "canon",
+                "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/d62c870790fcce767edd856ce3e7e6df2a9b1395/header.jpg?t=1796064209",
+                "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/4035626db4bbe9b8fb5140e6815c9d08665e67c9/capsule_184x69.jpg?t=1796064209",
+                "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/694de74f442bbfd045fefbe0735e01f0ad749296/page_bg_raw.jpg?t=1796064209",
+                "screenshots": [
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/1557480638a245a74dcb7210220ca5a2eae66ecb/ss_1557480638a245a74dcb7210220ca5a2eae66ecb.1920x1080.jpg?t=1796064209",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/6d01f427dfeb37082da8d430b5d5b12b3b67636c/ss_6d01f427dfeb37082da8d430b5d5b12b3b67636c.1920x1080.jpg?t=1796064209",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/f4b361b1955b12e7b2dd3bc37eeb9fc03431ef1d/ss_f4b361b1955b12e7b2dd3bc37eeb9fc03431ef1d.1920x1080.jpg?t=1796064209",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/dfd261727f625cf97e432a45066d7c5b5ce9b157/ss_dfd261727f625cf97e432a45066d7c5b5ce9b157.1920x1080.jpg?t=1796064209",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/257c48244b76b04acc3e0523b3b571d56d77374d/ss_257c48244b76b04acc3e0523b3b571d56d77374d.1920x1080.jpg?t=1796064209",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/40f4002bfc428903642ed7d20ebc64ab16c011e9/ss_40f4002bfc428903642ed7d20ebc64ab16c011e9.1920x1080.jpg?t=1796064209",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/7ea9fc5fa77e684933dccd044b7a7d8d55518b9e/ss_7ea9fc5fa77e684933dccd044b7a7d8d55518b9e.1920x1080.jpg?t=1796064209",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/b3b9f8d55f9385222661b9280699d452f2383015/ss_b3b9f8d55f9385222661b9280699d452f2383015.1920x1080.jpg?t=1796064209",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/8a74976735a526bb22f261247662b98e8d7ecf72/ss_8a74976735a526bb22f261247662b98e8d7ecf72.1920x1080.jpg?t=1796064209",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/e039bfe0d92cffcd9e56907d00f54c2e46eb612e/ss_e039bfe0d92cffcd9e56907d00f54c2e46eb612e.1920x1080.jpg?t=1796064209",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/6875f0d7cd61e19eb6e21fc3c2e9705bf13b0b36/ss_6875f0d7cd61e19eb6e21fc3c2e9705bf13b0b36.1920x1080.jpg?t=1796064209",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/1c7a9832ae06cc76ac20e33ccf5fea091aaebaef/ss_1c7a9832ae06cc76ac20e33ccf5fea091aaebaef.1920x1080.jpg?t=1796064209",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/26eaa82a3b9d49a0c5348c622c39ad64aa900057/ss_26eaa82a3b9d49a0c5348c622c39ad64aa900057.1920x1080.jpg?t=1796064209",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/bf2bb27976b076dd648c0909295b75170a165041/ss_bf2bb27976b076dd648c0909295b75170a165041.1920x1080.jpg?t=1796064209",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/09e9e2f386c8e16c0f04d9c27de5ab6569a9d02f/ss_09e9e2f386c8e16c0f04d9c27de5ab6569a9d02f.1920x1080.jpg?t=1796064209",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/e3cde6e3a2ea92ffff8f8477663e4138e1b5a5fe/ss_e3cde6e3a2ea92ffff8f8477663e4138e1b5a5fe.1920x1080.jpg?t=1796064209",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/bc08a81ec4613aef3cc8f3bf300e8a1d903fc111/ss_bc08a81ec4613aef3cc8f3bf300e8a1d903fc111.1920x1080.jpg?t=1796064209",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/6c8bab60673c4916d63561ac3b374f0eaf374482/ss_6c8bab60673c4916d63561ac3b374f0eaf374482.1920x1080.jpg?t=1796064209"
+                ],
+                "movies": [
+                    {
+                        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257496353/aecb8f299bdd546c441b182fccdb394cb3509bdb/movie_600x337.jpg?t=1794419405",
+                        "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/5527800/1003924089/25f4acffe62c8bb6c85947cf4ca5e4cfa5719256/1794413482/dash_h264.mpd?t=1794419405",
+                        "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/5527800/1003924089/25f4acffe62c8bb6c85947cf4ca5e4cfa5719256/1794413482/hls_264_master.m3u8?t=1794419405"
+                    },
+                    {
+                        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257505142/e570a1a37fc3a9a82913043a78a0057c79e14cf5/movie_600x337.jpg?t=1794591763",
+                        "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/5527800/1194177667/8272bd83851e8d43e23ac3276a1f0c4e4f6fd3b7/1794590839/dash_h264.mpd?t=1794591763",
+                        "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/5527800/1194177667/8272bd83851e8d43e23ac3276a1f0c4e4f6fd3b7/1794590839/hls_264_master.m3u8?t=1794591763"
+                    },
+                    {
+                        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257496742/0b0dc272995b362ba1aaf6cd5c25e4faa551becf/movie_600x337.jpg?t=1794419406",
+                        "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/5527800/2109047003/212745911cab5a86d533a63ce1e0337e15190be7/1794413603/dash_h264.mpd?t=1794419406",
+                        "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/5527800/2109047003/212745911cab5a86d533a63ce1e0337e15190be7/1794413603/hls_264_master.m3u8?t=1794419406"
+                    },
+                    {
+                        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257491733/fb8f8ce346c121455c957d42404beee4e29bd567/movie_600x337.jpg?t=1794419407",
+                        "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/5527800/1868209833/ed1314b63519c8d75dcd122b832d9a0a9c5801c6/1794413692/dash_h264.mpd?t=1794419407",
+                        "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/5527800/1868209833/ed1314b63519c8d75dcd122b832d9a0a9c5801c6/1794413692/hls_264_master.m3u8?t=1794419407"
+                    }
+                ],
+                "achievements_total": 65,
+                "achievements_highlighted": [
+                    {
+                        "icon": "a63a3c3c85739b4ea724ba03b388d12d9d4c0430.jpg",
+                        "localized_name": "Algo brilha",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Algo brilha",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5527800/a63a3c3c85739b4ea724ba03b388d12d9d4c0430.jpg"
+                    },
+                    {
+                        "icon": "159944acfc694a0dd21135a4b2ac36e44091746e.jpg",
+                        "localized_name": "Colecionador",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Colecionador",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5527800/159944acfc694a0dd21135a4b2ac36e44091746e.jpg"
+                    },
+                    {
+                        "icon": "bb4917a987067d0a38f58d27cb727a575f93ed07.jpg",
+                        "localized_name": "Museu cheio",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Museu cheio",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5527800/bb4917a987067d0a38f58d27cb727a575f93ed07.jpg"
+                    },
+                    {
+                        "icon": "e3a97c9472836d2ac626d6b690e98b60032ede07.jpg",
+                        "localized_name": "Perdido e achado",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Perdido e achado",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5527800/e3a97c9472836d2ac626d6b690e98b60032ede07.jpg"
+                    },
+                    {
+                        "icon": "283b453bb007097e2f0f3ef1bcbcade17c906365.jpg",
+                        "localized_name": "Historiador",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Historiador",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5527800/283b453bb007097e2f0f3ef1bcbcade17c906365.jpg"
+                    },
+                    {
+                        "icon": "de1e9a6df46c47e6d60924b30fae3e717af77ac2.jpg",
+                        "localized_name": "Online",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Online",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5527800/de1e9a6df46c47e6d60924b30fae3e717af77ac2.jpg"
+                    },
+                    {
+                        "icon": "1fb179f09a8b9b62633121563d42ef3f3ad13849.jpg",
+                        "localized_name": "O dono aparece",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "O dono aparece",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5527800/1fb179f09a8b9b62633121563d42ef3f3ad13849.jpg"
+                    },
+                    {
+                        "icon": "67674201951a2a7f15f5e546c1644c9be59e1dea.jpg",
+                        "localized_name": "Fã ferrenho",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Fã ferrenho",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5527800/67674201951a2a7f15f5e546c1644c9be59e1dea.jpg"
+                    },
+                    {
+                        "icon": "f7b29fee9f3727e812278feef5fa6a0eafdd6f4d.jpg",
+                        "localized_name": "Presentes das profundezas",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Presentes das profundezas",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5527800/f7b29fee9f3727e812278feef5fa6a0eafdd6f4d.jpg"
+                    },
+                    {
+                        "icon": "acd2ed325083d28bdcacd657330e93aedbd4bd7b.jpg",
+                        "localized_name": "Paleontólogo",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Paleontólogo",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5527800/acd2ed325083d28bdcacd657330e93aedbd4bd7b.jpg"
+                    }
+                ],
+                "ratings": {
+                    "pegi": null,
+                    "esrb": null
+                },
+                "release_date_steam": "24 nov. 2026",
+                "short_description": "Um asteroide vai atingir a Terra em 90 dias. O governo abriu concurso e apareceu um único mineiro, com a sua picareta. Não quer dinheiro: o asteroide paga-se a si mesmo. Escava 5 000 000 m³ sozinho ou em cooperativo online para até 8. Vende o minério e compra canhões que disparam enquanto escavas.",
+                "short_description_native": "Um asteroide vai atingir a Terra em 90 dias. O governo abriu concurso e apareceu um único mineiro, com a sua picareta. Não quer dinheiro: o asteroide paga-se a si mesmo. Escava 5 000 000 m³ sozinho ou em cooperativo online para até 8. Vende o minério e compra canhões que disparam enquanto escavas.",
+                "price_brl": "R$ 21,99",
+                "is_free": false,
+                "pc_requirements": {
+                    "minimum": "Mínimos:\n\nRequer um sistema operativo e processador de 64 bits\n\nSistema Operativo: Windows 10 (64 bits)\n\nProcessador: 4 núcleos: Intel Core i5-7400 / AMD Ryzen 3 1200\n\nMemória: 8 GB de RAM\n\nPlaca gráfica: Placa compatível com DirectX 11 e 2 GB de memória de vídeo: GeForce GTX 1050 / Radeon RX 560 / Intel Iris Xe\n\nDirectX: Versão 11\n\nEspaço no disco: Requer 1 GB de espaço livre\n\nNotas adicionais: Rato e teclado ou comando. O cooperativo online requer ligação à Internet.",
+                    "recommended": "Recomendados:\n\nRequer um sistema operativo e processador de 64 bits\n\nSistema Operativo: Windows 10 / 11 (64 bits)\n\nProcessador: Intel Core i5-10400 / AMD Ryzen 5 3600\n\nMemória: 16 GB de RAM\n\nPlaca gráfica: GeForce GTX 1660 / Radeon RX 5600 XT, 4 GB de memória de vídeo\n\nDirectX: Versão 11\n\nEspaço no disco: Requer 1 GB de espaço livre\n\nNotas adicionais: Rato e teclado ou comando. O cooperativo online requer ligação à Internet."
+                },
+                "controller_support": "full",
+                "categories": [
+                    {
+                        "id": 2,
+                        "description": "Um jogador"
+                    },
+                    {
+                        "id": 1,
+                        "description": "Multijogador"
+                    },
+                    {
+                        "id": 9,
+                        "description": "Co-op"
+                    },
+                    {
+                        "id": 38,
+                        "description": "Co-op online"
+                    },
+                    {
+                        "id": 27,
+                        "description": "Multijogador interplataformas"
+                    },
+                    {
+                        "id": 22,
+                        "description": "Proezas Steam"
+                    },
+                    {
+                        "id": 28,
+                        "description": "Compatibilidade total com comando"
+                    },
+                    {
+                        "id": 67,
+                        "description": "Conforto de câmara"
+                    },
+                    {
+                        "id": 68,
+                        "description": "Controlos de volume independentes"
+                    },
+                    {
+                        "id": 74,
+                        "description": "Jogável sem necessitar de ações rápidas ou precisas"
+                    },
+                    {
+                        "id": 55,
+                        "description": "Compatibilidade com DUALSHOCK"
+                    },
+                    {
+                        "id": 57,
+                        "description": "Compatibilidade com DualSense"
+                    },
+                    {
+                        "id": 23,
+                        "description": "Steam Cloud"
+                    },
+                    {
+                        "id": 62,
+                        "description": "Partilha de Biblioteca"
+                    }
+                ],
+                "genres": [
+                    {
+                        "id": "4",
+                        "description": "Casual"
+                    },
+                    {
+                        "id": "23",
+                        "description": "Indie"
+                    },
+                    {
+                        "id": "28",
+                        "description": "Simulação"
+                    }
+                ]
+            },
+            "hoster_links": {
+                "FileKeeper": [
+                    {
+                        "file_name": "NoAsteroids_Fix_Repair_Steam_Generic.rar",
+                        "direct_link": "https://filekeeper.net/ys39msw0wt1i"
+                    },
+                    {
+                        "file_name": "No.Asteroids.v1.0.11-OFME.rar",
+                        "direct_link": "https://filekeeper.net/qmtesefm0erf"
+                    }
+                ],
+                "Pixeldrain": [
+                    {
+                        "file_name": "NoAsteroids_Fix_Repair_Steam_Generic.rar",
+                        "direct_link": "https://pixeldrain.com/u/3JMXaL7e"
+                    },
+                    {
+                        "file_name": "No.Asteroids.v1.0.11-OFME.rar",
+                        "direct_link": "https://pixeldrain.com/u/NCuFWkNb"
+                    }
+                ],
+                "Gofile": [
+                    {
+                        "file_name": "NoAsteroids_Fix_Repair_Steam_Generic.rar",
+                        "direct_link": "https://gofile.io/d/sRO0sF3T"
+                    },
+                    {
+                        "file_name": "No.Asteroids.v1.0.11-OFME.rar",
+                        "direct_link": "https://gofile.io/d/S1WVOUdV"
+                    }
+                ],
+                "VikingFile": [
+                    {
+                        "file_name": "NoAsteroids_Fix_Repair_Steam_Generic.rar",
+                        "direct_link": "https://vikingfile.com/f/OvPMRxmEfy"
+                    },
+                    {
+                        "file_name": "No.Asteroids.v1.0.11-OFME.rar",
+                        "direct_link": "https://vikingfile.com/f/RVKYQGoYF2"
+                    }
+                ]
+            },
+            "unique_hash": "8ef54b9fc048b4a5f4f19b4a344f71c48f61bddb",
+            "fileSize": "576.49 MB",
+            "magnet": "magnet:?xt=urn:btih:8ef54b9fc048b4a5f4f19b4a344f71c48f61bddb&dn=No%20Asteroids&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337",
+            "torrent_file": "https://raw.githubusercontent.com/kauafpssx/The-Gaming-Rumble/games/torrents/batch_1/No.Asteroids.v1.0.11-OFME.torrent",
+            "created_at": "2026-11-30 21:55:49",
+            "webdav_updated_at": "Unknown",
+            "files": [
+                {
+                    "name": "Fix Repair/NoAsteroids_Fix_Repair_Steam_Generic.rar",
+                    "size": "10.68 MB"
+                },
+                {
+                    "name": "No.Asteroids.v1.0.11-OFME.rar",
+                    "size": "565.80 MB"
+                }
+            ],
+            "comment": ""
+        },
+        {
             "title": "No Captain Allowed!",
             "page": 90,
             "url": "https://online-fix.me/games/arcade/16226-no-captain-allowed-po-seti.html",
@@ -275659,6 +276383,280 @@
                 {
                     "name": "PAYDAY.The.Heist.v1.22.0-OFME.part2.rar",
                     "size": "439.62 MB"
+                }
+            ],
+            "comment": ""
+        },
+        {
+            "title": "PC Store Together",
+            "page": 1,
+            "url": "https://online-fix.me/games/sandbox/18314-pc-store-together-po-seti.html",
+            "last_update": "2026-12-01T04:21:38+03:00",
+            "release_date": "24.11.2026",
+            "update_info": "",
+            "update_date": null,
+            "formatted_update_date": null,
+            "scraped_at": "2026-12-01 05:17:02",
+            "steam": {
+                "steam_appid": 4990940,
+                "match_score": 100,
+                "match_via": "canon",
+                "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/ed4ad9ac6b819d4ea1a94ea3cbfdc919713ab0da/header.jpg?t=1796060965",
+                "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/231e8e02afc6d376338d5ae21426112ab8b05f9e/capsule_184x69.jpg?t=1796060965",
+                "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/4990940?t=1796060965",
+                "screenshots": [
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/265fd7b72e4629fe122b7499d9dddedfe0907a8e/ss_265fd7b72e4629fe122b7499d9dddedfe0907a8e.1920x1080.jpg?t=1796060965",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/1a844870097a3178d35f5c9c9a0330683066b141/ss_1a844870097a3178d35f5c9c9a0330683066b141.1920x1080.jpg?t=1796060965",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/08a498c39374bcf18a02a8f3116b762529a2146e/ss_08a498c39374bcf18a02a8f3116b762529a2146e.1920x1080.jpg?t=1796060965",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/c4778897a79aeb7db268d63ea5e7c9bfae1d7293/ss_c4778897a79aeb7db268d63ea5e7c9bfae1d7293.1920x1080.jpg?t=1796060965",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/4882554e63011966031530eb4b5720b37d63b8e8/ss_4882554e63011966031530eb4b5720b37d63b8e8.1920x1080.jpg?t=1796060965",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/e2e2b6acb2607cae05807147be4dd1592ce92fed/ss_e2e2b6acb2607cae05807147be4dd1592ce92fed.1920x1080.jpg?t=1796060965",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/79ea10171f6fa3817327cbb3fa276aad56da5330/ss_79ea10171f6fa3817327cbb3fa276aad56da5330.1920x1080.jpg?t=1796060965",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/2663bef34ffee9832f236195a8ac3f74b1dea56f/ss_2663bef34ffee9832f236195a8ac3f74b1dea56f.1920x1080.jpg?t=1796060965",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/71379f735b2f324845ae2ab348e2c258dd44b30d/ss_71379f735b2f324845ae2ab348e2c258dd44b30d.1920x1080.jpg?t=1796060965",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/5d4cc3263530cdea37a7bf5f64ca2752a8e22c69/ss_5d4cc3263530cdea37a7bf5f64ca2752a8e22c69.1920x1080.jpg?t=1796060965",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/d5c48538c45224dbde1a1a535f60f6f80f5e1020/ss_d5c48538c45224dbde1a1a535f60f6f80f5e1020.1920x1080.jpg?t=1796060965",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/a777579dc55d8227d205e3d4a75225cef9cef495/ss_a777579dc55d8227d205e3d4a75225cef9cef495.1920x1080.jpg?t=1796060965",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/febbeff45a6e497816f55627732225d4954b012e/ss_febbeff45a6e497816f55627732225d4954b012e.1920x1080.jpg?t=1796060965",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/e3711023896f0b4c3eaa30e26d7062bcab4d7846/ss_e3711023896f0b4c3eaa30e26d7062bcab4d7846.1920x1080.jpg?t=1796060965",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/6ecbb7ae6488d91afe539bc50249544d559155be/ss_6ecbb7ae6488d91afe539bc50249544d559155be.1920x1080.jpg?t=1796060965",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/1db41694646d6a51fc48c0bf8be1ba2d9e00bf50/ss_1db41694646d6a51fc48c0bf8be1ba2d9e00bf50.1920x1080.jpg?t=1796060965",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/4d6122e8ff3cedfd77abe34823dfa322fcfc63d6/ss_4d6122e8ff3cedfd77abe34823dfa322fcfc63d6.1920x1080.jpg?t=1796060965",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/c7d489bd24fa61da5dece373c0e9b6fcbf2fd74e/ss_c7d489bd24fa61da5dece373c0e9b6fcbf2fd74e.1920x1080.jpg?t=1796060965"
+                ],
+                "movies": [
+                    {
+                        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257492446/7ae4bf001a38d289a9a46553be2981be99c1617e/movie_600x337.jpg?t=1794823896",
+                        "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/4990940/1688251372/552170cc1240bab083f720740480da4349b93622/1793849190/dash_h264.mpd?t=1794823896",
+                        "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/4990940/1688251372/552170cc1240bab083f720740480da4349b93622/1793849190/hls_264_master.m3u8?t=1794823896"
+                    }
+                ],
+                "achievements_total": 38,
+                "achievements_highlighted": [
+                    {
+                        "icon": "8edaaaad71e68bf0bfe72b5601fa9a15203ff7be.jpg",
+                        "localized_name": "Open For Business",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Open For Business",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4990940/8edaaaad71e68bf0bfe72b5601fa9a15203ff7be.jpg"
+                    },
+                    {
+                        "icon": "6695f7a781b0debb29dd9f731ee8f24a8a79ab8e.jpg",
+                        "localized_name": "Regulars",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Regulars",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4990940/6695f7a781b0debb29dd9f731ee8f24a8a79ab8e.jpg"
+                    },
+                    {
+                        "icon": "9d9539029f7114be54402738d522dc8fca313cfe.jpg",
+                        "localized_name": "A Thousand Thank-Yous",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "A Thousand Thank-Yous",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4990940/9d9539029f7114be54402738d522dc8fca313cfe.jpg"
+                    },
+                    {
+                        "icon": "61081b7ca37c33441a9e77de526f99eec10d7d80.jpg",
+                        "localized_name": "Fixed It",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Fixed It",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4990940/61081b7ca37c33441a9e77de526f99eec10d7d80.jpg"
+                    },
+                    {
+                        "icon": "505323e8568dabe064e0f93fef1c5cb28a2e2dd2.jpg",
+                        "localized_name": "Trusted Technician",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Trusted Technician",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4990940/505323e8568dabe064e0f93fef1c5cb28a2e2dd2.jpg"
+                    },
+                    {
+                        "icon": "9e5a2dd593c4857d6c5178a6869fdda2d0b64ad4.jpg",
+                        "localized_name": "Clean Sweep",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Clean Sweep",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4990940/9e5a2dd593c4857d6c5178a6869fdda2d0b64ad4.jpg"
+                    },
+                    {
+                        "icon": "b8bd7f0987a7050dcf4c48a4abc7d0894b598d99.jpg",
+                        "localized_name": "Built To Sell",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Built To Sell",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4990940/b8bd7f0987a7050dcf4c48a4abc7d0894b598d99.jpg"
+                    },
+                    {
+                        "icon": "6a6e38572b1ad20215f9e6266c9ee3db59d14a69.jpg",
+                        "localized_name": "System Builder",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "System Builder",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4990940/6a6e38572b1ad20215f9e6266c9ee3db59d14a69.jpg"
+                    },
+                    {
+                        "icon": "fb34729993cbd45289c78f96fb0218be7a8d20e4.jpg",
+                        "localized_name": "Second Life",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Second Life",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4990940/fb34729993cbd45289c78f96fb0218be7a8d20e4.jpg"
+                    },
+                    {
+                        "icon": "d355ccd3d3af460aa32a1bc4b0719ec344b8e227.jpg",
+                        "localized_name": "Refurb Specialist",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Refurb Specialist",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4990940/d355ccd3d3af460aa32a1bc4b0719ec344b8e227.jpg"
+                    }
+                ],
+                "ratings": {
+                    "pegi": null,
+                    "esrb": null
+                },
+                "release_date_steam": "24 nov. 2026",
+                "short_description": "Administre sua própria loja de PCs com amigos! Construa e repare computadores, diagnostique peças defeituosas, armazene prateleiras, defina preços, venda hardware e PCs personalizados, atenda clientes, gerencie pedidos, atualize sua loja, desbloqueie novos componentes e expanda seus negócios juntos.",
+                "short_description_native": "Run your own PC shop with friends! Build and repair computers, diagnose faulty parts, stock shelves, set prices, sell hardware and custom PCs, serve customers, manage orders, upgrade your store, unlock new components and grow your business together.",
+                "price_brl": "R$ 36,96",
+                "is_free": false,
+                "pc_requirements": {
+                    "minimum": "Mínimos:\n\nSistema Operativo: Windows 10 (64-bit)\n\nProcessador: Intel Core i5 @ 2.5 GHz or equivalent\n\nMemória: 8 GB de RAM\n\nPlaca gráfica: NVIDIA GeForce GTX 1060 or AMD Radeon RX 6600 XT\n\nDirectX: Versão 11\n\nEspaço no disco: Requer 2 GB de espaço livre",
+                    "recommended": null
+                },
+                "controller_support": "full",
+                "categories": [
+                    {
+                        "id": 2,
+                        "description": "Um jogador"
+                    },
+                    {
+                        "id": 1,
+                        "description": "Multijogador"
+                    },
+                    {
+                        "id": 9,
+                        "description": "Co-op"
+                    },
+                    {
+                        "id": 38,
+                        "description": "Co-op online"
+                    },
+                    {
+                        "id": 22,
+                        "description": "Proezas Steam"
+                    },
+                    {
+                        "id": 28,
+                        "description": "Compatibilidade total com comando"
+                    },
+                    {
+                        "id": 66,
+                        "description": "Alternativas de cores"
+                    },
+                    {
+                        "id": 68,
+                        "description": "Controlos de volume independentes"
+                    },
+                    {
+                        "id": 80,
+                        "description": "#category_playable_at_your_own_pace"
+                    },
+                    {
+                        "id": 74,
+                        "description": "Jogável sem necessitar de ações rápidas ou precisas"
+                    },
+                    {
+                        "id": 55,
+                        "description": "Compatibilidade com DUALSHOCK"
+                    },
+                    {
+                        "id": 56,
+                        "description": "Compatibilidade com DUALSHOCK"
+                    },
+                    {
+                        "id": 57,
+                        "description": "Compatibilidade com DualSense"
+                    },
+                    {
+                        "id": 58,
+                        "description": "Compatibilidade com DualSense"
+                    },
+                    {
+                        "id": 69,
+                        "description": "Som estéreo"
+                    },
+                    {
+                        "id": 62,
+                        "description": "Partilha de Biblioteca"
+                    }
+                ],
+                "genres": [
+                    {
+                        "id": "23",
+                        "description": "Indie"
+                    }
+                ]
+            },
+            "hoster_links": {
+                "FileKeeper": [
+                    {
+                        "file_name": "PCStoreTogether_Fix_Repair_Steam_Generic.rar",
+                        "direct_link": "https://filekeeper.net/85azsno80kbf"
+                    },
+                    {
+                        "file_name": "PC.Store.Together.v1.2.2-OFME.rar",
+                        "direct_link": "https://filekeeper.net/mcjkyzaua7tl"
+                    }
+                ],
+                "Pixeldrain": [
+                    {
+                        "file_name": "PCStoreTogether_Fix_Repair_Steam_Generic.rar",
+                        "direct_link": "https://pixeldrain.com/u/roQbyaN9"
+                    },
+                    {
+                        "file_name": "PC.Store.Together.v1.2.2-OFME.rar",
+                        "direct_link": "https://pixeldrain.com/u/p69MkXHX"
+                    }
+                ],
+                "Gofile": [
+                    {
+                        "file_name": "PCStoreTogether_Fix_Repair_Steam_Generic.rar",
+                        "direct_link": "https://gofile.io/d/naKrKhQ3"
+                    },
+                    {
+                        "file_name": "PC.Store.Together.v1.2.2-OFME.rar",
+                        "direct_link": "https://gofile.io/d/Q9X5UDcf"
+                    }
+                ],
+                "VikingFile": [
+                    {
+                        "file_name": "PCStoreTogether_Fix_Repair_Steam_Generic.rar",
+                        "direct_link": "https://vikingfile.com/f/N2ZJ6ffXr5"
+                    },
+                    {
+                        "file_name": "PC.Store.Together.v1.2.2-OFME.rar",
+                        "direct_link": "https://vikingfile.com/f/PnrJoHz8oD"
+                    }
+                ]
+            },
+            "unique_hash": "1d6ab461d3f156d427ef004e30c83272464e4788",
+            "fileSize": "1.81 GB",
+            "magnet": "magnet:?xt=urn:btih:1d6ab461d3f156d427ef004e30c83272464e4788&dn=PC%20Store%20Together&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337",
+            "torrent_file": "https://raw.githubusercontent.com/kauafpssx/The-Gaming-Rumble/games/torrents/batch_1/PC.Store.Together.v1.2.2-OFME.torrent",
+            "created_at": "2026-11-30 21:56:13",
+            "webdav_updated_at": "Unknown",
+            "files": [
+                {
+                    "name": "Fix Repair/PCStoreTogether_Fix_Repair_Steam_Generic.rar",
+                    "size": "11.51 MB"
+                },
+                {
+                    "name": "PC.Store.Together.v1.2.2-OFME.rar",
+                    "size": "1.80 GB"
                 }
             ],
             "comment": ""
@@ -347960,14 +348958,14 @@
         },
         {
             "title": "Slay the Spire 2",
-            "page": 10,
+            "page": 14,
             "url": "https://online-fix.me/games/strategy/18025-slay-the-spire-2-po-seti.html",
             "last_update": "2026-03-06T16:40:11+03:00",
             "release_date": "06.03.2026",
-            "update_info": "Обновлено 3 сентября 2026, 13:21. Игра обновлена до версии 0.111.0.",
-            "update_date": "2026-09-03T13:21:00+03:00",
-            "formatted_update_date": "2026-09-03 13:21:00",
-            "scraped_at": "2026-09-05 16:49:28",
+            "update_info": "Обновлено Сегодня, 04:19. Игра обновлена до версии 0.111.1.",
+            "update_date": null,
+            "formatted_update_date": null,
+            "scraped_at": "2026-12-01 05:17:14",
             "steam": {
                 "steam_appid": 2868840,
                 "match_score": 100,
@@ -348007,7 +349005,7 @@
                     "esrb": null
                 },
                 "release_date_steam": "5 mar. 2026",
-                "short_description": "The iconic roguelike deckbuilder returns. Craft a unique deck, encounter bizarre creatures, and discover relics of immense power in Slay the Spire 2!",
+                "short_description": "O icônico construtor de deck roguelike está de volta. Crie um deck único, encontre criaturas bizarras e descubra relíquias de imenso poder em Slay the Spire 2!",
                 "short_description_native": "The iconic roguelike deckbuilder returns. Craft a unique deck, encounter bizarre creatures, and discover relics of immense power in Slay the Spire 2!",
                 "price_brl": "R$ 74,99",
                 "is_free": false,
@@ -348102,16 +349100,12 @@
                     {
                         "file_name": "SlayTheSpire2_Fix_Repair_Steam_V2_Generic (1).rar",
                         "direct_link": "https://fileditchfiles.me/file.php?f=/alpha6/497c7ea54632a70592f2/SlayTheSpire2_Fix_Repair_Steam_V2_Generic_%281%29.rar"
-                    },
-                    {
-                        "file_name": "Slay.the.Spire.2.v0.111.0-OFME.rar",
-                        "direct_link": "https://fileditchfiles.st/balpha13/d3ade0701415e7fe8aef/Slay.the.Spire.2.v0.111.0-OFME.rar"
                     }
                 ],
                 "FileKeeper": [
                     {
-                        "file_name": "Slay.the.Spire.2.v0.111.0-OFME.rar",
-                        "direct_link": "https://filekeeper.net/06flggpypqqa"
+                        "file_name": "Slay.the.Spire.2.v0.111.1-OFME.rar",
+                        "direct_link": "https://filekeeper.net/aoawr9hb9m38"
                     }
                 ],
                 "Pixeldrain": [
@@ -348120,8 +349114,8 @@
                         "direct_link": "https://pixeldrain.com/u/acmyM35m"
                     },
                     {
-                        "file_name": "Slay.the.Spire.2.v0.111.0-OFME.rar",
-                        "direct_link": "https://pixeldrain.com/u/rbjdA2Pp"
+                        "file_name": "Slay.the.Spire.2.v0.111.1-OFME.rar",
+                        "direct_link": "https://pixeldrain.com/u/VNB6iKvk"
                     }
                 ],
                 "Gofile": [
@@ -348130,8 +349124,14 @@
                         "direct_link": "https://gofile.io/d/qNPJx9"
                     },
                     {
-                        "file_name": "Slay.the.Spire.2.v0.111.0-OFME.rar",
-                        "direct_link": "https://gofile.io/d/4TdXE7p7"
+                        "file_name": "Slay.the.Spire.2.v0.111.1-OFME.rar",
+                        "direct_link": "https://gofile.io/d/R16Z85Gx"
+                    }
+                ],
+                "Rootz": [
+                    {
+                        "file_name": "SlayTheSpire2_Fix_Repair_Steam_V2_Generic (1).rar",
+                        "direct_link": "https://rootz.so/d/wntCa"
                     }
                 ],
                 "VikingFile": [
@@ -348140,26 +349140,20 @@
                         "direct_link": "https://vikingfile.com/f/SbmdfTv8Sd"
                     },
                     {
-                        "file_name": "Slay.the.Spire.2.v0.111.0-OFME.rar",
-                        "direct_link": "https://vikingfile.com/f/4wYyfT200p"
-                    }
-                ],
-                "Rootz": [
-                    {
-                        "file_name": "SlayTheSpire2_Fix_Repair_Steam_V2_Generic (1).rar",
-                        "direct_link": "https://rootz.so/d/wntCa"
+                        "file_name": "Slay.the.Spire.2.v0.111.1-OFME.rar",
+                        "direct_link": "https://vikingfile.com/f/IJ67xGYSIa"
                     }
                 ]
             },
-            "unique_hash": "f0a2577b2fffb85e8806592cafe062a253f9ed74",
+            "unique_hash": "53708c276dd313694cced09fafc4494a29a14566",
             "fileSize": "1.40 GB",
-            "magnet": "magnet:?xt=urn:btih:f0a2577b2fffb85e8806592cafe062a253f9ed74&dn=Slay%20the%20Spire%202&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337",
-            "torrent_file": "https://raw.githubusercontent.com/kauafpssx/The-Gaming-Rumble/games/torrents/batch_10/Slay.the.Spire.2.v0.111.0-OFME.torrent",
-            "created_at": "2026-09-03 07:42:43",
+            "magnet": "magnet:?xt=urn:btih:53708c276dd313694cced09fafc4494a29a14566&dn=Slay%20the%20Spire%202&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337",
+            "torrent_file": "https://raw.githubusercontent.com/kauafpssx/The-Gaming-Rumble/games/torrents/batch_14/Slay.the.Spire.2.v0.111.1-OFME.torrent",
+            "created_at": "2026-11-30 21:57:07",
             "webdav_updated_at": "Unknown",
             "files": [
                 {
-                    "name": "Slay.the.Spire.2.v0.111.0-OFME.rar",
+                    "name": "Slay.the.Spire.2.v0.111.1-OFME.rar",
                     "size": "1.39 GB"
                 },
                 {
@@ -367425,6 +368419,266 @@
                 {
                     "name": "STRANGER.OF.PARADISE.FINAL.FANTASY.ORIGIN.v1.32-OFME.part09.rar",
                     "size": "3.29 GB"
+                }
+            ],
+            "comment": ""
+        },
+        {
+            "title": "Stream Train",
+            "page": 1,
+            "url": "https://online-fix.me/games/adventures/18307-stream-train-po-seti.html",
+            "last_update": "2026-12-01T04:21:28+03:00",
+            "release_date": "16.10.2026",
+            "update_info": "",
+            "update_date": null,
+            "formatted_update_date": null,
+            "scraped_at": "2026-12-01 05:17:07",
+            "steam": {
+                "steam_appid": 4071650,
+                "match_score": 100,
+                "match_via": "canon",
+                "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4071650/512c370a44998c759933c3f22be977cd26f336b5/header.jpg?t=1795626668",
+                "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4071650/496e0dcdffffd8c974925e3c5b77808a2385b4f5/capsule_184x69.jpg?t=1795626668",
+                "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4071650/1296e2a78b597c0ba838a8bd55fcf58cd8f1b2ad/page_bg_raw.jpg?t=1795626668",
+                "screenshots": [
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4071650/e968f6dfcbac1c25e27512c8cd481609752bca54/ss_e968f6dfcbac1c25e27512c8cd481609752bca54.1920x1080.jpg?t=1795626668",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4071650/b75b91c75fb0e7975bdce5c1639dba7da3b231ca/ss_b75b91c75fb0e7975bdce5c1639dba7da3b231ca.1920x1080.jpg?t=1795626668",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4071650/5908731ee68babd3a03c51027b47216d49523f13/ss_5908731ee68babd3a03c51027b47216d49523f13.1920x1080.jpg?t=1795626668",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4071650/d62e9727e1890e2ac1575c5a06c0bcb556a87c8d/ss_d62e9727e1890e2ac1575c5a06c0bcb556a87c8d.1920x1080.jpg?t=1795626668",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4071650/c8312c2e0b5709885a9e108a40846febbf45334a/ss_c8312c2e0b5709885a9e108a40846febbf45334a.1920x1080.jpg?t=1795626668",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4071650/52a925a17e8910330c6fdb98ebe12e10e226c0e9/ss_52a925a17e8910330c6fdb98ebe12e10e226c0e9.1920x1080.jpg?t=1795626668",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4071650/c19496db0b368e6a5d07108a3169c3f94c409a50/ss_c19496db0b368e6a5d07108a3169c3f94c409a50.1920x1080.jpg?t=1795626668",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4071650/a6e26a765b4d18471339a0c16ccbf1f759444402/ss_a6e26a765b4d18471339a0c16ccbf1f759444402.1920x1080.jpg?t=1795626668",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4071650/c9b0fdc6ba1aa97f672fdb1768c71a06ab57c165/ss_c9b0fdc6ba1aa97f672fdb1768c71a06ab57c165.1920x1080.jpg?t=1795626668"
+                ],
+                "movies": [
+                    {
+                        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257452400/55fecd73f37c008ca7b3fe7add961345df5768aa/movie_600x337.jpg?t=1792169982",
+                        "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/4071650/194410227/8d302161d08b60d64563eb5d53489496316834c7/1791467762/dash_h264.mpd?t=1792169982",
+                        "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/4071650/194410227/8d302161d08b60d64563eb5d53489496316834c7/1791467762/hls_264_master.m3u8?t=1792169982"
+                    },
+                    {
+                        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257378210/a65d69737e25cfe46f96e0665fdc2e6052d99b1e/movie_600x337.jpg?t=1784224773",
+                        "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/4071650/1968923314/212c1722df861ff272446728a97ec4eee57c8f07/1784204507/dash_h264.mpd?t=1784224773",
+                        "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/4071650/1968923314/212c1722df861ff272446728a97ec4eee57c8f07/1784204507/hls_264_master.m3u8?t=1784224773"
+                    },
+                    {
+                        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257411077/b5d4144b809e2affb7067705aab1a366e219daa2/movie_600x337.jpg?t=1790177854",
+                        "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/4071650/694385850/53a7f9d45dcccb8503130927e01d7abb404cc428/1790177523/dash_h264.mpd?t=1790177854",
+                        "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/4071650/694385850/53a7f9d45dcccb8503130927e01d7abb404cc428/1790177523/hls_264_master.m3u8?t=1790177854"
+                    },
+                    {
+                        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257378209/b91365db1d8c9865d7b138ec2d37a60e933f442c/movie_600x337.jpg?t=1784224774",
+                        "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/4071650/251721235/b3871c7bba5b689cb293cfe50aa7f0ecf55b06e5/1784204447/dash_h264.mpd?t=1784224774",
+                        "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/4071650/251721235/b3871c7bba5b689cb293cfe50aa7f0ecf55b06e5/1784204447/hls_264_master.m3u8?t=1784224774"
+                    }
+                ],
+                "achievements_total": 13,
+                "achievements_highlighted": [
+                    {
+                        "icon": "7081fe2ea105e084a26701a135f5dcd6a613839c.jpg",
+                        "localized_name": "First Stream",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "First Stream",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4071650/7081fe2ea105e084a26701a135f5dcd6a613839c.jpg"
+                    },
+                    {
+                        "icon": "67e0cbdcf3afff3a08bea91fce72f19c0e84019f.jpg",
+                        "localized_name": "Survivor",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Survivor",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4071650/67e0cbdcf3afff3a08bea91fce72f19c0e84019f.jpg"
+                    },
+                    {
+                        "icon": "4866e7942f8a23cc35db9e3175d1374f0837a41b.jpg",
+                        "localized_name": "O7",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "O7",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4071650/4866e7942f8a23cc35db9e3175d1374f0837a41b.jpg"
+                    },
+                    {
+                        "icon": "9ad0ff2378f10b90936f10fc5662868b8491ffca.jpg",
+                        "localized_name": "Ghost Town",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Ghost Town",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4071650/9ad0ff2378f10b90936f10fc5662868b8491ffca.jpg"
+                    },
+                    {
+                        "icon": "e527f05270479a0732e19a6d6b79a231d3479f37.jpg",
+                        "localized_name": "Sight Seeing",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Sight Seeing",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4071650/e527f05270479a0732e19a6d6b79a231d3479f37.jpg"
+                    },
+                    {
+                        "icon": "d39e22f9284a9560332fe8785ca92935ab9f3fbf.jpg",
+                        "localized_name": "Humble Beginnings",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Humble Beginnings",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4071650/d39e22f9284a9560332fe8785ca92935ab9f3fbf.jpg"
+                    },
+                    {
+                        "icon": "aa1fab418926f27b870c24ed8693172eb8aec91e.jpg",
+                        "localized_name": "Rising Talent",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Rising Talent",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4071650/aa1fab418926f27b870c24ed8693172eb8aec91e.jpg"
+                    },
+                    {
+                        "icon": "a53793bbafdbc5404eb38eea8e1ed2912d337e8d.jpg",
+                        "localized_name": "Streaming Super Star",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Streaming Super Star",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4071650/a53793bbafdbc5404eb38eea8e1ed2912d337e8d.jpg"
+                    },
+                    {
+                        "icon": "2a8d9af0f748305205dcda0b13088f34d50f3cb1.jpg",
+                        "localized_name": "Shopping Spree",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Shopping Spree",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4071650/2a8d9af0f748305205dcda0b13088f34d50f3cb1.jpg"
+                    },
+                    {
+                        "icon": "9ed84297c4adb1f5e48b18a7cb30f43d0ab905f9.jpg",
+                        "localized_name": "Cryptid Safari",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Cryptid Safari",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4071650/9ed84297c4adb1f5e48b18a7cb30f43d0ab905f9.jpg"
+                    }
+                ],
+                "ratings": {
+                    "pegi": null,
+                    "esrb": null
+                },
+                "release_date_steam": "16 out. 2026",
+                "short_description": "Um jogo de terror cooperativo online onde até 6 jogadores transmitem ao vivo sua viagem por uma ferrovia abandonada. Mantenha seu público entretido filmando criaturas, fazendo acrobacias perigosas e pregando peças em seus amigos. Use doações de bate-papo para comprar combustível e equipamentos. Você consegue atravessar o Vale Uncanny com vida?",
+                "short_description_native": "An online co-op horror game where up to 6 players livestream their trip down an abandoned rail road. Keep your audience entertained by filming creatures, doing dangerous stunts, and pranking your friends. Use chatter donations to buy fuel and gear. Can you make it through the Uncanny Valley alive?",
+                "price_brl": "R$ 24,99",
+                "is_free": false,
+                "pc_requirements": {
+                    "minimum": "Mínimos:\n\nSistema Operativo: Windows 10 or later\n\nProcessador: Intel Core i5 @ 2.5 GHz or equivalent\n\nMemória: 4 GB de RAM\n\nPlaca gráfica: NVIDIA GeForce GTX 1060 or equivalent\n\nDirectX: Versão 11\n\nEspaço no disco: Requer 2 GB de espaço livre",
+                    "recommended": "Recomendados:\n\nSistema Operativo: Windows 10 or later\n\nProcessador: Intel Core i5 @ 3.0 GHz or equivalent\n\nMemória: 8 GB de RAM\n\nPlaca gráfica: NVIDIA GeForce GTX 2060 or equivalent\n\nDirectX: Versão 11\n\nEspaço no disco: Requer 2 GB de espaço livre"
+                },
+                "controller_support": null,
+                "categories": [
+                    {
+                        "id": 2,
+                        "description": "Um jogador"
+                    },
+                    {
+                        "id": 1,
+                        "description": "Multijogador"
+                    },
+                    {
+                        "id": 9,
+                        "description": "Co-op"
+                    },
+                    {
+                        "id": 38,
+                        "description": "Co-op online"
+                    },
+                    {
+                        "id": 22,
+                        "description": "Proezas Steam"
+                    },
+                    {
+                        "id": 68,
+                        "description": "Controlos de volume independentes"
+                    },
+                    {
+                        "id": 80,
+                        "description": "#category_playable_at_your_own_pace"
+                    },
+                    {
+                        "id": 74,
+                        "description": "Jogável sem necessitar de ações rápidas ou precisas"
+                    },
+                    {
+                        "id": 69,
+                        "description": "Som estéreo"
+                    },
+                    {
+                        "id": 23,
+                        "description": "Steam Cloud"
+                    },
+                    {
+                        "id": 62,
+                        "description": "Partilha de Biblioteca"
+                    }
+                ],
+                "genres": [
+                    {
+                        "id": "25",
+                        "description": "Aventura"
+                    }
+                ]
+            },
+            "hoster_links": {
+                "FileKeeper": [
+                    {
+                        "file_name": "StreamTrain_Fix_Repair_Steam_Generic.rar",
+                        "direct_link": "https://filekeeper.net/yrwzors4pud5"
+                    },
+                    {
+                        "file_name": "Stream.Train.v1.0.6c-OFME.rar",
+                        "direct_link": "https://filekeeper.net/kgj721oc9b6f"
+                    }
+                ],
+                "Pixeldrain": [
+                    {
+                        "file_name": "StreamTrain_Fix_Repair_Steam_Generic.rar",
+                        "direct_link": "https://pixeldrain.com/u/UqkhnQpK"
+                    },
+                    {
+                        "file_name": "Stream.Train.v1.0.6c-OFME.rar",
+                        "direct_link": "https://pixeldrain.com/u/3HB67akk"
+                    }
+                ],
+                "Gofile": [
+                    {
+                        "file_name": "StreamTrain_Fix_Repair_Steam_Generic.rar",
+                        "direct_link": "https://gofile.io/d/UUMgassk"
+                    },
+                    {
+                        "file_name": "Stream.Train.v1.0.6c-OFME.rar",
+                        "direct_link": "https://gofile.io/d/CWBxNE2k"
+                    }
+                ],
+                "VikingFile": [
+                    {
+                        "file_name": "StreamTrain_Fix_Repair_Steam_Generic.rar",
+                        "direct_link": "https://vikingfile.com/f/qICduCik15"
+                    },
+                    {
+                        "file_name": "Stream.Train.v1.0.6c-OFME.rar",
+                        "direct_link": "https://vikingfile.com/f/Ug9gX9HQ9I"
+                    }
+                ]
+            },
+            "unique_hash": "d76a9d95cd0a3618e7a35d3bd20a8964a2ebdb50",
+            "fileSize": "472.37 MB",
+            "magnet": "magnet:?xt=urn:btih:d76a9d95cd0a3618e7a35d3bd20a8964a2ebdb50&dn=Stream%20Train&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337",
+            "torrent_file": "https://raw.githubusercontent.com/kauafpssx/The-Gaming-Rumble/games/torrents/batch_1/Stream.Train.v1.0.6c-OFME.torrent",
+            "created_at": "2026-11-30 21:57:20",
+            "webdav_updated_at": "Unknown",
+            "files": [
+                {
+                    "name": "Fix Repair/StreamTrain_Fix_Repair_Steam_Generic.rar",
+                    "size": "10.74 MB"
+                },
+                {
+                    "name": "Stream.Train.v1.0.6c-OFME.rar",
+                    "size": "461.63 MB"
                 }
             ],
             "comment": ""
@@ -450382,6 +451636,284 @@
             "comment": ""
         },
         {
+            "title": "Worst Class Ever",
+            "page": 1,
+            "url": "https://online-fix.me/games/adventures/18310-worst-class-ever-po-seti.html",
+            "last_update": "2026-12-01T04:21:33+03:00",
+            "release_date": "10.11.2026",
+            "update_info": "",
+            "update_date": null,
+            "formatted_update_date": null,
+            "scraped_at": "2026-12-01 05:17:03",
+            "steam": {
+                "steam_appid": 5175310,
+                "match_score": 100,
+                "match_via": "canon",
+                "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5175310/a53c176293212f69941c443bf595238853135ae3/header.jpg?t=1795427758",
+                "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5175310/2f01e333bcb778be98f0b530d071119bd8260148/capsule_184x69.jpg?t=1795427758",
+                "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5175310?t=1795427758",
+                "screenshots": [
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5175310/5e243e634eb16b2ef336a47f76c107de1e2f4d31/ss_5e243e634eb16b2ef336a47f76c107de1e2f4d31.1920x1080.jpg?t=1795427758",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5175310/12f3c4378f48f9f45c56c24d019370026ec3c1c7/ss_12f3c4378f48f9f45c56c24d019370026ec3c1c7.1920x1080.jpg?t=1795427758",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5175310/142910416f8ceef073373ab1c17f739ce96ec8b6/ss_142910416f8ceef073373ab1c17f739ce96ec8b6.1920x1080.jpg?t=1795427758",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5175310/1cb511e18dd933c5165ed5d9395b67738bb6d7a9/ss_1cb511e18dd933c5165ed5d9395b67738bb6d7a9.1920x1080.jpg?t=1795427758",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5175310/7d052332d1e383fa2b16702e37df1913304a5f4f/ss_7d052332d1e383fa2b16702e37df1913304a5f4f.1920x1080.jpg?t=1795427758",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5175310/91d5b186f241413d7e5cffb8e93b68bce9a608fb/ss_91d5b186f241413d7e5cffb8e93b68bce9a608fb.1920x1080.jpg?t=1795427758",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5175310/6b82ce44da7382080b0c09c748c88e3de733beb2/ss_6b82ce44da7382080b0c09c748c88e3de733beb2.1920x1080.jpg?t=1795427758",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5175310/9e466f735253d987289ac26cd9e17e8e22384286/ss_9e466f735253d987289ac26cd9e17e8e22384286.1920x1080.jpg?t=1795427758",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5175310/9e7260efa4320cae9d60e6d20ecaf8d2cd89e821/ss_9e7260efa4320cae9d60e6d20ecaf8d2cd89e821.1920x1080.jpg?t=1795427758",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5175310/4d4717c945f1133eda03e442988b5c247db00f65/ss_4d4717c945f1133eda03e442988b5c247db00f65.1920x1080.jpg?t=1795427758",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5175310/3a8e074da2023db947fa35de1de643e21e7bcd54/ss_3a8e074da2023db947fa35de1de643e21e7bcd54.1920x1080.jpg?t=1795427758",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5175310/584942eb6a9c5641b9c800110f9cdbefabfe4e85/ss_584942eb6a9c5641b9c800110f9cdbefabfe4e85.1920x1080.jpg?t=1795427758",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5175310/e8cc3d3c348834f3e4fcb49a78b56cbf613f5d75/ss_e8cc3d3c348834f3e4fcb49a78b56cbf613f5d75.1920x1080.jpg?t=1795427758",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5175310/9252ec8b786f706deb17521b4c7d6e8c5ec45cef/ss_9252ec8b786f706deb17521b4c7d6e8c5ec45cef.1920x1080.jpg?t=1795427758",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5175310/ba43feaedadc6d744d649f7ee6590a7ed8ae98d7/ss_ba43feaedadc6d744d649f7ee6590a7ed8ae98d7.1920x1080.jpg?t=1795427758",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5175310/aed11ce0feacc995d559d0ec783c4c27e2bb3401/ss_aed11ce0feacc995d559d0ec783c4c27e2bb3401.1920x1080.jpg?t=1795427758",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5175310/7718e9a235130b50ee8f025b14cb7b2e65f9519c/ss_7718e9a235130b50ee8f025b14cb7b2e65f9519c.1920x1080.jpg?t=1795427758",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5175310/3d316754230f6a55da95d938ae585d084c53b170/ss_3d316754230f6a55da95d938ae585d084c53b170.1920x1080.jpg?t=1795427758"
+                ],
+                "movies": [
+                    {
+                        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257443782/f16adbba2ff47c8fd17791522501ff7c7c74b263/movie_600x337.jpg?t=1794273456",
+                        "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/5175310/767270550/bde5e4dd92669a00ae77da7c0715751d434bd651/1794272870/dash_h264.mpd?t=1794273456",
+                        "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/5175310/767270550/bde5e4dd92669a00ae77da7c0715751d434bd651/1794272870/hls_264_master.m3u8?t=1794273456"
+                    }
+                ],
+                "achievements_total": 31,
+                "achievements_highlighted": [
+                    {
+                        "icon": "6b0321d3c5d28f30b447827c034c1b2e678aa432.jpg",
+                        "localized_name": "First Day of Class",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "First Day of Class",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5175310/6b0321d3c5d28f30b447827c034c1b2e678aa432.jpg"
+                    },
+                    {
+                        "icon": "6d482fb0f928dd3129d8d08a961c1d0d2bb14818.jpg",
+                        "localized_name": "Students Run the Show",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Students Run the Show",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5175310/6d482fb0f928dd3129d8d08a961c1d0d2bb14818.jpg"
+                    },
+                    {
+                        "icon": "8420956957c9c4d9483398d70e534d2f0fe5fbf5.jpg",
+                        "localized_name": "Teacher's Word is Law",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Teacher's Word is Law",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5175310/8420956957c9c4d9483398d70e534d2f0fe5fbf5.jpg"
+                    },
+                    {
+                        "icon": "d1b12e1d213b336e3628c156b7411ec1217e8fe5.jpg",
+                        "localized_name": "Just Another Lesson",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Just Another Lesson",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5175310/d1b12e1d213b336e3628c156b7411ec1217e8fe5.jpg"
+                    },
+                    {
+                        "icon": "5a72b91477ab2e374d500841cc09c0dbcef98248.jpg",
+                        "localized_name": "Class in the Dark",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Class in the Dark",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5175310/5a72b91477ab2e374d500841cc09c0dbcef98248.jpg"
+                    },
+                    {
+                        "icon": "bfa5c6a2813f20a5eedc82940641a39fc2ea6506.jpg",
+                        "localized_name": "Lecture Hall Lessons",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Lecture Hall Lessons",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5175310/bfa5c6a2813f20a5eedc82940641a39fc2ea6506.jpg"
+                    },
+                    {
+                        "icon": "907eea5e9be25241e98c2d4e1ac751cf0d89ea30.jpg",
+                        "localized_name": "Computer Class",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Computer Class",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5175310/907eea5e9be25241e98c2d4e1ac751cf0d89ea30.jpg"
+                    },
+                    {
+                        "icon": "c2bf27de6117fa509a70e117d4b7b9289eb5bc04.jpg",
+                        "localized_name": "Hot Pot Class",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Hot Pot Class",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5175310/c2bf27de6117fa509a70e117d4b7b9289eb5bc04.jpg"
+                    },
+                    {
+                        "icon": "b8a576ba0530fcf84ef4f5cb84c323e59da4d536.jpg",
+                        "localized_name": "Playground Class",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Playground Class",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5175310/b8a576ba0530fcf84ef4f5cb84c323e59da4d536.jpg"
+                    },
+                    {
+                        "icon": "37815ed40f14cfc6985514e72596f62132a85765.jpg",
+                        "localized_name": "Dormitory Class",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Dormitory Class",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5175310/37815ed40f14cfc6985514e72596f62132a85765.jpg"
+                    }
+                ],
+                "ratings": {
+                    "pegi": null,
+                    "esrb": null
+                },
+                "release_date_steam": "9 nov. 2026",
+                "short_description": "1 professor vs 7 alunos. Esconder. Peça. Sobreviver. Caos de festa assimétrico para até 8 jogadores! Alunos travessos se misturam a dezenas de colegas NPCs, comendo secretamente, enviando mensagens de texto e causando problemas, enquanto o professor deve identificar esses aspirantes a delinquentes e restaurar a ordem completa na sala de aula.",
+                "short_description_native": "1 Teacher vs 7 Students. Hide. Prank. Survive. Up to 8-player asymmetric party chaos! Mischievous students blend into dozens of NPC classmates, secretly snacking, texting, and causing trouble, while the teacher must spot these wannabe delinquents and restore complete order to the classroom.",
+                "price_brl": "R$ 24,49",
+                "is_free": false,
+                "pc_requirements": {
+                    "minimum": "Mínimos:\n\nRequer um sistema operativo e processador de 64 bits\n\nSistema Operativo: Windows 10 64 bit\n\nProcessador: Intel Core i3-3240 (2 * 3400); AMD FX-4300 (4 * 3800)\n\nMemória: 4 GB de RAM\n\nPlaca gráfica: GeForce GTX 750 Ti 2GB\n\nDirectX: Versão 11\n\nRede: Ligação à Internet de banda larga\n\nEspaço no disco: Requer 4 GB de espaço livre",
+                    "recommended": "Recomendados:\n\nRequer um sistema operativo e processador de 64 bits\n\nSistema Operativo: Windows 10 64 bit\n\nProcessador: Intel Core i5-3470\n\nMemória: 16 GB de RAM\n\nPlaca gráfica: GeForce GTX 1050 6GB\n\nDirectX: Versão 11\n\nRede: Ligação à Internet de banda larga\n\nEspaço no disco: Requer 4 GB de espaço livre"
+                },
+                "controller_support": null,
+                "categories": [
+                    {
+                        "id": 1,
+                        "description": "Multijogador"
+                    },
+                    {
+                        "id": 49,
+                        "description": "PvP"
+                    },
+                    {
+                        "id": 36,
+                        "description": "PvP online"
+                    },
+                    {
+                        "id": 47,
+                        "description": "PvP em LAN"
+                    },
+                    {
+                        "id": 9,
+                        "description": "Co-op"
+                    },
+                    {
+                        "id": 38,
+                        "description": "Co-op online"
+                    },
+                    {
+                        "id": 48,
+                        "description": "Co-op em LAN"
+                    },
+                    {
+                        "id": 22,
+                        "description": "Proezas Steam"
+                    },
+                    {
+                        "id": 30,
+                        "description": "Steam Workshop"
+                    },
+                    {
+                        "id": 68,
+                        "description": "Controlos de volume independentes"
+                    },
+                    {
+                        "id": 69,
+                        "description": "Som estéreo"
+                    },
+                    {
+                        "id": 23,
+                        "description": "Steam Cloud"
+                    },
+                    {
+                        "id": 62,
+                        "description": "Partilha de Biblioteca"
+                    }
+                ],
+                "genres": [
+                    {
+                        "id": "1",
+                        "description": "Ação"
+                    },
+                    {
+                        "id": "25",
+                        "description": "Aventura"
+                    },
+                    {
+                        "id": "4",
+                        "description": "Casual"
+                    },
+                    {
+                        "id": "23",
+                        "description": "Indie"
+                    },
+                    {
+                        "id": "28",
+                        "description": "Simulação"
+                    }
+                ]
+            },
+            "hoster_links": {
+                "FileKeeper": [
+                    {
+                        "file_name": "WorstClassEver_Fix_Repair_Steam_Generic.rar",
+                        "direct_link": "https://filekeeper.net/obsqdeg02tn2"
+                    },
+                    {
+                        "file_name": "Worst.Class.Ever.v1.2.2-OFME.rar",
+                        "direct_link": "https://filekeeper.net/v1bbds9ojp62"
+                    }
+                ],
+                "Pixeldrain": [
+                    {
+                        "file_name": "WorstClassEver_Fix_Repair_Steam_Generic.rar",
+                        "direct_link": "https://pixeldrain.com/u/KyyUceKa"
+                    },
+                    {
+                        "file_name": "Worst.Class.Ever.v1.2.2-OFME.rar",
+                        "direct_link": "https://pixeldrain.com/u/8XENoVWQ"
+                    }
+                ],
+                "Gofile": [
+                    {
+                        "file_name": "WorstClassEver_Fix_Repair_Steam_Generic.rar",
+                        "direct_link": "https://gofile.io/d/rFvWCwno"
+                    },
+                    {
+                        "file_name": "Worst.Class.Ever.v1.2.2-OFME.rar",
+                        "direct_link": "https://gofile.io/d/rcGwk9I9"
+                    }
+                ],
+                "VikingFile": [
+                    {
+                        "file_name": "WorstClassEver_Fix_Repair_Steam_Generic.rar",
+                        "direct_link": "https://vikingfile.com/f/olwQwDGVep"
+                    },
+                    {
+                        "file_name": "Worst.Class.Ever.v1.2.2-OFME.rar",
+                        "direct_link": "https://vikingfile.com/f/5SNFNlYPMw"
+                    }
+                ]
+            },
+            "unique_hash": "04ff3876c7fb84860450b63784a035830af71afa",
+            "fileSize": "1.02 GB",
+            "magnet": "magnet:?xt=urn:btih:04ff3876c7fb84860450b63784a035830af71afa&dn=Worst%20Class%20Ever&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337",
+            "torrent_file": "https://raw.githubusercontent.com/kauafpssx/The-Gaming-Rumble/games/torrents/batch_1/Worst.Class.Ever.v1.2.2-OFME.torrent",
+            "created_at": "2026-11-30 21:57:44",
+            "webdav_updated_at": "Unknown",
+            "files": [
+                {
+                    "name": "Fix Repair/WorstClassEver_Fix_Repair_Steam_Generic.rar",
+                    "size": "10.73 MB"
+                },
+                {
+                    "name": "Worst.Class.Ever.v1.2.2-OFME.rar",
+                    "size": "1.01 GB"
+                }
+            ],
+            "comment": ""
+        },
+        {
             "title": "Wrap House Simulator",
             "page": 19,
             "url": "https://online-fix.me/games/simulator/17784-wrap-house-simulator-po-seti.html",
@@ -456734,6 +458266,321 @@
                 {
                     "name": "ibb.&.obb.Build.14102020-OFME.rar",
                     "size": "631.59 MB"
+                }
+            ],
+            "comment": ""
+        },
+        {
+            "title": "just volleyball",
+            "page": 1,
+            "url": "https://online-fix.me/games/simulator/18312-just-volleyball-po-seti.html",
+            "last_update": "2026-12-01T04:21:35+03:00",
+            "release_date": "16.11.2026",
+            "update_info": "",
+            "update_date": null,
+            "formatted_update_date": null,
+            "scraped_at": "2026-12-01 05:17:02",
+            "steam": {
+                "steam_appid": 5037200,
+                "match_score": 100,
+                "match_via": "canon",
+                "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5037200/cd1b5a290d15e7379b31dcacc12f1e5b25d37577/header.jpg?t=1794852941",
+                "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5037200/9b8e9e36b07f2aa8de2b1199fcbcf0bcb941e612/capsule_184x69.jpg?t=1794852941",
+                "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5037200/df72dfe465818ecc55468af602242ba523306c59/page_bg_raw.jpg?t=1794852941",
+                "screenshots": [
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5037200/7c817d292f4dc7333d2007576085a34550c632ea/ss_7c817d292f4dc7333d2007576085a34550c632ea.1920x1080.jpg?t=1794852941",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5037200/8fa2393b78e2b5db7a3cd8310fac160c4b1e6d76/ss_8fa2393b78e2b5db7a3cd8310fac160c4b1e6d76.1920x1080.jpg?t=1794852941",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5037200/4f3c081877347741dbffa1e17f0b18a3d352dd55/ss_4f3c081877347741dbffa1e17f0b18a3d352dd55.1920x1080.jpg?t=1794852941",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5037200/ed6843f98499455946d86f483cb71a3c96c78ef0/ss_ed6843f98499455946d86f483cb71a3c96c78ef0.1920x1080.jpg?t=1794852941",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5037200/f72d1672bad1155125de0f2ad39a00c478927d18/ss_f72d1672bad1155125de0f2ad39a00c478927d18.1920x1080.jpg?t=1794852941",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5037200/89f570403736888ca4d90b2b1421ef196538778f/ss_89f570403736888ca4d90b2b1421ef196538778f.1920x1080.jpg?t=1794852941",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5037200/8f791d6d7632c30047e10ddf7ccb56201c1d3b62/ss_8f791d6d7632c30047e10ddf7ccb56201c1d3b62.1920x1080.jpg?t=1794852941",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5037200/ca63c9ab39a86e8ea388cd67e7b10a1e4bc4332c/ss_ca63c9ab39a86e8ea388cd67e7b10a1e4bc4332c.1920x1080.jpg?t=1794852941",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5037200/ccd2413308fc6cabbc82c6e3d7bd813cc3b29889/ss_ccd2413308fc6cabbc82c6e3d7bd813cc3b29889.1920x1080.jpg?t=1794852941",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5037200/b0b0809b90612d1754ff83673ff0497d949d8979/ss_b0b0809b90612d1754ff83673ff0497d949d8979.1920x1080.jpg?t=1794852941",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5037200/2892017a709a5537ede4d913fbfa42402554a8f3/ss_2892017a709a5537ede4d913fbfa42402554a8f3.1920x1080.jpg?t=1794852941"
+                ],
+                "movies": [
+                    {
+                        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257488969/d5d0e7fd108298a2833edc54aa0fdaf2b80c9ac9/movie_600x337.jpg?t=1793633618",
+                        "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/5037200/1155622392/91d52fb30eed058bfe9c1ca1c054834f1b4effe1/1793633336/dash_h264.mpd?t=1793633618",
+                        "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/5037200/1155622392/91d52fb30eed058bfe9c1ca1c054834f1b4effe1/1793633336/hls_264_master.m3u8?t=1793633618"
+                    }
+                ],
+                "achievements_total": 71,
+                "achievements_highlighted": [
+                    {
+                        "icon": "5663e21f88c78ac1ff21c5071cc7ff7a6b7e20c6.jpg",
+                        "localized_name": "From the Concrete",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "From the Concrete",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5037200/5663e21f88c78ac1ff21c5071cc7ff7a6b7e20c6.jpg"
+                    },
+                    {
+                        "icon": "5663e21f88c78ac1ff21c5071cc7ff7a6b7e20c6.jpg",
+                        "localized_name": "Getting Better",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Getting Better",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5037200/5663e21f88c78ac1ff21c5071cc7ff7a6b7e20c6.jpg"
+                    },
+                    {
+                        "icon": "5663e21f88c78ac1ff21c5071cc7ff7a6b7e20c6.jpg",
+                        "localized_name": "Eat and Grow Stronger",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Eat and Grow Stronger",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5037200/5663e21f88c78ac1ff21c5071cc7ff7a6b7e20c6.jpg"
+                    },
+                    {
+                        "icon": "5663e21f88c78ac1ff21c5071cc7ff7a6b7e20c6.jpg",
+                        "localized_name": "Neck and Neck",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Neck and Neck",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5037200/5663e21f88c78ac1ff21c5071cc7ff7a6b7e20c6.jpg"
+                    },
+                    {
+                        "icon": "5663e21f88c78ac1ff21c5071cc7ff7a6b7e20c6.jpg",
+                        "localized_name": "Ultimate Weapon",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Ultimate Weapon",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5037200/5663e21f88c78ac1ff21c5071cc7ff7a6b7e20c6.jpg"
+                    },
+                    {
+                        "icon": "5663e21f88c78ac1ff21c5071cc7ff7a6b7e20c6.jpg",
+                        "localized_name": "Planned",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Planned",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5037200/5663e21f88c78ac1ff21c5071cc7ff7a6b7e20c6.jpg"
+                    },
+                    {
+                        "icon": "5663e21f88c78ac1ff21c5071cc7ff7a6b7e20c6.jpg",
+                        "localized_name": "Fly High",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Fly High",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5037200/5663e21f88c78ac1ff21c5071cc7ff7a6b7e20c6.jpg"
+                    },
+                    {
+                        "icon": "5663e21f88c78ac1ff21c5071cc7ff7a6b7e20c6.jpg",
+                        "localized_name": "Rolling Thunder",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Rolling Thunder",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5037200/5663e21f88c78ac1ff21c5071cc7ff7a6b7e20c6.jpg"
+                    },
+                    {
+                        "icon": "5663e21f88c78ac1ff21c5071cc7ff7a6b7e20c6.jpg",
+                        "localized_name": "Open!",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Open!",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5037200/5663e21f88c78ac1ff21c5071cc7ff7a6b7e20c6.jpg"
+                    },
+                    {
+                        "icon": "5663e21f88c78ac1ff21c5071cc7ff7a6b7e20c6.jpg",
+                        "localized_name": "It's Just Volleyball",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "It's Just Volleyball",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5037200/5663e21f88c78ac1ff21c5071cc7ff7a6b7e20c6.jpg"
+                    }
+                ],
+                "ratings": {
+                    "pegi": null,
+                    "esrb": null
+                },
+                "release_date_steam": "16 nov. 2026",
+                "short_description": "Just Voleibol é um jogo de vôlei online e offline com controles únicos, porém intuitivos, e profunda expressão do jogador. enfrente outros em qualquer coisa, desde 1v1s e 2v2s até partidas completas de 6v6 baseadas em equipes. não tem jeito certo de jogar, é só vôlei!",
+                "short_description_native": "just volleyball is an online and offline volleyball game with unique yet intuitive controls and deep player expression. take on others in anything from 1v1s &amp; 2v2s to full team-based 6v6 matches. there's no right way to play, it's just volleyball!",
+                "price_brl": "R$ 27,49",
+                "is_free": false,
+                "pc_requirements": {
+                    "minimum": "Mínimos:\n\nRequer um sistema operativo e processador de 64 bits\n\nSistema Operativo: Windows 10 64-bit\n\nProcessador: Intel Core i5-7600 or equivalent\n\nMemória: 8 GB de RAM\n\nPlaca gráfica:  Intel HD Graphics 630 or equivalent (OpenGL 3.3)\n\nRede: Ligação à Internet de banda larga\n\nEspaço no disco: Requer 500 MB de espaço livre\n\nNotas adicionais: In the case of issues on certain hardware, try the launch options provided. Total storage use increases with saved replay files.",
+                    "recommended": "Recomendados:\n\nRequer um sistema operativo e processador de 64 bits\n\nSistema Operativo: Windows 11 64-bit\n\nProcessador: Intel Core i5-8400 / AMD Ryzen 5 2600 or equivalent\n\nMemória: 8 GB de RAM\n\nPlaca gráfica: NVIDIA GTX 1050 Ti / AMD RX 570 or equivalent\n\nDirectX: Versão 12\n\nRede: Ligação à Internet de banda larga\n\nEspaço no disco: Requer 500 MB de espaço livre\n\nNotas adicionais: In the case of issues on certain hardware, try the launch options provided. Total storage use increases with saved replay files."
+                },
+                "controller_support": null,
+                "categories": [
+                    {
+                        "id": 2,
+                        "description": "Um jogador"
+                    },
+                    {
+                        "id": 1,
+                        "description": "Multijogador"
+                    },
+                    {
+                        "id": 49,
+                        "description": "PvP"
+                    },
+                    {
+                        "id": 36,
+                        "description": "PvP online"
+                    },
+                    {
+                        "id": 47,
+                        "description": "PvP em LAN"
+                    },
+                    {
+                        "id": 37,
+                        "description": "PvP, ecrã partilhado/dividido"
+                    },
+                    {
+                        "id": 9,
+                        "description": "Co-op"
+                    },
+                    {
+                        "id": 38,
+                        "description": "Co-op online"
+                    },
+                    {
+                        "id": 48,
+                        "description": "Co-op em LAN"
+                    },
+                    {
+                        "id": 39,
+                        "description": "Co-op, ecrã partilhado/dividido"
+                    },
+                    {
+                        "id": 24,
+                        "description": "Ecrã partilhado/dividido"
+                    },
+                    {
+                        "id": 22,
+                        "description": "Proezas Steam"
+                    },
+                    {
+                        "id": 67,
+                        "description": "Conforto de câmara"
+                    },
+                    {
+                        "id": 68,
+                        "description": "Controlos de volume independentes"
+                    },
+                    {
+                        "id": 78,
+                        "description": "Dificuldade ajustável"
+                    },
+                    {
+                        "id": 74,
+                        "description": "Jogável sem necessitar de ações rápidas ou precisas"
+                    },
+                    {
+                        "id": 55,
+                        "description": "Compatibilidade com DUALSHOCK"
+                    },
+                    {
+                        "id": 56,
+                        "description": "Compatibilidade com DUALSHOCK"
+                    },
+                    {
+                        "id": 59,
+                        "description": "Compatibilidade com Steam Input"
+                    },
+                    {
+                        "id": 69,
+                        "description": "Som estéreo"
+                    },
+                    {
+                        "id": 70,
+                        "description": "Som surround"
+                    },
+                    {
+                        "id": 18,
+                        "description": "Compatibilidade parcial com comando"
+                    },
+                    {
+                        "id": 23,
+                        "description": "Steam Cloud"
+                    },
+                    {
+                        "id": 44,
+                        "description": "Remote Play Together"
+                    },
+                    {
+                        "id": 62,
+                        "description": "Partilha de Biblioteca"
+                    }
+                ],
+                "genres": [
+                    {
+                        "id": "1",
+                        "description": "Ação"
+                    },
+                    {
+                        "id": "4",
+                        "description": "Casual"
+                    },
+                    {
+                        "id": "23",
+                        "description": "Indie"
+                    },
+                    {
+                        "id": "18",
+                        "description": "Desporto"
+                    }
+                ]
+            },
+            "hoster_links": {
+                "FileKeeper": [
+                    {
+                        "file_name": "justvolleyball_Fix_Repair_Steam_Generic.rar",
+                        "direct_link": "https://filekeeper.net/hnzxmd7h3n1e"
+                    },
+                    {
+                        "file_name": "just.volleyball.v1.0.4.3-OFME.rar",
+                        "direct_link": "https://filekeeper.net/vl2fbybh26sa"
+                    }
+                ],
+                "Pixeldrain": [
+                    {
+                        "file_name": "justvolleyball_Fix_Repair_Steam_Generic.rar",
+                        "direct_link": "https://pixeldrain.com/u/vDoQwHte"
+                    },
+                    {
+                        "file_name": "just.volleyball.v1.0.4.3-OFME.rar",
+                        "direct_link": "https://pixeldrain.com/u/26u7oK2T"
+                    }
+                ],
+                "Gofile": [
+                    {
+                        "file_name": "justvolleyball_Fix_Repair_Steam_Generic.rar",
+                        "direct_link": "https://gofile.io/d/TAH9untt"
+                    },
+                    {
+                        "file_name": "just.volleyball.v1.0.4.3-OFME.rar",
+                        "direct_link": "https://gofile.io/d/qfdbfM8m"
+                    }
+                ],
+                "VikingFile": [
+                    {
+                        "file_name": "justvolleyball_Fix_Repair_Steam_Generic.rar",
+                        "direct_link": "https://vikingfile.com/f/2QfQ4xCTqK"
+                    },
+                    {
+                        "file_name": "just.volleyball.v1.0.4.3-OFME.rar",
+                        "direct_link": "https://vikingfile.com/f/ln3yN6tLem"
+                    }
+                ]
+            },
+            "unique_hash": "9848e282acc7ea0516bc6b5096bd85f4bb000b5a",
+            "fileSize": "220.04 MB",
+            "magnet": "magnet:?xt=urn:btih:9848e282acc7ea0516bc6b5096bd85f4bb000b5a&dn=just%20volleyball&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337",
+            "torrent_file": "https://raw.githubusercontent.com/kauafpssx/The-Gaming-Rumble/games/torrents/batch_1/just.volleyball.v1.0.4.3-OFME.torrent",
+            "created_at": "2026-11-30 21:55:32",
+            "webdav_updated_at": "Unknown",
+            "files": [
+                {
+                    "name": "Fix Repair/justvolleyball_Fix_Repair_Steam_Generic.rar",
+                    "size": "10.69 MB"
+                },
+                {
+                    "name": "just.volleyball.v1.0.4.3-OFME.rar",
+                    "size": "209.35 MB"
                 }
             ],
             "comment": ""

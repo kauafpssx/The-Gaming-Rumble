@@ -8,33 +8,25 @@
   "steam_without_metadata": 114,
   "match_rate": 94.07,
   "success_rate": 94.07,
-  "online_fix_pages_total": 99,
-  "pages_scraped_target": 99,
+  "online_fix_pages_total": 100,
+  "pages_scraped_target": 100,
   "pages_present_in_json": 95,
   "last_page_in_json": 97,
-  "new_games_found_this_run": 160,
-  "new_games_added_to_json_this_run": 7,
-  "latest_run_new_game_names": [
-    "No Asteroids",
-    "Grand Theft Timeline",
-    "Brick By Brick Tidy Up The Small Town!",
-    "just volleyball",
-    "PC Store Together",
-    "Worst Class Ever",
-    "Stream Train"
-  ],
+  "new_games_found_this_run": 153,
+  "new_games_added_to_json_this_run": 0,
+  "latest_run_new_game_names": [],
   "updated_games_this_run": 2,
   "latest_run_updated_game_names": [
     "Slay the Spire 2",
     "BeamNG Drive"
   ],
-  "processed_games_this_run": 11,
+  "processed_games_this_run": 4,
   "torrent_files_total": 2059,
   "json_entries_with_torrent": 1921,
   "games_with_providers": 947,
-  "last_scrape_at": "2026-12-01 05:19:13",
-  "last_scrape_at_display": "01/12/2026",
+  "last_scrape_at": "2026-12-02 11:49:30",
+  "last_scrape_at_display": "02/12/2026",
   "last_game_update": "2026-12-01T04:21:38+03:00",
-  "generated_at": "2026-12-01 05:19:14",
-  "generated_at_display": "01/12/2026"
+  "generated_at": "2026-12-02 11:49:30",
+  "generated_at_display": "02/12/2026"
 }

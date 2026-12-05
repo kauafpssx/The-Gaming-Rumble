@@ -12,24 +12,18 @@
   "pages_scraped_target": 100,
   "pages_present_in_json": 96,
   "last_page_in_json": 98,
-  "new_games_found_this_run": 157,
+  "new_games_found_this_run": 152,
   "new_games_added_to_json_this_run": 0,
   "latest_run_new_game_names": [],
-  "updated_games_this_run": 5,
-  "latest_run_updated_game_names": [
-    "just volleyball",
-    "Mycopunk",
-    "Lightyear Frontier",
-    "Euro Truck Simulator 2",
-    "Factorio"
-  ],
-  "processed_games_this_run": 7,
+  "updated_games_this_run": 0,
+  "latest_run_updated_game_names": [],
+  "processed_games_this_run": 2,
   "torrent_files_total": 2066,
   "json_entries_with_torrent": 1923,
   "games_with_providers": 949,
-  "last_scrape_at": "2026-12-04 21:32:38",
-  "last_scrape_at_display": "04/12/2026",
+  "last_scrape_at": "2026-12-05 20:46:03",
+  "last_scrape_at_display": "05/12/2026",
   "last_game_update": "2026-12-03T15:37:59+03:00",
-  "generated_at": "2026-12-04 21:32:39",
-  "generated_at_display": "04/12/2026"
+  "generated_at": "2026-12-05 20:46:03",
+  "generated_at_display": "05/12/2026"
 }

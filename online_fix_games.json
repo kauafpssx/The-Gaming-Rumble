@@ -1,5 +1,5 @@
 {
-    "total": 1923,
+    "total": 1924,
     "downloads": [
         {
             "title": "10 Miles to Safety",
@@ -71419,7 +71419,7 @@
             "update_info": "",
             "update_date": null,
             "formatted_update_date": null,
-            "scraped_at": "2026-12-08 02:59:44",
+            "scraped_at": "2026-12-09 00:11:15",
             "steam": {
                 "steam_appid": 293780,
                 "match_score": 100,
@@ -98866,6 +98866,244 @@
                 {
                     "name": "Fix Repair/DinoParty_Fix_Repair_Steam_Generic.rar",
                     "size": "20.16 MB"
+                }
+            ],
+            "comment": ""
+        },
+        {
+            "title": "Dirt Town",
+            "page": 1,
+            "url": "https://online-fix.me/games/sandbox/18317-dirt-town-po-seti.html",
+            "last_update": "2026-12-08T22:49:17+03:00",
+            "release_date": "04.12.2026",
+            "update_info": "",
+            "update_date": null,
+            "formatted_update_date": null,
+            "scraped_at": "2026-12-09 00:09:28",
+            "steam": {
+                "steam_appid": 5275590,
+                "match_score": 100,
+                "match_via": "canon",
+                "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
+                "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/4b6066e0bd584f3e24711e3f3910f18bf3964b27/capsule_184x69.jpg?t=1796392453",
+                "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5275590?t=1796392453",
+                "screenshots": [
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/ea8d90875e071cce7a8cb9aecc3ad343924eba1e/ss_ea8d90875e071cce7a8cb9aecc3ad343924eba1e.1920x1080.jpg?t=1796392453",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/b024ae05a0c97c59edcd7ab866552c28237b9cae/ss_b024ae05a0c97c59edcd7ab866552c28237b9cae.1920x1080.jpg?t=1796392453",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/5872a89d9d96c01bf375470d0238cebe22790425/ss_5872a89d9d96c01bf375470d0238cebe22790425.1920x1080.jpg?t=1796392453",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/e6ca218a3791cebfe18c5ae9b46f61767b7997cf/ss_e6ca218a3791cebfe18c5ae9b46f61767b7997cf.1920x1080.jpg?t=1796392453",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/4264ab7cf47c36bb135b3ee52b113b5bbf5eb59d/ss_4264ab7cf47c36bb135b3ee52b113b5bbf5eb59d.1920x1080.jpg?t=1796392453",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/44cb59e63a77a6c718c23cc8ffed34b0e3e18d9e/ss_44cb59e63a77a6c718c23cc8ffed34b0e3e18d9e.1920x1080.jpg?t=1796392453",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/86717f5024b90071c43b40fcd1cfb780d82d7f13/ss_86717f5024b90071c43b40fcd1cfb780d82d7f13.1920x1080.jpg?t=1796392453",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/4ada02bfca3988c064f332ba072070f20c45b375/ss_4ada02bfca3988c064f332ba072070f20c45b375.1920x1080.jpg?t=1796392453",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/fe5a3f0e50de92f7cf77f6ab7a99958013b2e03d/ss_fe5a3f0e50de92f7cf77f6ab7a99958013b2e03d.1920x1080.jpg?t=1796392453",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/8b42069d3935371c93dbfca1cc8e2c715ea23773/ss_8b42069d3935371c93dbfca1cc8e2c715ea23773.1920x1080.jpg?t=1796392453"
+                ],
+                "movies": [
+                    {
+                        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257537601/682574bef67bac42780f238154e8457a35554aaa/movie_600x337.jpg?t=1796390340",
+                        "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/5275590/472603809/eade399f1481267a02fb24864ac58b53afb7908a/1796389220/dash_h264.mpd?t=1796390340",
+                        "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/5275590/472603809/eade399f1481267a02fb24864ac58b53afb7908a/1796389220/hls_264_master.m3u8?t=1796390340"
+                    }
+                ],
+                "achievements_total": 18,
+                "achievements_highlighted": [
+                    {
+                        "icon": "7ff050790b4bdef12a14987cbbed05d91c692d8f.jpg",
+                        "localized_name": "Caíste do mapa",
+                        "archived": 0,
+                        "hidden": 1,
+                        "name": "Caíste do mapa",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5275590/7ff050790b4bdef12a14987cbbed05d91c692d8f.jpg"
+                    },
+                    {
+                        "icon": "f373dc28ac981458f5f1ab8937d671aaf92909ba.jpg",
+                        "localized_name": "Grande salto",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Grande salto",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5275590/f373dc28ac981458f5f1ab8937d671aaf92909ba.jpg"
+                    },
+                    {
+                        "icon": "1faeace2f68b100e79562cecffa9c354039faf80.jpg",
+                        "localized_name": "De novo de pé",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "De novo de pé",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5275590/1faeace2f68b100e79562cecffa9c354039faf80.jpg"
+                    },
+                    {
+                        "icon": "562c9542c8d15fc70f11ab485f4f321653aadc65.jpg",
+                        "localized_name": "Mapa todo arrasado",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Mapa todo arrasado",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5275590/562c9542c8d15fc70f11ab485f4f321653aadc65.jpg"
+                    },
+                    {
+                        "icon": "c84275cffd12a8efa04beabbfa3d4dbbda23854d.jpg",
+                        "localized_name": "Café com vista",
+                        "archived": 0,
+                        "hidden": 1,
+                        "name": "Café com vista",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5275590/c84275cffd12a8efa04beabbfa3d4dbbda23854d.jpg"
+                    },
+                    {
+                        "icon": "65b1654d8b5aadc726935081bf95409b3bd0cfa8.jpg",
+                        "localized_name": "Infelizmente, não estava destinado",
+                        "archived": 0,
+                        "hidden": 1,
+                        "name": "Infelizmente, não estava destinado",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5275590/65b1654d8b5aadc726935081bf95409b3bd0cfa8.jpg"
+                    },
+                    {
+                        "icon": "3b5da817699b97f455d661361da650f270901137.jpg",
+                        "localized_name": "Ao topo da árvore",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Ao topo da árvore",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5275590/3b5da817699b97f455d661361da650f270901137.jpg"
+                    },
+                    {
+                        "icon": "381857a78c195303077cbfb3aa97c1b9160c061d.jpg",
+                        "localized_name": "Motocross",
+                        "archived": 1,
+                        "hidden": 0,
+                        "name": "Motocross",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5275590/381857a78c195303077cbfb3aa97c1b9160c061d.jpg"
+                    },
+                    {
+                        "icon": "1a2ee6d3630d33215e774f327741c2c53c7aa2e0.jpg",
+                        "localized_name": "Lenhador",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Lenhador",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5275590/1a2ee6d3630d33215e774f327741c2c53c7aa2e0.jpg"
+                    },
+                    {
+                        "icon": "4a7c910e0f14b2f6b47e14f97d7a794adbbdb5cb.jpg",
+                        "localized_name": "Corte raso",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Corte raso",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5275590/4a7c910e0f14b2f6b47e14f97d7a794adbbdb5cb.jpg"
+                    }
+                ],
+                "ratings": {
+                    "pegi": null,
+                    "esrb": null
+                },
+                "release_date_steam": "4 dez. 2026",
+                "short_description": "Use uma física incrível para criar estradas empurrando terra, derrubando árvores, movendo pedras, transportando cascalho. Cave um buraco para obter recursos, construa uma pista de corrida para a moto suja! Seja pago e compre mais máquinas. Multijogador para até quatro jogadores",
+                "short_description_native": "Use incredible physics to create roads by pushing dirt, felling trees, moving rocks, hauling gravel. Dig a pit for resources, build a race track for the dirt bike! Get paid and buy more machines. Multiplayer for up to four players",
+                "price_brl": "R$ 63,99",
+                "is_free": false,
+                "pc_requirements": {
+                    "minimum": "Mínimos:\n\nRequer um sistema operativo e processador de 64 bits\n\nSistema Operativo: Windows 10 64-bit, version 1809 or later\n\nProcessador: 6-core 64-bit CPU with AVX2, 3.5 GHz or faster\n\nMemória: 16 GB de RAM\n\nPlaca gráfica: DirectX 12 GPU with Shader Model 6.2: NVIDIA RTX 3060, AMD RX 6600, or newer\n\nDirectX: Versão 12\n\nEspaço no disco: Requer 500 MB de espaço livre\n\nNotas adicionais: Gamepad optional. Online play needs an internet connection. Early Access build: performance is still being optimised.",
+                    "recommended": "Recomendados:\n\nRequer um sistema operativo e processador de 64 bits\n\nSistema Operativo: Windows 10 64-bit, version 1809 or later\n\nProcessador: 8-core 64-bit CPU with AVX2, 4 GHz or faster\n\nMemória: 16 GB de RAM\n\nPlaca gráfica: NVIDIA RTX 4070, AMD RX 7800 XT, or newer\n\nDirectX: Versão 12\n\nEspaço no disco: Requer 500 MB de espaço livre\n\nNotas adicionais: Gamepad optional. Online play needs an internet connection. Early Access build: performance is still being optimised."
+                },
+                "controller_support": null,
+                "categories": [
+                    {
+                        "id": 2,
+                        "description": "Um jogador"
+                    },
+                    {
+                        "id": 1,
+                        "description": "Multijogador"
+                    },
+                    {
+                        "id": 9,
+                        "description": "Co-op"
+                    },
+                    {
+                        "id": 38,
+                        "description": "Co-op online"
+                    },
+                    {
+                        "id": 18,
+                        "description": "Compatibilidade parcial com comando"
+                    },
+                    {
+                        "id": 23,
+                        "description": "Steam Cloud"
+                    },
+                    {
+                        "id": 62,
+                        "description": "Partilha de Biblioteca"
+                    }
+                ],
+                "genres": [
+                    {
+                        "id": "23",
+                        "description": "Indie"
+                    },
+                    {
+                        "id": "28",
+                        "description": "Simulação"
+                    },
+                    {
+                        "id": "70",
+                        "description": "Acesso Antecipado"
+                    }
+                ]
+            },
+            "hoster_links": {
+                "FileKeeper": [
+                    {
+                        "file_name": "DirtTown_Fix_Repair_Steam_Generic.rar",
+                        "direct_link": "https://filekeeper.net/t2p69nav1o6h"
+                    },
+                    {
+                        "file_name": "Dirt.Town.v0.1.0-OFME.rar",
+                        "direct_link": "https://filekeeper.net/bab20np554bt"
+                    }
+                ],
+                "Pixeldrain": [
+                    {
+                        "file_name": "DirtTown_Fix_Repair_Steam_Generic.rar",
+                        "direct_link": "https://pixeldrain.com/u/1W4BSm5o"
+                    },
+                    {
+                        "file_name": "Dirt.Town.v0.1.0-OFME.rar",
+                        "direct_link": "https://pixeldrain.com/u/r8bV5y4B"
+                    }
+                ],
+                "Gofile": [
+                    {
+                        "file_name": "DirtTown_Fix_Repair_Steam_Generic.rar",
+                        "direct_link": "https://gofile.io/d/IYywqG04"
+                    },
+                    {
+                        "file_name": "Dirt.Town.v0.1.0-OFME.rar",
+                        "direct_link": "https://gofile.io/d/InvmtlFo"
+                    }
+                ],
+                "VikingFile": [
+                    {
+                        "file_name": "DirtTown_Fix_Repair_Steam_Generic.rar",
+                        "direct_link": "https://vikingfile.com/f/qlqjCowK77"
+                    },
+                    {
+                        "file_name": "Dirt.Town.v0.1.0-OFME.rar",
+                        "direct_link": "https://vikingfile.com/f/kuWkleYhrv"
+                    }
+                ]
+            },
+            "unique_hash": "6d31d17bec4d1bdd5f7e3e0642208d3bbda88981",
+            "fileSize": "332.73 MB",
+            "magnet": "magnet:?xt=urn:btih:6d31d17bec4d1bdd5f7e3e0642208d3bbda88981&dn=Dirt%20Town&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337",
+            "torrent_file": "https://raw.githubusercontent.com/kauafpssx/The-Gaming-Rumble/games/torrents/batch_1/Dirt.Town.v0.1.0-OFME.torrent",
+            "created_at": "2026-12-08 14:06:46",
+            "webdav_updated_at": "Unknown",
+            "files": [
+                {
+                    "name": "Dirt.Town.v0.1.0-OFME.rar",
+                    "size": "321.92 MB"
+                },
+                {
+                    "name": "Fix Repair/DirtTown_Fix_Repair_Steam_Generic.rar",
+                    "size": "10.82 MB"
                 }
             ],
             "comment": ""
@@ -237686,31 +237924,36 @@
         {
             "title": "Minecraft Dungeons II",
             "page": 1,
-            "url": "https://online-fix.me/games/adventures/18260-minecraft-dungeons-ii-po-seti.html",
+            "url": "https://online-fix.me/games/officialservers/18302-minecraft-dungeons-ii-po-seti.html",
             "last_update": "2026-11-13T18:16:18+03:00",
             "release_date": "26.09.2026",
-            "update_info": "",
+            "update_info": "Обновлено Вчера, 20:26. Игра обновлена до версии 1.2.2.0.",
             "update_date": null,
             "formatted_update_date": null,
-            "scraped_at": "2026-12-08 02:59:44",
+            "scraped_at": "2026-12-09 00:09:27",
             "steam": {
                 "steam_appid": 1912410,
                 "match_score": 100,
                 "match_via": "canon",
-                "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1912410/86cbba83c1aaffa0b0efa4197ce29c2264ea9dc2/header.jpg?t=1790668865",
-                "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1912410/a189cb1a47d619baeb962ede3362330f81f24e5f/capsule_184x69.jpg?t=1790668865",
-                "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1912410/dbbe1c377ecf00ed7c841bcdfa72c44853080d43/page_bg_raw.jpg?t=1790668865",
+                "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1912410/fef6d310f6f06a6d04d1c996c14eae2dddad90ee/header_alt_assets_1_portuguese.jpg?t=1796114035",
+                "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1912410/e4c7168686ffdd544aff33352de99d3d9c2d9b16/capsule_184x69_alt_assets_1_portuguese.jpg?t=1796114035",
+                "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1912410/dbbe1c377ecf00ed7c841bcdfa72c44853080d43/page_bg_raw.jpg?t=1796114035",
                 "screenshots": [
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1912410/d6dde427b695492ec7b36c2bcf1d49c38143a017/ss_d6dde427b695492ec7b36c2bcf1d49c38143a017.1920x1080.jpg?t=1790668865",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1912410/bb794639f04b6f320b1c64f4869596c4871f3547/ss_bb794639f04b6f320b1c64f4869596c4871f3547.1920x1080.jpg?t=1790668865",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1912410/83f867b762d29f7cf6853ac763481dc6f470f281/ss_83f867b762d29f7cf6853ac763481dc6f470f281.1920x1080.jpg?t=1790668865",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1912410/06b50826a23eb7a0aebc5ba3f2d78a798b416b25/ss_06b50826a23eb7a0aebc5ba3f2d78a798b416b25.1920x1080.jpg?t=1790668865",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1912410/600f9219c11138db3cdc3c11841c01ac808c0338/ss_600f9219c11138db3cdc3c11841c01ac808c0338.1920x1080.jpg?t=1790668865",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1912410/ee939c4f8955f583830b9785d676ef9534f5ace9/ss_ee939c4f8955f583830b9785d676ef9534f5ace9.1920x1080.jpg?t=1790668865",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1912410/c06011b4f0de3c3f945f0b59f68e81903c9e130f/ss_c06011b4f0de3c3f945f0b59f68e81903c9e130f.1920x1080.jpg?t=1790668865",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1912410/eb73ea18cb3511d7a97510f077d45dd99d21a950/ss_eb73ea18cb3511d7a97510f077d45dd99d21a950.1920x1080.jpg?t=1790668865"
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1912410/d6dde427b695492ec7b36c2bcf1d49c38143a017/ss_d6dde427b695492ec7b36c2bcf1d49c38143a017.1920x1080.jpg?t=1796114035",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1912410/bb794639f04b6f320b1c64f4869596c4871f3547/ss_bb794639f04b6f320b1c64f4869596c4871f3547.1920x1080.jpg?t=1796114035",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1912410/83f867b762d29f7cf6853ac763481dc6f470f281/ss_83f867b762d29f7cf6853ac763481dc6f470f281.1920x1080.jpg?t=1796114035",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1912410/06b50826a23eb7a0aebc5ba3f2d78a798b416b25/ss_06b50826a23eb7a0aebc5ba3f2d78a798b416b25.1920x1080.jpg?t=1796114035",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1912410/600f9219c11138db3cdc3c11841c01ac808c0338/ss_600f9219c11138db3cdc3c11841c01ac808c0338.1920x1080.jpg?t=1796114035",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1912410/ee939c4f8955f583830b9785d676ef9534f5ace9/ss_ee939c4f8955f583830b9785d676ef9534f5ace9.1920x1080.jpg?t=1796114035",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1912410/c06011b4f0de3c3f945f0b59f68e81903c9e130f/ss_c06011b4f0de3c3f945f0b59f68e81903c9e130f.1920x1080.jpg?t=1796114035",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1912410/eb73ea18cb3511d7a97510f077d45dd99d21a950/ss_eb73ea18cb3511d7a97510f077d45dd99d21a950.1920x1080.jpg?t=1796114035"
                 ],
                 "movies": [
+                    {
+                        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257440718/bdc8d5cde58ee79507fc5d67758e3c6282ffc337/movie_600x337.jpg?t=1790774233",
+                        "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1912410/1636784225/ba11440f2fe3e439e0c7a5435bd98f2fd16e5b94/1790753840/dash_h264.mpd?t=1790774233",
+                        "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1912410/1636784225/ba11440f2fe3e439e0c7a5435bd98f2fd16e5b94/1790753840/hls_264_master.m3u8?t=1790774233"
+                    },
                     {
                         "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257403886/96c93505956c6945ef0703aedbb5564e5f08a743/movie_600x337.jpg?t=1787237977",
                         "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1912410/2008242599/958eb37af8b30b43d8134098d26e208d95ff69b4/1787218778/dash_h264.mpd?t=1787237977",
@@ -237727,7 +237970,7 @@
                         "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1912410/2116149921/55fe166d18ef99caeec33fb7cb26212a087d2262/1774000123/hls_264_master.m3u8?t=1774112403"
                     }
                 ],
-                "achievements_total": 32,
+                "achievements_total": 42,
                 "achievements_highlighted": [
                     {
                         "icon": "67c38a91b6389e6c46e1c315476af24c7649c0a2.jpg",
@@ -237922,95 +238165,101 @@
                 ]
             },
             "hoster_links": {
-                "FileDitch": [
-                    {
-                        "file_name": "MinecraftDungeonsII_Fix_Repair_GDK_Generic.rar",
-                        "direct_link": "https://itsfileditchfiles.st/balpha47/aab528fe621f301251c7/MinecraftDungeonsII_Fix_Repair_GDK_Generic.rar"
-                    },
-                    {
-                        "file_name": "Minecraft.Dungeons.II.v1.1.3.0-OFME.part1.rar",
-                        "direct_link": "https://itsfileditchfiles.st/balpha47/393619026c78dab529ca/Minecraft.Dungeons.II.v1.1.3.0-OFME.part1.rar"
-                    },
-                    {
-                        "file_name": "Minecraft.Dungeons.II.v1.1.3.0-OFME.part2.rar",
-                        "direct_link": "https://itsfileditchfiles.st/balpha47/acf2fb07c74218269634/Minecraft.Dungeons.II.v1.1.3.0-OFME.part2.rar"
-                    }
-                ],
                 "FileKeeper": [
                     {
                         "file_name": "MinecraftDungeonsII_Fix_Repair_GDK_Generic.rar",
-                        "direct_link": "https://filekeeper.net/fkr2k1xoylgc"
+                        "direct_link": "https://filekeeper.net/dlkn2y3qtwqe"
                     },
                     {
-                        "file_name": "Minecraft.Dungeons.II.v1.1.3.0-OFME.part1.rar",
-                        "direct_link": "https://filekeeper.net/ew1xkqw732kz"
+                        "file_name": "Minecraft.Dungeons.II.v1.2.2.0-OFME.part1.rar",
+                        "direct_link": "https://filekeeper.net/oqhn2b2lzh3j"
                     },
                     {
-                        "file_name": "Minecraft.Dungeons.II.v1.1.3.0-OFME.part2.rar",
-                        "direct_link": "https://filekeeper.net/ugot4ku66dkg"
+                        "file_name": "Minecraft.Dungeons.II.v1.2.2.0-OFME.part2.rar",
+                        "direct_link": "https://filekeeper.net/yon2izfjj0p7"
+                    },
+                    {
+                        "file_name": "Minecraft.Dungeons.II.v1.2.2.0-OFME.part3.rar",
+                        "direct_link": "https://filekeeper.net/5lqehelb4oqz"
                     }
                 ],
                 "Pixeldrain": [
                     {
                         "file_name": "MinecraftDungeonsII_Fix_Repair_GDK_Generic.rar",
-                        "direct_link": "https://pixeldrain.com/u/HYDxEdLQ"
+                        "direct_link": "https://pixeldrain.com/u/kyiWj1p1"
                     },
                     {
-                        "file_name": "Minecraft.Dungeons.II.v1.1.3.0-OFME.part1.rar",
-                        "direct_link": "https://pixeldrain.com/u/snbAkomS"
+                        "file_name": "Minecraft.Dungeons.II.v1.2.2.0-OFME.part1.rar",
+                        "direct_link": "https://pixeldrain.com/u/QPLXPuhj"
                     },
                     {
-                        "file_name": "Minecraft.Dungeons.II.v1.1.3.0-OFME.part2.rar",
-                        "direct_link": "https://pixeldrain.com/u/2VWzS2mJ"
+                        "file_name": "Minecraft.Dungeons.II.v1.2.2.0-OFME.part2.rar",
+                        "direct_link": "https://pixeldrain.com/u/xNyF59os"
+                    },
+                    {
+                        "file_name": "Minecraft.Dungeons.II.v1.2.2.0-OFME.part3.rar",
+                        "direct_link": "https://pixeldrain.com/u/mjfdfSKt"
                     }
                 ],
                 "Gofile": [
                     {
                         "file_name": "MinecraftDungeonsII_Fix_Repair_GDK_Generic.rar",
-                        "direct_link": "https://gofile.io/d/5dGwiRlZ"
+                        "direct_link": "https://gofile.io/d/gzbxHVy8"
                     },
                     {
-                        "file_name": "Minecraft.Dungeons.II.v1.1.3.0-OFME.part1.rar",
-                        "direct_link": "https://gofile.io/d/3UvwrV7L"
+                        "file_name": "Minecraft.Dungeons.II.v1.2.2.0-OFME.part1.rar",
+                        "direct_link": "https://gofile.io/d/OZs8ONZC"
                     },
                     {
-                        "file_name": "Minecraft.Dungeons.II.v1.1.3.0-OFME.part2.rar",
-                        "direct_link": "https://gofile.io/d/Ds0BuHgt"
+                        "file_name": "Minecraft.Dungeons.II.v1.2.2.0-OFME.part2.rar",
+                        "direct_link": "https://gofile.io/d/eqFivejs"
+                    },
+                    {
+                        "file_name": "Minecraft.Dungeons.II.v1.2.2.0-OFME.part3.rar",
+                        "direct_link": "https://gofile.io/d/qlMInJzZ"
                     }
                 ],
                 "VikingFile": [
                     {
                         "file_name": "MinecraftDungeonsII_Fix_Repair_GDK_Generic.rar",
-                        "direct_link": "https://vikingfile.com/f/w5NsHQvUU1"
+                        "direct_link": "https://vikingfile.com/f/XoPYSbpdif"
                     },
                     {
-                        "file_name": "Minecraft.Dungeons.II.v1.1.3.0-OFME.part1.rar",
-                        "direct_link": "https://vikingfile.com/f/osUXKiLiRI"
+                        "file_name": "Minecraft.Dungeons.II.v1.2.2.0-OFME.part1.rar",
+                        "direct_link": "https://vikingfile.com/f/U2PJ6z5Ina"
                     },
                     {
-                        "file_name": "Minecraft.Dungeons.II.v1.1.3.0-OFME.part2.rar",
-                        "direct_link": "https://vikingfile.com/f/bRz1p51bcN"
+                        "file_name": "Minecraft.Dungeons.II.v1.2.2.0-OFME.part2.rar",
+                        "direct_link": "https://vikingfile.com/f/AnenQ6Vps9"
+                    },
+                    {
+                        "file_name": "Minecraft.Dungeons.II.v1.2.2.0-OFME.part3.rar",
+                        "direct_link": "https://vikingfile.com/f/dC6Kivp8GQ"
                     }
                 ]
             },
-            "unique_hash": "ab15b51ea9f92e3c926e636a9b7c1879532c3dc1",
-            "fileSize": "8.96 GB",
-            "magnet": "magnet:?xt=urn:btih:ab15b51ea9f92e3c926e636a9b7c1879532c3dc1&dn=Minecraft%20Dungeons%20II&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337",
-            "torrent_file": "https://raw.githubusercontent.com/kauafpssx/The-Gaming-Rumble/games/torrents/batch_1/Minecraft.Dungeons.II.v1.1.1.0-OFME.torrent",
-            "created_at": "2026-09-29 11:31:33",
+            "unique_hash": "51672fb3fa8187b09cf65fbe626c1701986e0d65",
+            "fileSize": "10.25 GB",
+            "magnet": "magnet:?xt=urn:btih:51672fb3fa8187b09cf65fbe626c1701986e0d65&dn=Minecraft%20Dungeons%20II&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337",
+            "torrent_file": "https://raw.githubusercontent.com/kauafpssx/The-Gaming-Rumble/games/torrents/batch_1/Minecraft.Dungeons.II.v1.2.2.0-OFME.torrent",
+            "created_at": "2026-12-08 14:07:12",
             "webdav_updated_at": "Unknown",
             "files": [
                 {
-                    "name": "Fix Repair/MinecraftDungeonsII_Fix_Repair_GDK.rar",
-                    "size": "18.75 MB"
+                    "name": "Fix Repair/MinecraftDungeonsII_Fix_Repair_GDK_Generic.rar",
+                    "size": "10.02 MB"
                 },
                 {
-                    "name": "Minecraft.Dungeons.II.v1.1.1.0-OFME.part1.rar",
+                    "name": "Minecraft.Dungeons.II.v1.2.2.0-OFME.part1.rar",
                     "size": "5.00 GB"
                 },
                 {
-                    "name": "Minecraft.Dungeons.II.v1.1.1.0-OFME.part2.rar",
-                    "size": "3.94 GB"
+                    "name": "Minecraft.Dungeons.II.v1.2.2.0-OFME.part2.rar",
+                    "size": "5.00 GB"
+                },
+                {
+                    "name": "Minecraft.Dungeons.II.v1.2.2.0-OFME.part3.rar",
+                    "size": "250.80 MB"
                 }
             ],
             "comment": ""
@@ -276810,40 +277059,40 @@
         },
         {
             "title": "PAYDAY 3",
-            "page": 43,
+            "page": 46,
             "url": "https://online-fix.me/games/shooter/17335-payday-3-po-seti.html",
             "last_update": "2023-09-19T00:29:34+03:00",
             "release_date": "21.09.2023",
-            "update_info": "Обновлено 28 сентября 2026, 17:26. Игра обновлена до версии 1.0.0.0.998453.",
-            "update_date": "2026-09-28T17:26:00+03:00",
-            "formatted_update_date": "2026-09-28 17:26:00",
-            "scraped_at": "2026-09-29 18:46:42",
+            "update_info": "Обновлено Вчера, 20:27. Игра обновлена до версии 1.0.0.0.1036060. Добавлен Steam-Fix V2. Исправлена проблема с XboxLiveAuth.",
+            "update_date": null,
+            "formatted_update_date": null,
+            "scraped_at": "2026-12-09 00:09:55",
             "steam": {
                 "steam_appid": 1272080,
                 "match_score": 100,
                 "match_via": "canon",
-                "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272080/df3b5a72b1ca9308a37b5244ab516ddd5a3bb9d1/header_alt_assets_11.jpg?t=1790075084",
-                "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272080/bf26957f8cbc9ba68d341303e5fd76a803a1fb9a/capsule_184x69_alt_assets_11.jpg?t=1790075084",
-                "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272080/3dab46d5586d892c742efe3098d08ff4d664e122/page_bg_raw.jpg?t=1790075084",
+                "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272080/1d66ef7e731a18e40b037d39618f7c3dfd614a90/header.jpg?t=1795521559",
+                "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272080/42fb3a4c0a02e16c597a1b8a8490441a324e9863/capsule_184x69.jpg?t=1795521559",
+                "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272080/3dab46d5586d892c742efe3098d08ff4d664e122/page_bg_raw.jpg?t=1795521559",
                 "screenshots": [
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272080/93626c274e5b9c39a8662d6146ceeba626bca59c/ss_93626c274e5b9c39a8662d6146ceeba626bca59c.1920x1080.jpg?t=1790075084",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272080/ce3af6f81967e6afd7a7de31a58a6de282509402/ss_ce3af6f81967e6afd7a7de31a58a6de282509402.1920x1080.jpg?t=1790075084",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272080/74dcb90adc6833dae7d78f858908b9414413b8a4/ss_74dcb90adc6833dae7d78f858908b9414413b8a4.1920x1080.jpg?t=1790075084",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272080/a67dd2ca11fe6a25e62ae18b9baee361b7f07268/ss_a67dd2ca11fe6a25e62ae18b9baee361b7f07268.1920x1080.jpg?t=1790075084",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272080/6f4c97dca0102da8bb425974f6ef22d42a28cf33/ss_6f4c97dca0102da8bb425974f6ef22d42a28cf33.1920x1080.jpg?t=1790075084",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272080/a84f8526f6601a2d86de68136b140287f2243289/ss_a84f8526f6601a2d86de68136b140287f2243289.1920x1080.jpg?t=1790075084",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272080/50f5e0be90a3a71df4e8ffbc0146aa65695ecd57/ss_50f5e0be90a3a71df4e8ffbc0146aa65695ecd57.1920x1080.jpg?t=1790075084"
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272080/93626c274e5b9c39a8662d6146ceeba626bca59c/ss_93626c274e5b9c39a8662d6146ceeba626bca59c.1920x1080.jpg?t=1795521559",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272080/ce3af6f81967e6afd7a7de31a58a6de282509402/ss_ce3af6f81967e6afd7a7de31a58a6de282509402.1920x1080.jpg?t=1795521559",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272080/74dcb90adc6833dae7d78f858908b9414413b8a4/ss_74dcb90adc6833dae7d78f858908b9414413b8a4.1920x1080.jpg?t=1795521559",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272080/a67dd2ca11fe6a25e62ae18b9baee361b7f07268/ss_a67dd2ca11fe6a25e62ae18b9baee361b7f07268.1920x1080.jpg?t=1795521559",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272080/6f4c97dca0102da8bb425974f6ef22d42a28cf33/ss_6f4c97dca0102da8bb425974f6ef22d42a28cf33.1920x1080.jpg?t=1795521559",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272080/a84f8526f6601a2d86de68136b140287f2243289/ss_a84f8526f6601a2d86de68136b140287f2243289.1920x1080.jpg?t=1795521559",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272080/50f5e0be90a3a71df4e8ffbc0146aa65695ecd57/ss_50f5e0be90a3a71df4e8ffbc0146aa65695ecd57.1920x1080.jpg?t=1795521559"
                 ],
                 "movies": [
                     {
-                        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257290401/fecdfb9a45971ad63d98ccb3e34f94ea09c39109/movie_600x337.jpg?t=1771544509",
-                        "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1272080/658966038/3ae143288eeee5373ceca4b8dc498f875b7b52f5/1771527807/dash_h264.mpd?t=1771544509",
-                        "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1272080/658966038/3ae143288eeee5373ceca4b8dc498f875b7b52f5/1771527807/hls_264_master.m3u8?t=1771544509"
+                        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257290401/fecdfb9a45971ad63d98ccb3e34f94ea09c39109/movie_600x337.jpg?t=1794297036",
+                        "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1272080/658966038/3ae143288eeee5373ceca4b8dc498f875b7b52f5/1771527807/dash_h264.mpd?t=1794297036",
+                        "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1272080/658966038/3ae143288eeee5373ceca4b8dc498f875b7b52f5/1771527807/hls_264_master.m3u8?t=1794297036"
                     },
                     {
-                        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257430687/627a02f64c7c44aaccfeeea1e70f1b74c1511fed/movie_600x337.jpg?t=1790075083",
-                        "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1272080/1663523956/3e9d4e84d0fe91a09b9f785ee4043c750dbfb558/1790001240/dash_h264.mpd?t=1790075083",
-                        "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1272080/1663523956/3e9d4e84d0fe91a09b9f785ee4043c750dbfb558/1790001240/hls_264_master.m3u8?t=1790075083"
+                        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257520651/b9c70497b7a2eac56c38192efa4bb10747593903/movie_600x337.jpg?t=1795521558",
+                        "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1272080/1117554379/251c2020a0f780fc5e862fed69996705640f6798/1795520767/dash_h264.mpd?t=1795521558",
+                        "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1272080/1117554379/251c2020a0f780fc5e862fed69996705640f6798/1795520767/hls_264_master.m3u8?t=1795521558"
                     },
                     {
                         "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257080603/ac73f1eef6b43f5e15c12cdc513cb88152df5f9f/movie_600x337.jpg?t=1733845211",
@@ -277060,238 +277309,200 @@
                 ]
             },
             "hoster_links": {
-                "FileDitch": [
-                    {
-                        "file_name": "PAYDAY3_Fix_Repair_Steam_Generic.rar",
-                        "direct_link": "https://fileditchfiles.st/balpha23/6a692573ce064ed45560/PAYDAY3_Fix_Repair_Steam_Generic.rar"
-                    },
-                    {
-                        "file_name": "PAYDAY.3.v1.0.0.0.998453-OFME.part01.rar",
-                        "direct_link": "https://fileditchfiles.st/balpha23/0960a29bfd4bd47c55f7/PAYDAY.3.v1.0.0.0.998453-OFME.part01.rar"
-                    },
-                    {
-                        "file_name": "PAYDAY.3.v1.0.0.0.998453-OFME.part02.rar",
-                        "direct_link": "https://fileditchfiles.st/balpha23/4780e2e3bad3a8a8602b/PAYDAY.3.v1.0.0.0.998453-OFME.part02.rar"
-                    },
-                    {
-                        "file_name": "PAYDAY.3.v1.0.0.0.998453-OFME.part03.rar",
-                        "direct_link": "https://fileditchfiles.st/balpha23/808a6bfd69355657effe/PAYDAY.3.v1.0.0.0.998453-OFME.part03.rar"
-                    },
-                    {
-                        "file_name": "PAYDAY.3.v1.0.0.0.998453-OFME.part04.rar",
-                        "direct_link": "https://fileditchfiles.st/balpha23/3bded8746ba9754d6105/PAYDAY.3.v1.0.0.0.998453-OFME.part04.rar"
-                    },
-                    {
-                        "file_name": "PAYDAY.3.v1.0.0.0.998453-OFME.part05.rar",
-                        "direct_link": "https://fileditchfiles.st/balpha23/91bf73fdbac19c145bbf/PAYDAY.3.v1.0.0.0.998453-OFME.part05.rar"
-                    },
-                    {
-                        "file_name": "PAYDAY.3.v1.0.0.0.998453-OFME.part06.rar",
-                        "direct_link": "https://fileditchfiles.st/balpha23/a5ca8d6e81ff74231a11/PAYDAY.3.v1.0.0.0.998453-OFME.part06.rar"
-                    },
-                    {
-                        "file_name": "PAYDAY.3.v1.0.0.0.998453-OFME.part07.rar",
-                        "direct_link": "https://fileditchfiles.st/balpha23/51e56e03629283ccee21/PAYDAY.3.v1.0.0.0.998453-OFME.part07.rar"
-                    },
-                    {
-                        "file_name": "PAYDAY.3.v1.0.0.0.998453-OFME.part08.rar",
-                        "direct_link": "https://fileditchfiles.st/balpha23/f753d91a866e16f258e7/PAYDAY.3.v1.0.0.0.998453-OFME.part08.rar"
-                    }
-                ],
                 "FileKeeper": [
                     {
-                        "file_name": "PAYDAY3_Fix_Repair_Steam_Generic.rar",
-                        "direct_link": "https://filekeeper.net/vas6wasgea3y"
+                        "file_name": "PAYDAY3_Fix_Repair_Steam_V2_Generic.rar",
+                        "direct_link": "https://filekeeper.net/7d30u7pddxyn"
                     },
                     {
-                        "file_name": "PAYDAY.3.v1.0.0.0.998453-OFME.part01.rar",
-                        "direct_link": "https://filekeeper.net/xzmxt9t68zfa"
+                        "file_name": "PAYDAY.3.v1.0.0.0.1036060-OFME.part01.rar",
+                        "direct_link": "https://filekeeper.net/upetfj8vwwe0"
                     },
                     {
-                        "file_name": "PAYDAY.3.v1.0.0.0.998453-OFME.part02.rar",
-                        "direct_link": "https://filekeeper.net/fcdmocggt8xe"
+                        "file_name": "PAYDAY.3.v1.0.0.0.1036060-OFME.part02.rar",
+                        "direct_link": "https://filekeeper.net/gqru353ig4ze"
                     },
                     {
-                        "file_name": "PAYDAY.3.v1.0.0.0.998453-OFME.part03.rar",
-                        "direct_link": "https://filekeeper.net/i5bgfckcde0w"
+                        "file_name": "PAYDAY.3.v1.0.0.0.1036060-OFME.part03.rar",
+                        "direct_link": "https://filekeeper.net/v3890wv95tqz"
                     },
                     {
-                        "file_name": "PAYDAY.3.v1.0.0.0.998453-OFME.part04.rar",
-                        "direct_link": "https://filekeeper.net/tp0lm2dgiqg0"
+                        "file_name": "PAYDAY.3.v1.0.0.0.1036060-OFME.part04.rar",
+                        "direct_link": "https://filekeeper.net/u2v2zshuemhq"
                     },
                     {
-                        "file_name": "PAYDAY.3.v1.0.0.0.998453-OFME.part05.rar",
-                        "direct_link": "https://filekeeper.net/rn77q8u1nzhb"
+                        "file_name": "PAYDAY.3.v1.0.0.0.1036060-OFME.part05.rar",
+                        "direct_link": "https://filekeeper.net/zwfoe4pkilrq"
                     },
                     {
-                        "file_name": "PAYDAY.3.v1.0.0.0.998453-OFME.part06.rar",
-                        "direct_link": "https://filekeeper.net/t2v4epe52y5d"
+                        "file_name": "PAYDAY.3.v1.0.0.0.1036060-OFME.part06.rar",
+                        "direct_link": "https://filekeeper.net/u0b5u1sxoq3h"
                     },
                     {
-                        "file_name": "PAYDAY.3.v1.0.0.0.998453-OFME.part07.rar",
-                        "direct_link": "https://filekeeper.net/19bzv9vh9oo1"
+                        "file_name": "PAYDAY.3.v1.0.0.0.1036060-OFME.part07.rar",
+                        "direct_link": "https://filekeeper.net/2lwfd6mt0g5z"
                     },
                     {
-                        "file_name": "PAYDAY.3.v1.0.0.0.998453-OFME.part08.rar",
-                        "direct_link": "https://filekeeper.net/ppel2mmuz388"
+                        "file_name": "PAYDAY.3.v1.0.0.0.1036060-OFME.part08.rar",
+                        "direct_link": "https://filekeeper.net/mkz1uantbrfc"
                     }
                 ],
                 "Pixeldrain": [
                     {
-                        "file_name": "PAYDAY3_Fix_Repair_Steam_Generic.rar",
-                        "direct_link": "https://pixeldrain.com/u/uN1HtNZy"
+                        "file_name": "PAYDAY3_Fix_Repair_Steam_V2_Generic.rar",
+                        "direct_link": "https://pixeldrain.com/u/SR2XQo3W"
                     },
                     {
-                        "file_name": "PAYDAY.3.v1.0.0.0.998453-OFME.part01.rar",
-                        "direct_link": "https://pixeldrain.com/u/dprcBpqq"
+                        "file_name": "PAYDAY.3.v1.0.0.0.1036060-OFME.part01.rar",
+                        "direct_link": "https://pixeldrain.com/u/nxZxgeNU"
                     },
                     {
-                        "file_name": "PAYDAY.3.v1.0.0.0.998453-OFME.part02.rar",
-                        "direct_link": "https://pixeldrain.com/u/kSUTUNxZ"
+                        "file_name": "PAYDAY.3.v1.0.0.0.1036060-OFME.part02.rar",
+                        "direct_link": "https://pixeldrain.com/u/6xFBUAEU"
                     },
                     {
-                        "file_name": "PAYDAY.3.v1.0.0.0.998453-OFME.part03.rar",
-                        "direct_link": "https://pixeldrain.com/u/1rJqRDjV"
+                        "file_name": "PAYDAY.3.v1.0.0.0.1036060-OFME.part03.rar",
+                        "direct_link": "https://pixeldrain.com/u/vCdZPJoV"
                     },
                     {
-                        "file_name": "PAYDAY.3.v1.0.0.0.998453-OFME.part04.rar",
-                        "direct_link": "https://pixeldrain.com/u/HU9YnSvJ"
+                        "file_name": "PAYDAY.3.v1.0.0.0.1036060-OFME.part04.rar",
+                        "direct_link": "https://pixeldrain.com/u/s3xHGnaa"
                     },
                     {
-                        "file_name": "PAYDAY.3.v1.0.0.0.998453-OFME.part05.rar",
-                        "direct_link": "https://pixeldrain.com/u/xpb1irwn"
+                        "file_name": "PAYDAY.3.v1.0.0.0.1036060-OFME.part05.rar",
+                        "direct_link": "https://pixeldrain.com/u/Rkv4aLbK"
                     },
                     {
-                        "file_name": "PAYDAY.3.v1.0.0.0.998453-OFME.part06.rar",
-                        "direct_link": "https://pixeldrain.com/u/nTD8NQGu"
+                        "file_name": "PAYDAY.3.v1.0.0.0.1036060-OFME.part06.rar",
+                        "direct_link": "https://pixeldrain.com/u/fVby5LJH"
                     },
                     {
-                        "file_name": "PAYDAY.3.v1.0.0.0.998453-OFME.part07.rar",
-                        "direct_link": "https://pixeldrain.com/u/oK1Z9rkF"
+                        "file_name": "PAYDAY.3.v1.0.0.0.1036060-OFME.part07.rar",
+                        "direct_link": "https://pixeldrain.com/u/U72J1ovp"
                     },
                     {
-                        "file_name": "PAYDAY.3.v1.0.0.0.998453-OFME.part08.rar",
-                        "direct_link": "https://pixeldrain.com/u/dsLBx5V8"
+                        "file_name": "PAYDAY.3.v1.0.0.0.1036060-OFME.part08.rar",
+                        "direct_link": "https://pixeldrain.com/u/Re9atyBw"
                     }
                 ],
                 "Gofile": [
                     {
-                        "file_name": "PAYDAY3_Fix_Repair_Steam_Generic.rar",
-                        "direct_link": "https://gofile.io/d/8YE4jGNp"
+                        "file_name": "PAYDAY3_Fix_Repair_Steam_V2_Generic.rar",
+                        "direct_link": "https://gofile.io/d/1Qtn6Dod"
                     },
                     {
-                        "file_name": "PAYDAY.3.v1.0.0.0.998453-OFME.part01.rar",
-                        "direct_link": "https://gofile.io/d/MFogHtSR"
+                        "file_name": "PAYDAY.3.v1.0.0.0.1036060-OFME.part01.rar",
+                        "direct_link": "https://gofile.io/d/SHZ2K9AR"
                     },
                     {
-                        "file_name": "PAYDAY.3.v1.0.0.0.998453-OFME.part02.rar",
-                        "direct_link": "https://gofile.io/d/wpjHFwLA"
+                        "file_name": "PAYDAY.3.v1.0.0.0.1036060-OFME.part02.rar",
+                        "direct_link": "https://gofile.io/d/kTHvtQVf"
                     },
                     {
-                        "file_name": "PAYDAY.3.v1.0.0.0.998453-OFME.part03.rar",
-                        "direct_link": "https://gofile.io/d/FRbyF52X"
+                        "file_name": "PAYDAY.3.v1.0.0.0.1036060-OFME.part03.rar",
+                        "direct_link": "https://gofile.io/d/VW1PPpgY"
                     },
                     {
-                        "file_name": "PAYDAY.3.v1.0.0.0.998453-OFME.part04.rar",
-                        "direct_link": "https://gofile.io/d/2evAhzkR"
+                        "file_name": "PAYDAY.3.v1.0.0.0.1036060-OFME.part04.rar",
+                        "direct_link": "https://gofile.io/d/QB0ggE3A"
                     },
                     {
-                        "file_name": "PAYDAY.3.v1.0.0.0.998453-OFME.part05.rar",
-                        "direct_link": "https://gofile.io/d/ZXwjcQgu"
+                        "file_name": "PAYDAY.3.v1.0.0.0.1036060-OFME.part05.rar",
+                        "direct_link": "https://gofile.io/d/AlLeT6L9"
                     },
                     {
-                        "file_name": "PAYDAY.3.v1.0.0.0.998453-OFME.part06.rar",
-                        "direct_link": "https://gofile.io/d/muToQoLj"
+                        "file_name": "PAYDAY.3.v1.0.0.0.1036060-OFME.part06.rar",
+                        "direct_link": "https://gofile.io/d/vMuWyLcO"
                     },
                     {
-                        "file_name": "PAYDAY.3.v1.0.0.0.998453-OFME.part07.rar",
-                        "direct_link": "https://gofile.io/d/Js6psDt8"
+                        "file_name": "PAYDAY.3.v1.0.0.0.1036060-OFME.part07.rar",
+                        "direct_link": "https://gofile.io/d/QVD9GWGb"
                     },
                     {
-                        "file_name": "PAYDAY.3.v1.0.0.0.998453-OFME.part08.rar",
-                        "direct_link": "https://gofile.io/d/6UejduAJ"
+                        "file_name": "PAYDAY.3.v1.0.0.0.1036060-OFME.part08.rar",
+                        "direct_link": "https://gofile.io/d/C4jBJD6p"
                     }
                 ],
                 "VikingFile": [
                     {
-                        "file_name": "PAYDAY3_Fix_Repair_Steam_Generic.rar",
-                        "direct_link": "https://vikingfile.com/f/DqkU3sK0nU"
+                        "file_name": "PAYDAY3_Fix_Repair_Steam_V2_Generic.rar",
+                        "direct_link": "https://vikingfile.com/f/FZur1y89qY"
                     },
                     {
-                        "file_name": "PAYDAY.3.v1.0.0.0.998453-OFME.part01.rar",
-                        "direct_link": "https://vikingfile.com/f/jq89nmnJ80"
+                        "file_name": "PAYDAY.3.v1.0.0.0.1036060-OFME.part01.rar",
+                        "direct_link": "https://vikingfile.com/f/Qf2XZe9bx9"
                     },
                     {
-                        "file_name": "PAYDAY.3.v1.0.0.0.998453-OFME.part02.rar",
-                        "direct_link": "https://vikingfile.com/f/eEGVJluV5n"
+                        "file_name": "PAYDAY.3.v1.0.0.0.1036060-OFME.part02.rar",
+                        "direct_link": "https://vikingfile.com/f/HzNivXk4b5"
                     },
                     {
-                        "file_name": "PAYDAY.3.v1.0.0.0.998453-OFME.part03.rar",
-                        "direct_link": "https://vikingfile.com/f/2jzbWkhwZH"
+                        "file_name": "PAYDAY.3.v1.0.0.0.1036060-OFME.part03.rar",
+                        "direct_link": "https://vikingfile.com/f/cpyTirEmtY"
                     },
                     {
-                        "file_name": "PAYDAY.3.v1.0.0.0.998453-OFME.part04.rar",
-                        "direct_link": "https://vikingfile.com/f/LMsWbEhtzo"
+                        "file_name": "PAYDAY.3.v1.0.0.0.1036060-OFME.part04.rar",
+                        "direct_link": "https://vikingfile.com/f/Krum9puIZJ"
                     },
                     {
-                        "file_name": "PAYDAY.3.v1.0.0.0.998453-OFME.part05.rar",
-                        "direct_link": "https://vikingfile.com/f/IGtKKbC0Ws"
+                        "file_name": "PAYDAY.3.v1.0.0.0.1036060-OFME.part05.rar",
+                        "direct_link": "https://vikingfile.com/f/IeF1e14gJT"
                     },
                     {
-                        "file_name": "PAYDAY.3.v1.0.0.0.998453-OFME.part06.rar",
-                        "direct_link": "https://vikingfile.com/f/0kbKK49MxH"
+                        "file_name": "PAYDAY.3.v1.0.0.0.1036060-OFME.part06.rar",
+                        "direct_link": "https://vikingfile.com/f/lHjK10Yvak"
                     },
                     {
-                        "file_name": "PAYDAY.3.v1.0.0.0.998453-OFME.part07.rar",
-                        "direct_link": "https://vikingfile.com/f/6ULHg5jMwM"
+                        "file_name": "PAYDAY.3.v1.0.0.0.1036060-OFME.part07.rar",
+                        "direct_link": "https://vikingfile.com/f/eq1q05SEUU"
                     },
                     {
-                        "file_name": "PAYDAY.3.v1.0.0.0.998453-OFME.part08.rar",
-                        "direct_link": "https://vikingfile.com/f/W7iRFZRWWk"
+                        "file_name": "PAYDAY.3.v1.0.0.0.1036060-OFME.part08.rar",
+                        "direct_link": "https://vikingfile.com/f/6Pdf7Ooh2U"
                     }
                 ]
             },
-            "unique_hash": "d92c8ff9bf49b1797b1a2580d01222bc089a5a07",
-            "fileSize": "36.53 GB",
-            "magnet": "magnet:?xt=urn:btih:d92c8ff9bf49b1797b1a2580d01222bc089a5a07&dn=PAYDAY%203&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337",
-            "torrent_file": "https://raw.githubusercontent.com/kauafpssx/The-Gaming-Rumble/games/torrents/batch_43/PAYDAY.3.v1.0.0.0.998453-OFME.torrent",
-            "created_at": "2026-09-28 11:51:15",
+            "unique_hash": "87b7b13f0ef667a52279e7afcec8d04374996c02",
+            "fileSize": "37.82 GB",
+            "magnet": "magnet:?xt=urn:btih:87b7b13f0ef667a52279e7afcec8d04374996c02&dn=PAYDAY%203&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337",
+            "torrent_file": "https://raw.githubusercontent.com/kauafpssx/The-Gaming-Rumble/games/torrents/batch_46/PAYDAY.3.v1.0.0.0.1036060-OFME.torrent",
+            "created_at": "2026-12-08 14:10:20",
             "webdav_updated_at": "Unknown",
             "files": [
                 {
-                    "name": "Fix Repair/PAYDAY3_Fix_Repair_Steam_Generic.rar",
-                    "size": "37.01 MB"
+                    "name": "Fix Repair/PAYDAY3_Fix_Repair_Steam_V2_Generic.rar",
+                    "size": "33.18 MB"
                 },
                 {
-                    "name": "PAYDAY.3.v1.0.0.0.998453-OFME.part01.rar",
+                    "name": "PAYDAY.3.v1.0.0.0.1036060-OFME.part04.rar",
                     "size": "5.00 GB"
                 },
                 {
-                    "name": "PAYDAY.3.v1.0.0.0.998453-OFME.part02.rar",
+                    "name": "PAYDAY.3.v1.0.0.0.1036060-OFME.part05.rar",
                     "size": "5.00 GB"
                 },
                 {
-                    "name": "PAYDAY.3.v1.0.0.0.998453-OFME.part03.rar",
+                    "name": "PAYDAY.3.v1.0.0.0.1036060-OFME.part06.rar",
                     "size": "5.00 GB"
                 },
                 {
-                    "name": "PAYDAY.3.v1.0.0.0.998453-OFME.part08.rar",
-                    "size": "1.49 GB"
-                },
-                {
-                    "name": "PAYDAY.3.v1.0.0.0.998453-OFME.part04.rar",
+                    "name": "PAYDAY.3.v1.0.0.0.1036060-OFME.part07.rar",
                     "size": "5.00 GB"
                 },
                 {
-                    "name": "PAYDAY.3.v1.0.0.0.998453-OFME.part05.rar",
+                    "name": "PAYDAY.3.v1.0.0.0.1036060-OFME.part08.rar",
+                    "size": "2.79 GB"
+                },
+                {
+                    "name": "PAYDAY.3.v1.0.0.0.1036060-OFME.part01.rar",
                     "size": "5.00 GB"
                 },
                 {
-                    "name": "PAYDAY.3.v1.0.0.0.998453-OFME.part06.rar",
+                    "name": "PAYDAY.3.v1.0.0.0.1036060-OFME.part02.rar",
                     "size": "5.00 GB"
                 },
                 {
-                    "name": "PAYDAY.3.v1.0.0.0.998453-OFME.part07.rar",
+                    "name": "PAYDAY.3.v1.0.0.0.1036060-OFME.part03.rar",
                     "size": "5.00 GB"
                 }
             ],
@@ -286480,72 +286691,57 @@
         },
         {
             "title": "Phasmophobia",
-            "page": 84,
+            "page": 85,
             "url": "https://online-fix.me/games/vr/16481-phasmophobia-po-seti.html",
             "last_update": "2020-09-23T04:49:45+03:00",
             "release_date": "18.09.2020",
-            "update_info": "Обновлено 10 ноября 2026, 16:51. Игра обновлена до версии 0.19.1.0.",
-            "update_date": "2026-11-10T16:51:00+03:00",
-            "formatted_update_date": "2026-11-10 16:51:00",
-            "scraped_at": "2026-11-11 20:59:10",
+            "update_info": "Обновлено Вчера, 20:30. Игра обновлена до версии 0.21.0.0. Добавлен Steam-Fix V3.",
+            "update_date": null,
+            "formatted_update_date": null,
+            "scraped_at": "2026-12-09 00:11:03",
             "steam": {
                 "steam_appid": 739630,
                 "match_score": 100,
                 "match_via": "canon",
-                "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/c227a2855aba60f3657bc0c3a46515b8c41fb2b6/header.jpg?t=1794312564",
-                "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/0268c77668d5643d3f2c19e67e92e252fdfe6c7f/capsule_184x69.jpg?t=1794312564",
-                "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/5da0fc03de9b5ed477f3eb1702d429783a9b4d80/page_bg_raw.jpg?t=1794312564",
+                "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/b43d958e243f086ae7c1903d17e30cc9edd0baaa/header_alt_assets_15.jpg?t=1796737201",
+                "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/dfe7779943983fee5396b02bae457295668f44ff/capsule_184x69_alt_assets_15.jpg?t=1796737201",
+                "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/5da0fc03de9b5ed477f3eb1702d429783a9b4d80/page_bg_raw.jpg?t=1796737201",
                 "screenshots": [
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/ec30a770064ea10c2bcfb1b3002a3dbd086be516/ss_ec30a770064ea10c2bcfb1b3002a3dbd086be516.1920x1080.jpg?t=1794312564",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/e9b67c7a3744a36cd5cc29adc13c6caaa4172e26/ss_e9b67c7a3744a36cd5cc29adc13c6caaa4172e26.1920x1080.jpg?t=1794312564",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/1ec54d1d45005e5ddd8360b05e5bbdea3a9090f2/ss_1ec54d1d45005e5ddd8360b05e5bbdea3a9090f2.1920x1080.jpg?t=1794312564",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/71f1c151812f056bdbf1aa0c0d5779bb12f31a2a/ss_71f1c151812f056bdbf1aa0c0d5779bb12f31a2a.1920x1080.jpg?t=1794312564",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/36bacb3935192ddacb4259cc964ab6e6f4be2d44/ss_36bacb3935192ddacb4259cc964ab6e6f4be2d44.1920x1080.jpg?t=1794312564",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/a1a0840e05ff4007115fa2e51f725d1f1a9860c9/ss_a1a0840e05ff4007115fa2e51f725d1f1a9860c9.1920x1080.jpg?t=1794312564",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/9b0d8ac993bb1ea847a3d20d3d4ffa7066a6acfa/ss_9b0d8ac993bb1ea847a3d20d3d4ffa7066a6acfa.1920x1080.jpg?t=1794312564",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/991c0843b74e4ef860a14474276feac06264a9e8/ss_991c0843b74e4ef860a14474276feac06264a9e8.1920x1080.jpg?t=1794312564",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/88b5de0f4adc766378738a9b72f622121b8d3d09/ss_88b5de0f4adc766378738a9b72f622121b8d3d09.1920x1080.jpg?t=1794312564",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/1e5e39f5863d55e85f8d529ec8dfd2be783a5fa8/ss_1e5e39f5863d55e85f8d529ec8dfd2be783a5fa8.1920x1080.jpg?t=1794312564",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/ff19db931b4718a0677e88320775c2905bd1f1d6/ss_ff19db931b4718a0677e88320775c2905bd1f1d6.1920x1080.jpg?t=1794312564",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/371bce1def08fec2cebf6281a3e2ee12804aa353/ss_371bce1def08fec2cebf6281a3e2ee12804aa353.1920x1080.jpg?t=1794312564",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/7322b8bb35934e5f07da19890cd4eae834dcf8f1/ss_7322b8bb35934e5f07da19890cd4eae834dcf8f1.1920x1080.jpg?t=1794312564",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/a0385cab46f1e6a056c90298a15877d989af2c93/ss_a0385cab46f1e6a056c90298a15877d989af2c93.1920x1080.jpg?t=1794312564",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/4c5c8c8dd54df6c9a157491e6611ede792e97526/ss_4c5c8c8dd54df6c9a157491e6611ede792e97526.1920x1080.jpg?t=1794312564",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/241a8c4fdd0ec97dac875e6a5844072ee7e0dd06/ss_241a8c4fdd0ec97dac875e6a5844072ee7e0dd06.1920x1080.jpg?t=1794312564",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/e0b028b74f800b3430d38241d094298084a72d65/ss_e0b028b74f800b3430d38241d094298084a72d65.1920x1080.jpg?t=1794312564",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/f7377b2dd2e388a76ae48f398630b4b4e5144248/ss_f7377b2dd2e388a76ae48f398630b4b4e5144248.1920x1080.jpg?t=1794312564",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/acdac8ad19ea0b6e590289be19d8dfe8583755e0/ss_acdac8ad19ea0b6e590289be19d8dfe8583755e0.1920x1080.jpg?t=1794312564",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/29a2671fcb0e777716179f3785c46a44321da740/ss_29a2671fcb0e777716179f3785c46a44321da740.1920x1080.jpg?t=1794312564",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/d9b7ad78395d57059888c523a128d176f34170c6/ss_d9b7ad78395d57059888c523a128d176f34170c6.1920x1080.jpg?t=1794312564",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/0c0387722ef1e2eba31d41d7ece23d3c6927bca9/ss_0c0387722ef1e2eba31d41d7ece23d3c6927bca9.1920x1080.jpg?t=1794312564",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/ss_c88170bed9bf8690963323d20e3f9e836cb9aed9.1920x1080.jpg?t=1794312564",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/ss_f0377c02897de8831a5f032f13a6dc0f994516d5.1920x1080.jpg?t=1794312564",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/ss_ce1062b9312afbc12000f980087ede8fa718445d.1920x1080.jpg?t=1794312564",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/ss_8032ff1ebe2aad6871c45b30458d7a6c868f2212.1920x1080.jpg?t=1794312564",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/ss_b446d0ca191cf5a183ac3cc9538a59aa7575c14c.1920x1080.jpg?t=1794312564",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/ss_dcf3fde71a8104c068d9fd1c122361af9677737a.1920x1080.jpg?t=1794312564",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/ss_d33aaa88ff7429590a1ead0b9cced32df2c38696.1920x1080.jpg?t=1794312564",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/8b2b8ca8199e35d72db5b0ead8ed61f6851e4be2/ss_8b2b8ca8199e35d72db5b0ead8ed61f6851e4be2.1920x1080.jpg?t=1794312564",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/f15e3bdbc0355ab3f9b3aeb884a7614952a5241c/ss_f15e3bdbc0355ab3f9b3aeb884a7614952a5241c.1920x1080.jpg?t=1794312564",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/4900e0d62fb9c53f857fb0206b303386a3920a4f/ss_4900e0d62fb9c53f857fb0206b303386a3920a4f.1920x1080.jpg?t=1794312564",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/f961cbaa74d2314342c97561c9518c4d754bd47d/ss_f961cbaa74d2314342c97561c9518c4d754bd47d.1920x1080.jpg?t=1794312564",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/0ca048af52323d3849b083e6bcb023f6919298f9/ss_0ca048af52323d3849b083e6bcb023f6919298f9.1920x1080.jpg?t=1794312564",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/745697d21e9401cdf0d041cf6533e02f6fe56648/ss_745697d21e9401cdf0d041cf6533e02f6fe56648.1920x1080.jpg?t=1794312564",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/6d7ef017cfa3dbe3bc1ac8dcb03c8bec2b0b1851/ss_6d7ef017cfa3dbe3bc1ac8dcb03c8bec2b0b1851.1920x1080.jpg?t=1794312564",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/00ed74e76b5c71aea2eef92d6fea5d9dff30c6b3/ss_00ed74e76b5c71aea2eef92d6fea5d9dff30c6b3.1920x1080.jpg?t=1794312564",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/2f40b555fa36925c751fba4a9592f1b4a0ca0383/ss_2f40b555fa36925c751fba4a9592f1b4a0ca0383.1920x1080.jpg?t=1794312564",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/d2072eb10221ed12873f7e38f4df044525ad6b59/ss_d2072eb10221ed12873f7e38f4df044525ad6b59.1920x1080.jpg?t=1794312564",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/b1ceb2bc8fda368ed0e3194b14e70e8b5d93e582/ss_b1ceb2bc8fda368ed0e3194b14e70e8b5d93e582.1920x1080.jpg?t=1794312564",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/44c13e5266bd81371512d8b4f635e769716b5cb0/ss_44c13e5266bd81371512d8b4f635e769716b5cb0.1920x1080.jpg?t=1794312564",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/27e461c9b68633f1da080b8a6e3664338f103c49/ss_27e461c9b68633f1da080b8a6e3664338f103c49.1920x1080.jpg?t=1794312564",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/a4d2fd6a32d4d558ebdbbb0e397f64319b57a28e/ss_a4d2fd6a32d4d558ebdbbb0e397f64319b57a28e.1920x1080.jpg?t=1794312564",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/ee1cfbd7042ed417ea26fb24af74a3db494d4907/ss_ee1cfbd7042ed417ea26fb24af74a3db494d4907.1920x1080.jpg?t=1794312564",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/41b6c74bebfe1eaed9835dea144d332967299d8b/ss_41b6c74bebfe1eaed9835dea144d332967299d8b.1920x1080.jpg?t=1794312564",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/79534cd8acc03448dc852c3b61da5ff2e17d3821/ss_79534cd8acc03448dc852c3b61da5ff2e17d3821.1920x1080.jpg?t=1794312564",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/608c4474a61db006e2424ccb8e2ec5bc25838dfc/ss_608c4474a61db006e2424ccb8e2ec5bc25838dfc.1920x1080.jpg?t=1794312564",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/58dbaebf4a4d969c85abf9681f167fbe70cbd362/ss_58dbaebf4a4d969c85abf9681f167fbe70cbd362.1920x1080.jpg?t=1794312564"
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/59dae9ceff1db372fe9b0f7f19c0e8bddce11c46/ss_59dae9ceff1db372fe9b0f7f19c0e8bddce11c46.1920x1080.jpg?t=1796737201",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/13efc45400ff83e575bd54ebba14ac376000f0ff/ss_13efc45400ff83e575bd54ebba14ac376000f0ff.1920x1080.jpg?t=1796737201",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/721f4bad5bf1e14a3ed15a4e93949916d4e3afcc/ss_721f4bad5bf1e14a3ed15a4e93949916d4e3afcc.1920x1080.jpg?t=1796737201",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/ccede5587e5ce8f26a49a1ad79b0027c7917b923/ss_ccede5587e5ce8f26a49a1ad79b0027c7917b923.1920x1080.jpg?t=1796737201",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/e698e68f010dba60e01ea3a6f805859dc8546461/ss_e698e68f010dba60e01ea3a6f805859dc8546461.1920x1080.jpg?t=1796737201",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/ec30a770064ea10c2bcfb1b3002a3dbd086be516/ss_ec30a770064ea10c2bcfb1b3002a3dbd086be516.1920x1080.jpg?t=1796737201",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/e9b67c7a3744a36cd5cc29adc13c6caaa4172e26/ss_e9b67c7a3744a36cd5cc29adc13c6caaa4172e26.1920x1080.jpg?t=1796737201",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/9b0d8ac993bb1ea847a3d20d3d4ffa7066a6acfa/ss_9b0d8ac993bb1ea847a3d20d3d4ffa7066a6acfa.1920x1080.jpg?t=1796737201",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/88b5de0f4adc766378738a9b72f622121b8d3d09/ss_88b5de0f4adc766378738a9b72f622121b8d3d09.1920x1080.jpg?t=1796737201",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/7322b8bb35934e5f07da19890cd4eae834dcf8f1/ss_7322b8bb35934e5f07da19890cd4eae834dcf8f1.1920x1080.jpg?t=1796737201",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/241a8c4fdd0ec97dac875e6a5844072ee7e0dd06/ss_241a8c4fdd0ec97dac875e6a5844072ee7e0dd06.1920x1080.jpg?t=1796737201",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/e0b028b74f800b3430d38241d094298084a72d65/ss_e0b028b74f800b3430d38241d094298084a72d65.1920x1080.jpg?t=1796737201",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/29a2671fcb0e777716179f3785c46a44321da740/ss_29a2671fcb0e777716179f3785c46a44321da740.1920x1080.jpg?t=1796737201",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/ss_8032ff1ebe2aad6871c45b30458d7a6c868f2212.1920x1080.jpg?t=1796737201",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/ss_b446d0ca191cf5a183ac3cc9538a59aa7575c14c.1920x1080.jpg?t=1796737201",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/ss_dcf3fde71a8104c068d9fd1c122361af9677737a.1920x1080.jpg?t=1796737201",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/6d7ef017cfa3dbe3bc1ac8dcb03c8bec2b0b1851/ss_6d7ef017cfa3dbe3bc1ac8dcb03c8bec2b0b1851.1920x1080.jpg?t=1796737201",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/2f40b555fa36925c751fba4a9592f1b4a0ca0383/ss_2f40b555fa36925c751fba4a9592f1b4a0ca0383.1920x1080.jpg?t=1796737201",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/b1ceb2bc8fda368ed0e3194b14e70e8b5d93e582/ss_b1ceb2bc8fda368ed0e3194b14e70e8b5d93e582.1920x1080.jpg?t=1796737201",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/41b6c74bebfe1eaed9835dea144d332967299d8b/ss_41b6c74bebfe1eaed9835dea144d332967299d8b.1920x1080.jpg?t=1796737201",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/d6cdcab80b80ce3aca141965fb725c8554a80ec3/ss_d6cdcab80b80ce3aca141965fb725c8554a80ec3.1920x1080.jpg?t=1796737201",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/f48725937e0bcc2738228fa3bb30ceee92ea5d3f/ss_f48725937e0bcc2738228fa3bb30ceee92ea5d3f.1920x1080.jpg?t=1796737201",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/10a38284768c226a7a0f7f32727ab6c3273bfd42/ss_10a38284768c226a7a0f7f32727ab6c3273bfd42.1920x1080.jpg?t=1796737201",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/cd6d5c9066001ca4a72c8314a1066eeb1935b679/ss_cd6d5c9066001ca4a72c8314a1066eeb1935b679.1920x1080.jpg?t=1796737201",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/cd1e9a405eb71eebfd7bcb9df63242b855c5fc69/ss_cd1e9a405eb71eebfd7bcb9df63242b855c5fc69.1920x1080.jpg?t=1796737201",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/fd7eaf7ecd181f0ac22de3540b8c3f95de4bf075/ss_fd7eaf7ecd181f0ac22de3540b8c3f95de4bf075.1920x1080.jpg?t=1796737201",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/e3bd8c49a3b472662baf4204b9f9e2e9c3daff7b/ss_e3bd8c49a3b472662baf4204b9f9e2e9c3daff7b.1920x1080.jpg?t=1796737201",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/d996496e4d49c06c32d0f2cf9bf57f33835adc58/ss_d996496e4d49c06c32d0f2cf9bf57f33835adc58.1920x1080.jpg?t=1796737201"
                 ],
                 "movies": [
+                    {
+                        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257544214/a09de501b2ceb312d5428256391d473f11d77b67/movie_600x337.jpg?t=1796737201",
+                        "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/739630/1507179280/d2fca297b11588416ed76b058ef91b8c9d44fe70/1796732427/dash_h264.mpd?t=1796737201",
+                        "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/739630/1507179280/d2fca297b11588416ed76b058ef91b8c9d44fe70/1796732427/hls_264_master.m3u8?t=1796737201"
+                    },
                     {
                         "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257381662/d2c6bdf4f9ef5d20a9f17a67da33c2aaf871d0ab/movie_600x337.jpg?t=1784637252",
                         "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/739630/1110188961/d019d6795771dfe079d656ff9d286eb8eddd59e4/1784635068/dash_h264.mpd?t=1784637252",
@@ -286557,11 +286753,6 @@
                         "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/739630/821249914/697befe0f34ea58d28354478674d1b801b8568f2/1772540041/hls_264_master.m3u8?t=1778584293"
                     },
                     {
-                        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257162354/e7d67524627b70715026c683f736a281ab85244e/movie_600x337.jpg?t=1751054305",
-                        "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/739630/2083657862/575d9030b435c49ad063715dc31098f8c9502486/1751023288/dash_h264.mpd?t=1751054305",
-                        "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/739630/2083657862/575d9030b435c49ad063715dc31098f8c9502486/1751023288/hls_264_master.m3u8?t=1751054305"
-                    },
-                    {
                         "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257229572/9867f19174f5bac9f649b8158c72c2d92e86d03e/movie_600x337.jpg?t=1772539830",
                         "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/739630/104190660/b26d35861d7bda4cde3716a3850353bc4b44e90e/1762864717/dash_h264.mpd?t=1772539830",
                         "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/739630/104190660/b26d35861d7bda4cde3716a3850353bc4b44e90e/1762864717/hls_264_master.m3u8?t=1772539830"
@@ -286570,6 +286761,11 @@
                         "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257182182/fe4766396c4c00ebff365caa48a25b0a39f1f827/movie_600x337.jpg?t=1755017515",
                         "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/739630/1008284278/05cce59606f4eecc01fbd4c394affb26688c3cd7/1755014328/dash_h264.mpd?t=1755017515",
                         "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/739630/1008284278/05cce59606f4eecc01fbd4c394affb26688c3cd7/1755014328/hls_264_master.m3u8?t=1755017515"
+                    },
+                    {
+                        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257162354/e7d67524627b70715026c683f736a281ab85244e/movie_600x337.jpg?t=1751054305",
+                        "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/739630/2083657862/575d9030b435c49ad063715dc31098f8c9502486/1751023288/dash_h264.mpd?t=1751054305",
+                        "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/739630/2083657862/575d9030b435c49ad063715dc31098f8c9502486/1751023288/hls_264_master.m3u8?t=1751054305"
                     },
                     {
                         "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256906135/movie.293x165.jpg?t=1663254571",
@@ -286672,7 +286868,7 @@
                 "release_date_steam": "18 set. 2020",
                 "short_description": "Phasmophobia é um terror psicológico cooperativo online para 4 jogadores. A atividade paranormal está aumentando e cabe a você e sua equipe usar todo o equipamento de caça aos fantasmas à sua disposição para reunir o máximo de evidências possível.",
                 "short_description_native": "Phasmophobia is a 4 player online co-op psychological horror. Paranormal activity is on the rise and it’s up to you and your team to use all the ghost-hunting equipment at your disposal in order to gather as much evidence as you can.",
-                "price_brl": "R$ 59,99",
+                "price_brl": "R$ 41,99",
                 "is_free": false,
                 "pc_requirements": {
                     "minimum": "Mínimos:\n\nRequer um sistema operativo e processador de 64 bits\n\nSistema Operativo: Windows 10 64Bit\n\nProcessador: Intel Core i5-4590 / AMD Ryzen 5 2600\n\nMemória: 8 GB de RAM\n\nPlaca gráfica: NVIDIA GTX 970 / AMD Radeon R9 390\n\nDirectX: Versão 11\n\nEspaço no disco: Requer 21 GB de espaço livre\n\nCompatibilidade com R.V.: OpenXR\n\nNotas adicionais: Minimum Specs are for VR, lower specs may work for Non-VR.",
@@ -286785,131 +286981,141 @@
                 ]
             },
             "hoster_links": {
-                "FileDitch": [
-                    {
-                        "file_name": "Phasmophobia.v0.19.1.0-OFME.part01.rar",
-                        "direct_link": "https://itsfileditchfiles.st/alpha42/d1d99be4c8efcea7bd4e/Phasmophobia.v0.19.1.0-OFME.part01.rar"
-                    },
-                    {
-                        "file_name": "Phasmophobia.v0.19.1.0-OFME.part02.rar",
-                        "direct_link": "https://itsfileditchfiles.st/alpha42/572953d79b3969fcab91/Phasmophobia.v0.19.1.0-OFME.part02.rar"
-                    },
-                    {
-                        "file_name": "Phasmophobia.v0.19.1.0-OFME.part03.rar",
-                        "direct_link": "https://itsfileditchfiles.st/alpha42/844bf7a887f750382b77/Phasmophobia.v0.19.1.0-OFME.part03.rar"
-                    },
-                    {
-                        "file_name": "Phasmophobia.v0.19.1.0-OFME.part04.rar",
-                        "direct_link": "https://itsfileditchfiles.st/alpha42/434610ef628634236733/Phasmophobia.v0.19.1.0-OFME.part04.rar"
-                    }
-                ],
                 "FileKeeper": [
                     {
-                        "file_name": "Phasmophobia.v0.19.1.0-OFME.part01.rar",
-                        "direct_link": "https://filekeeper.net/fslyqg4k4wnr"
+                        "file_name": "Phasmophobia_Fix_Repair_Steam_V3_Generic.rar",
+                        "direct_link": "https://filekeeper.net/a47pa9a9jfwl"
                     },
                     {
-                        "file_name": "Phasmophobia.v0.19.1.0-OFME.part02.rar",
-                        "direct_link": "https://filekeeper.net/lpe0mevzz60u"
+                        "file_name": "Phasmophobia.v0.21.0.0-OFME.part01.rar",
+                        "direct_link": "https://filekeeper.net/ncpt51emk8oe"
                     },
                     {
-                        "file_name": "Phasmophobia.v0.19.1.0-OFME.part03.rar",
-                        "direct_link": "https://filekeeper.net/vgt6d7eguhug"
+                        "file_name": "Phasmophobia.v0.21.0.0-OFME.part02.rar",
+                        "direct_link": "https://filekeeper.net/7hxqar138mcn"
                     },
                     {
-                        "file_name": "Phasmophobia.v0.19.1.0-OFME.part04.rar",
-                        "direct_link": "https://filekeeper.net/idaq4qz299f9"
+                        "file_name": "Phasmophobia.v0.21.0.0-OFME.part03.rar",
+                        "direct_link": "https://filekeeper.net/8jp0b4l6mm4n"
+                    },
+                    {
+                        "file_name": "Phasmophobia.v0.21.0.0-OFME.part04.rar",
+                        "direct_link": "https://filekeeper.net/77zg99z665ke"
+                    },
+                    {
+                        "file_name": "Phasmophobia.v0.21.0.0-OFME.part05.rar",
+                        "direct_link": "https://filekeeper.net/dw101qman9a5"
                     }
                 ],
                 "Pixeldrain": [
                     {
-                        "file_name": "Phasmophobia_Fix_Repair_Steam_V2_Generic.rar",
-                        "direct_link": "https://pixeldrain.com/u/B1uxiKUS"
+                        "file_name": "Phasmophobia_Fix_Repair_Steam_V3_Generic.rar",
+                        "direct_link": "https://pixeldrain.com/u/aw5dZHWK"
                     },
                     {
-                        "file_name": "Phasmophobia.v0.19.1.0-OFME.part01.rar",
-                        "direct_link": "https://pixeldrain.com/u/RTSaoqGz"
+                        "file_name": "Phasmophobia.v0.21.0.0-OFME.part01.rar",
+                        "direct_link": "https://pixeldrain.com/u/YbR7Ykgf"
                     },
                     {
-                        "file_name": "Phasmophobia.v0.19.1.0-OFME.part02.rar",
-                        "direct_link": "https://pixeldrain.com/u/tjxcGgWx"
+                        "file_name": "Phasmophobia.v0.21.0.0-OFME.part02.rar",
+                        "direct_link": "https://pixeldrain.com/u/zoraiGuU"
                     },
                     {
-                        "file_name": "Phasmophobia.v0.19.1.0-OFME.part03.rar",
-                        "direct_link": "https://pixeldrain.com/u/Rsnmd25K"
+                        "file_name": "Phasmophobia.v0.21.0.0-OFME.part03.rar",
+                        "direct_link": "https://pixeldrain.com/u/dYWrbgdZ"
                     },
                     {
-                        "file_name": "Phasmophobia.v0.19.1.0-OFME.part04.rar",
-                        "direct_link": "https://pixeldrain.com/u/4Rttcmm4"
+                        "file_name": "Phasmophobia.v0.21.0.0-OFME.part04.rar",
+                        "direct_link": "https://pixeldrain.com/u/9XVFHxjA"
+                    },
+                    {
+                        "file_name": "Phasmophobia.v0.21.0.0-OFME.part05.rar",
+                        "direct_link": "https://pixeldrain.com/u/aHz38UtJ"
                     }
                 ],
                 "Gofile": [
                     {
-                        "file_name": "Phasmophobia_Fix_Repair_Steam_V2_Generic.rar",
-                        "direct_link": "https://gofile.io/d/Uv9Iyg"
+                        "file_name": "Phasmophobia_Fix_Repair_Steam_V3_Generic.rar",
+                        "direct_link": "https://gofile.io/d/4KXLqIVN"
                     },
                     {
-                        "file_name": "Phasmophobia.v0.19.1.0-OFME.part01.rar",
-                        "direct_link": "https://gofile.io/d/7XyrO2ny"
+                        "file_name": "Phasmophobia.v0.21.0.0-OFME.part01.rar",
+                        "direct_link": "https://gofile.io/d/eR4zkxcQ"
                     },
                     {
-                        "file_name": "Phasmophobia.v0.19.1.0-OFME.part02.rar",
-                        "direct_link": "https://gofile.io/d/TlK2yaiO"
+                        "file_name": "Phasmophobia.v0.21.0.0-OFME.part02.rar",
+                        "direct_link": "https://gofile.io/d/J9eiDMvW"
                     },
                     {
-                        "file_name": "Phasmophobia.v0.19.1.0-OFME.part03.rar",
-                        "direct_link": "https://gofile.io/d/Yn0PLoLX"
+                        "file_name": "Phasmophobia.v0.21.0.0-OFME.part03.rar",
+                        "direct_link": "https://gofile.io/d/iNjW25FA"
                     },
                     {
-                        "file_name": "Phasmophobia.v0.19.1.0-OFME.part04.rar",
-                        "direct_link": "https://gofile.io/d/b1hKWlo1"
+                        "file_name": "Phasmophobia.v0.21.0.0-OFME.part04.rar",
+                        "direct_link": "https://gofile.io/d/swrAjXnN"
+                    },
+                    {
+                        "file_name": "Phasmophobia.v0.21.0.0-OFME.part05.rar",
+                        "direct_link": "https://gofile.io/d/vcf8Rejl"
                     }
                 ],
                 "VikingFile": [
                     {
-                        "file_name": "Phasmophobia.v0.19.1.0-OFME.part01.rar",
-                        "direct_link": "https://vikingfile.com/f/8cDS0C1WjW"
+                        "file_name": "Phasmophobia_Fix_Repair_Steam_V3_Generic.rar",
+                        "direct_link": "https://vikingfile.com/f/oYR0UbCMRI"
                     },
                     {
-                        "file_name": "Phasmophobia.v0.19.1.0-OFME.part02.rar",
-                        "direct_link": "https://vikingfile.com/f/Pne3MoxkMa"
+                        "file_name": "Phasmophobia.v0.21.0.0-OFME.part01.rar",
+                        "direct_link": "https://vikingfile.com/f/oXbVrfndPn"
                     },
                     {
-                        "file_name": "Phasmophobia.v0.19.1.0-OFME.part03.rar",
-                        "direct_link": "https://vikingfile.com/f/0XJUPJw9X2"
+                        "file_name": "Phasmophobia.v0.21.0.0-OFME.part02.rar",
+                        "direct_link": "https://vikingfile.com/f/yzFbBCj09q"
                     },
                     {
-                        "file_name": "Phasmophobia.v0.19.1.0-OFME.part04.rar",
-                        "direct_link": "https://vikingfile.com/f/WDcGKPBib9"
+                        "file_name": "Phasmophobia.v0.21.0.0-OFME.part03.rar",
+                        "direct_link": "https://vikingfile.com/f/cKoRB5wpJv"
+                    },
+                    {
+                        "file_name": "Phasmophobia.v0.21.0.0-OFME.part04.rar",
+                        "direct_link": "https://vikingfile.com/f/NN70bbnCQ7"
+                    },
+                    {
+                        "file_name": "Phasmophobia.v0.21.0.0-OFME.part05.rar",
+                        "direct_link": "https://vikingfile.com/f/359jYKkY7R"
                     }
                 ]
             },
-            "unique_hash": "0433e00045fc9ca53e4afc0249e2558498b8095c",
-            "fileSize": "18.47 GB",
-            "magnet": "magnet:?xt=urn:btih:0433e00045fc9ca53e4afc0249e2558498b8095c&dn=Phasmophobia&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337",
-            "torrent_file": "https://raw.githubusercontent.com/kauafpssx/The-Gaming-Rumble/games/torrents/batch_84/Phasmophobia.v0.19.1.0-OFME.torrent",
-            "created_at": "2026-11-10 10:32:28",
+            "unique_hash": "8918012d9548fe93662579a70ceaaeb724f47e3e",
+            "fileSize": "20.29 GB",
+            "magnet": "magnet:?xt=urn:btih:8918012d9548fe93662579a70ceaaeb724f47e3e&dn=Phasmophobia&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337",
+            "torrent_file": "https://raw.githubusercontent.com/kauafpssx/The-Gaming-Rumble/games/torrents/batch_85/Phasmophobia.v0.21.0.0-OFME.torrent",
+            "created_at": "2026-12-08 14:25:36",
             "webdav_updated_at": "Unknown",
             "files": [
                 {
-                    "name": "Fix Repair/Phasmophobia_Fix_Repair_Steam_V2_Generic.rar",
-                    "size": "27.47 MB"
+                    "name": "Fix Repair/Phasmophobia_Fix_Repair_Steam_V3_Generic.rar",
+                    "size": "28.12 MB"
                 },
                 {
-                    "name": "Phasmophobia.v0.19.1.0-OFME.part04.rar",
-                    "size": "3.44 GB"
-                },
-                {
-                    "name": "Phasmophobia.v0.19.1.0-OFME.part01.rar",
+                    "name": "Phasmophobia.v0.21.0.0-OFME.part01.rar",
                     "size": "5.00 GB"
                 },
                 {
-                    "name": "Phasmophobia.v0.19.1.0-OFME.part02.rar",
+                    "name": "Phasmophobia.v0.21.0.0-OFME.part02.rar",
                     "size": "5.00 GB"
                 },
                 {
-                    "name": "Phasmophobia.v0.19.1.0-OFME.part03.rar",
+                    "name": "Phasmophobia.v0.21.0.0-OFME.part03.rar",
                     "size": "5.00 GB"
+                },
+                {
+                    "name": "Phasmophobia.v0.21.0.0-OFME.part04.rar",
+                    "size": "5.00 GB"
+                },
+                {
+                    "name": "Phasmophobia.v0.21.0.0-OFME.part05.rar",
+                    "size": "271.81 MB"
                 }
             ],
             "comment": ""

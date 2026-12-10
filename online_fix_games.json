@@ -1,5 +1,5 @@
 {
-    "total": 1924,
+    "total": 1925,
     "downloads": [
         {
             "title": "10 Miles to Safety",
@@ -71419,7 +71419,7 @@
             "update_info": "",
             "update_date": null,
             "formatted_update_date": null,
-            "scraped_at": "2026-12-09 00:11:15",
+            "scraped_at": "2026-12-10 04:21:23",
             "steam": {
                 "steam_appid": 293780,
                 "match_score": 100,
@@ -142889,30 +142889,30 @@
         },
         {
             "title": "Forza Horizon 6",
-            "page": 10,
+            "page": 11,
             "url": "https://online-fix.me/games/officialservers/18099-forza-horizon-6-po-seti.html",
             "last_update": "2026-05-15T07:00:32+03:00",
             "release_date": "13.05.2026",
-            "update_info": "Обновлено 11 ноября 2026, 04:03. Добавлено обновление 483.970.",
-            "update_date": "2026-11-11T04:03:00+03:00",
-            "formatted_update_date": "2026-11-11 04:03:00",
-            "scraped_at": "2026-11-12 20:05:16",
+            "update_info": "Обновлено Вчера, 20:51. Добавлено обновление 498.592.",
+            "update_date": null,
+            "formatted_update_date": null,
+            "scraped_at": "2026-12-10 04:18:37",
             "steam": {
                 "steam_appid": 2483190,
                 "match_score": 100,
                 "match_via": "canon",
-                "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/c53fe3362cc3267a5d34aca3e796b90963e0e23f/header_alt_assets_6.jpg?t=1793894652",
-                "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/d0e851e9a3d316fb587984f22d81e6288b2f1485/capsule_184x69_alt_assets_6.jpg?t=1793894652",
-                "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/5ce35cb7c29431e9c58ec2228f6eaa8842953bc2/page_bg_raw.jpg?t=1793894652",
+                "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/dc8c726b556e7721c4307e6734a7a573adc1c0e0/header_alt_assets_6.jpg?t=1796237970",
+                "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/4830729e191993c1cd9b0fed2097012e8e510555/capsule_184x69_alt_assets_6.jpg?t=1796237970",
+                "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/5ce35cb7c29431e9c58ec2228f6eaa8842953bc2/page_bg_raw.jpg?t=1796237970",
                 "screenshots": [
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/706eb79418b2a74192de059693ddcbfaa803108a/ss_706eb79418b2a74192de059693ddcbfaa803108a.1920x1080.jpg?t=1793894652",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/383ace7815eaa8f8f5128a58fd8ca7df911d3e14/ss_383ace7815eaa8f8f5128a58fd8ca7df911d3e14.1920x1080.jpg?t=1793894652",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/d4b81f0cafcfba410371e53bd696fb5cc9b434c0/ss_d4b81f0cafcfba410371e53bd696fb5cc9b434c0.1920x1080.jpg?t=1793894652",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/041b9a2854dc647bf54d7d8b36d2f4186ed72c13/ss_041b9a2854dc647bf54d7d8b36d2f4186ed72c13.1920x1080.jpg?t=1793894652",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/945a08124625ffa26ec0077761fcbe19df07dad5/ss_945a08124625ffa26ec0077761fcbe19df07dad5.1920x1080.jpg?t=1793894652",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/0824558c70b2e5ed67fe239d577434929f157a26/ss_0824558c70b2e5ed67fe239d577434929f157a26.1920x1080.jpg?t=1793894652",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/701382eb1431c978e0c7e2518f47aa02b3fe6583/ss_701382eb1431c978e0c7e2518f47aa02b3fe6583.1920x1080.jpg?t=1793894652",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/ffea3efe4e67b24ceb6f9bd0919b1ebac344b61b/ss_ffea3efe4e67b24ceb6f9bd0919b1ebac344b61b.1920x1080.jpg?t=1793894652"
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/706eb79418b2a74192de059693ddcbfaa803108a/ss_706eb79418b2a74192de059693ddcbfaa803108a.1920x1080.jpg?t=1796237970",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/383ace7815eaa8f8f5128a58fd8ca7df911d3e14/ss_383ace7815eaa8f8f5128a58fd8ca7df911d3e14.1920x1080.jpg?t=1796237970",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/d4b81f0cafcfba410371e53bd696fb5cc9b434c0/ss_d4b81f0cafcfba410371e53bd696fb5cc9b434c0.1920x1080.jpg?t=1796237970",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/041b9a2854dc647bf54d7d8b36d2f4186ed72c13/ss_041b9a2854dc647bf54d7d8b36d2f4186ed72c13.1920x1080.jpg?t=1796237970",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/945a08124625ffa26ec0077761fcbe19df07dad5/ss_945a08124625ffa26ec0077761fcbe19df07dad5.1920x1080.jpg?t=1796237970",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/0824558c70b2e5ed67fe239d577434929f157a26/ss_0824558c70b2e5ed67fe239d577434929f157a26.1920x1080.jpg?t=1796237970",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/701382eb1431c978e0c7e2518f47aa02b3fe6583/ss_701382eb1431c978e0c7e2518f47aa02b3fe6583.1920x1080.jpg?t=1796237970",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/ffea3efe4e67b24ceb6f9bd0919b1ebac344b61b/ss_ffea3efe4e67b24ceb6f9bd0919b1ebac344b61b.1920x1080.jpg?t=1796237970"
                 ],
                 "movies": [
                     {
@@ -143133,16 +143133,12 @@
                     {
                         "file_name": "ForzaHorizon6_Fix_Repair_Steam_V2_Generic.rar",
                         "direct_link": "https://fileditchfiles.me/alpha11/0b369c5a2d6a0b917ec5/ForzaHorizon6_Fix_Repair_Steam_V2_Generic.rar"
-                    },
-                    {
-                        "file_name": "01-Forza.Horizon.6.Update.v354.221.to.v483.970.AiO-OFME.rar",
-                        "direct_link": "https://itsfileditchfiles.st/alpha42/8ee3cc1b11789ba96700/01-Forza.Horizon.6.Update.v354.221.to.v483.970.AiO-OFME.rar"
                     }
                 ],
                 "FileKeeper": [
                     {
-                        "file_name": "01-Forza.Horizon.6.Update.v354.221.to.v483.970.AiO-OFME.rar",
-                        "direct_link": "https://filekeeper.net/ps36vgrd7tt5"
+                        "file_name": "01-Forza.Horizon.6.Update.v354.221.to.v498.592.AiO-OFME.rar",
+                        "direct_link": "https://filekeeper.net/tfv5uzguu67f"
                     }
                 ],
                 "Pixeldrain": [
@@ -143151,8 +143147,8 @@
                         "direct_link": "https://pixeldrain.com/u/SZrPdXr7"
                     },
                     {
-                        "file_name": "01-Forza.Horizon.6.Update.v354.221.to.v483.970.AiO-OFME.rar",
-                        "direct_link": "https://pixeldrain.com/u/jMyq82px"
+                        "file_name": "01-Forza.Horizon.6.Update.v354.221.to.v498.592.AiO-OFME.rar",
+                        "direct_link": "https://pixeldrain.com/u/hcyjis8i"
                     },
                     {
                         "file_name": "Forza.Horizon.6.v354.221-OFME.part01.rar",
@@ -143281,8 +143277,8 @@
                         "direct_link": "https://gofile.io/d/yhjDor"
                     },
                     {
-                        "file_name": "01-Forza.Horizon.6.Update.v354.221.to.v483.970.AiO-OFME.rar",
-                        "direct_link": "https://gofile.io/d/ebqFKQBn"
+                        "file_name": "01-Forza.Horizon.6.Update.v354.221.to.v498.592.AiO-OFME.rar",
+                        "direct_link": "https://gofile.io/d/H7IM4G0O"
                     },
                     {
                         "file_name": "Forza.Horizon.6.v354.221-OFME.part01.rar",
@@ -143537,8 +143533,8 @@
                         "direct_link": "https://vikingfile.com/f/ZkdwhSFOz6"
                     },
                     {
-                        "file_name": "01-Forza.Horizon.6.Update.v354.221.to.v483.970.AiO-OFME.rar",
-                        "direct_link": "https://vikingfile.com/f/wRTp6iwbps"
+                        "file_name": "01-Forza.Horizon.6.Update.v354.221.to.v498.592.AiO-OFME.rar",
+                        "direct_link": "https://vikingfile.com/f/c47EZJj3xU"
                     },
                     {
                         "file_name": "Forza.Horizon.6.v354.221-OFME.part01.rar",
@@ -143662,11 +143658,11 @@
                     }
                 ]
             },
-            "unique_hash": "38472367ef3fe9afe8931912faad3812b635c7fb",
-            "fileSize": "176.13 GB",
-            "magnet": "magnet:?xt=urn:btih:38472367ef3fe9afe8931912faad3812b635c7fb&dn=Forza%20Horizon%206&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337",
-            "torrent_file": "https://raw.githubusercontent.com/kauafpssx/The-Gaming-Rumble/games/torrents/batch_10/Forza.Horizon.6.v354.221-OFME.torrent",
-            "created_at": "2026-11-10 20:55:39",
+            "unique_hash": "50bb82d982f9f9715dab7103f7f56e712b30455a",
+            "fileSize": "178.08 GB",
+            "magnet": "magnet:?xt=urn:btih:50bb82d982f9f9715dab7103f7f56e712b30455a&dn=Forza%20Horizon%206&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337",
+            "torrent_file": "https://raw.githubusercontent.com/kauafpssx/The-Gaming-Rumble/games/torrents/batch_11/Forza.Horizon.6.v498.592-OFME.torrent",
+            "created_at": "2026-12-09 13:50:04",
             "webdav_updated_at": "Unknown",
             "files": [
                 {
@@ -143738,8 +143734,8 @@
                     "size": "1.58 GB"
                 },
                 {
-                    "name": "Updates/01-Forza.Horizon.6.Update.v354.221.to.v483.970.AiO-OFME.rar",
-                    "size": "29.54 GB"
+                    "name": "Updates/01-Forza.Horizon.6.Update.v354.221.to.v498.592.AiO-OFME.rar",
+                    "size": "31.49 GB"
                 },
                 {
                     "name": "Forza.Horizon.6.v354.221-OFME.part03.rar",
@@ -237927,10 +237923,10 @@
             "url": "https://online-fix.me/games/officialservers/18302-minecraft-dungeons-ii-po-seti.html",
             "last_update": "2026-11-13T18:16:18+03:00",
             "release_date": "26.09.2026",
-            "update_info": "Обновлено Вчера, 20:26. Игра обновлена до версии 1.2.2.0.",
-            "update_date": null,
-            "formatted_update_date": null,
-            "scraped_at": "2026-12-09 00:09:27",
+            "update_info": "Обновлено 8 декабря 2026, 20:26. Игра обновлена до версии 1.2.2.0.",
+            "update_date": "2026-12-08T20:26:00+03:00",
+            "formatted_update_date": "2026-12-08 20:26:00",
+            "scraped_at": "2026-12-10 04:18:33",
             "steam": {
                 "steam_appid": 1912410,
                 "match_score": 100,
@@ -277063,10 +277059,10 @@
             "url": "https://online-fix.me/games/shooter/17335-payday-3-po-seti.html",
             "last_update": "2023-09-19T00:29:34+03:00",
             "release_date": "21.09.2023",
-            "update_info": "Обновлено Вчера, 20:27. Игра обновлена до версии 1.0.0.0.1036060. Добавлен Steam-Fix V2. Исправлена проблема с XboxLiveAuth.",
-            "update_date": null,
-            "formatted_update_date": null,
-            "scraped_at": "2026-12-09 00:09:55",
+            "update_info": "Обновлено 8 декабря 2026, 20:27. Игра обновлена до версии 1.0.0.0.1036060. Добавлен Steam-Fix V2. Исправлена проблема с XboxLiveAuth.",
+            "update_date": "2026-12-08T20:27:00+03:00",
+            "formatted_update_date": "2026-12-08 20:27:00",
+            "scraped_at": "2026-12-10 04:18:50",
             "steam": {
                 "steam_appid": 1272080,
                 "match_score": 100,
@@ -286695,10 +286691,10 @@
             "url": "https://online-fix.me/games/vr/16481-phasmophobia-po-seti.html",
             "last_update": "2020-09-23T04:49:45+03:00",
             "release_date": "18.09.2020",
-            "update_info": "Обновлено Вчера, 20:30. Игра обновлена до версии 0.21.0.0. Добавлен Steam-Fix V3.",
-            "update_date": null,
-            "formatted_update_date": null,
-            "scraped_at": "2026-12-09 00:11:03",
+            "update_info": "Обновлено 8 декабря 2026, 20:30. Игра обновлена до версии 0.21.0.0. Добавлен Steam-Fix V3.",
+            "update_date": "2026-12-08T20:30:00+03:00",
+            "formatted_update_date": "2026-12-08 20:30:00",
+            "scraped_at": "2026-12-10 04:20:13",
             "steam": {
                 "steam_appid": 739630,
                 "match_score": 100,
@@ -308911,33 +308907,33 @@
         },
         {
             "title": "Ready or Not",
-            "page": 63,
+            "page": 66,
             "url": "https://online-fix.me/games/officialservers/16889-ready-or-not-po-seti.html",
             "last_update": "2021-12-19T21:47:46+03:00",
             "release_date": "13.12.2023",
-            "update_info": "Обновлено 14 сентября 2026, 15:56. Игра обновлена до версии Build 10092026.",
-            "update_date": "2026-09-14T15:56:00+03:00",
-            "formatted_update_date": "2026-09-14 15:56:00",
-            "scraped_at": "2026-09-16 17:47:50",
+            "update_info": "Обновлено Вчера, 20:51. Игра обновлена до версии Build 03122026. Добавлен Steam-Fix V6.",
+            "update_date": null,
+            "formatted_update_date": null,
+            "scraped_at": "2026-12-10 04:20:02",
             "steam": {
                 "steam_appid": 1144200,
                 "match_score": 100,
                 "match_via": "canon",
-                "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/2b44644b033a996a9efb95051bb01809215d0d23/header.jpg?t=1789019569",
-                "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/2f6ca7ad511531beb421122efb376141f068ebbb/capsule_184x69.jpg?t=1789019569",
-                "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/page_bg_raw.jpg?t=1789019569",
+                "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/2b44644b033a996a9efb95051bb01809215d0d23/header.jpg?t=1796328284",
+                "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/2f6ca7ad511531beb421122efb376141f068ebbb/capsule_184x69.jpg?t=1796328284",
+                "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/page_bg_raw.jpg?t=1796328284",
                 "screenshots": [
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/88aec4ee3fba8860070370032495e0c9ff87a607/ss_88aec4ee3fba8860070370032495e0c9ff87a607.1920x1080.jpg?t=1789019569",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/8003fd0791fbaaef24bb3da768603eca92449a4d/ss_8003fd0791fbaaef24bb3da768603eca92449a4d.1920x1080.jpg?t=1789019569",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/ss_795edc39907b6c6aba8db40fcb34cc0eb27f5547.1920x1080.jpg?t=1789019569",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/29c4fc0ed7925fb34a32cbc95c4519311420f439/ss_29c4fc0ed7925fb34a32cbc95c4519311420f439.1920x1080.jpg?t=1789019569",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/bbcb0ea9c2d360a3492af71ce3a4f07df2eb5b6e/ss_bbcb0ea9c2d360a3492af71ce3a4f07df2eb5b6e.1920x1080.jpg?t=1789019569",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/ss_f0e0b11fa6f1bf6b436f1e17cd3f72f956180405.1920x1080.jpg?t=1789019569",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/ss_873f74f54ca8ce5f4ac7d675563129417a1fd0c9.1920x1080.jpg?t=1789019569",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/ss_4b928ab5fa37af0ef9d0cf0727e76d1a2cd5d6c1.1920x1080.jpg?t=1789019569",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/987e58774c746af82402934262e23c887977ebe9/ss_987e58774c746af82402934262e23c887977ebe9.1920x1080.jpg?t=1789019569",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/21c748dc43e90596677fac5e690ca2679c94bc7d/ss_21c748dc43e90596677fac5e690ca2679c94bc7d.1920x1080.jpg?t=1789019569",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/819d4272f95196ae9be6f1571fe03d9edccff17f/ss_819d4272f95196ae9be6f1571fe03d9edccff17f.1920x1080.jpg?t=1789019569"
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/88aec4ee3fba8860070370032495e0c9ff87a607/ss_88aec4ee3fba8860070370032495e0c9ff87a607.1920x1080.jpg?t=1796328284",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/8003fd0791fbaaef24bb3da768603eca92449a4d/ss_8003fd0791fbaaef24bb3da768603eca92449a4d.1920x1080.jpg?t=1796328284",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/ss_795edc39907b6c6aba8db40fcb34cc0eb27f5547.1920x1080.jpg?t=1796328284",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/29c4fc0ed7925fb34a32cbc95c4519311420f439/ss_29c4fc0ed7925fb34a32cbc95c4519311420f439.1920x1080.jpg?t=1796328284",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/bbcb0ea9c2d360a3492af71ce3a4f07df2eb5b6e/ss_bbcb0ea9c2d360a3492af71ce3a4f07df2eb5b6e.1920x1080.jpg?t=1796328284",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/ss_f0e0b11fa6f1bf6b436f1e17cd3f72f956180405.1920x1080.jpg?t=1796328284",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/ss_873f74f54ca8ce5f4ac7d675563129417a1fd0c9.1920x1080.jpg?t=1796328284",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/ss_4b928ab5fa37af0ef9d0cf0727e76d1a2cd5d6c1.1920x1080.jpg?t=1796328284",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/987e58774c746af82402934262e23c887977ebe9/ss_987e58774c746af82402934262e23c887977ebe9.1920x1080.jpg?t=1796328284",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/21c748dc43e90596677fac5e690ca2679c94bc7d/ss_21c748dc43e90596677fac5e690ca2679c94bc7d.1920x1080.jpg?t=1796328284",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/819d4272f95196ae9be6f1571fe03d9edccff17f/ss_819d4272f95196ae9be6f1571fe03d9edccff17f.1920x1080.jpg?t=1796328284"
                 ],
                 "movies": [
                     {
@@ -308966,7 +308962,7 @@
                         "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1144200/520545/e63e098eef2a34b02ab93aef160a3cc31fd59e1c/1750627330/hls_264_master.m3u8?t=1688390717"
                     }
                 ],
-                "achievements_total": 66,
+                "achievements_total": 76,
                 "achievements_highlighted": [
                     {
                         "icon": "0003116331dc9fa164a519f692d30d12fec3dde9.jpg",
@@ -309056,7 +309052,7 @@
                 "release_date_steam": "13 dez. 2023",
                 "short_description": "Los Sueños – O LSPD registou um grande aumento de crimes violentos na área de Los Sueños. Foram destacadas unidades SWAT para mitigar cenários de alto risco, incluindo tomadas de reféns, ameaças de bombas ativas e suspeitos barricados.",
                 "short_description_native": "Los Sueños – O LSPD registou um grande aumento de crimes violentos na área de Los Sueños. Foram destacadas unidades SWAT para mitigar cenários de alto risco, incluindo tomadas de reféns, ameaças de bombas ativas e suspeitos barricados.",
-                "price_brl": "R$ 65,99",
+                "price_brl": "R$ 131,99",
                 "is_free": false,
                 "pc_requirements": {
                     "minimum": "Mínimos:\n\nRequer um sistema operativo e processador de 64 bits\n\nSistema Operativo: Windows 10, Windows 11\n\nProcessador: Intel Core i5-4430 / AMD FX-6300\n\nMemória: 8 GB de RAM\n\nPlaca gráfica: NVIDIA GeForce GTX 960 2GB / AMD Radeon R7 370 2GB\n\nDirectX: Versão 11\n\nEspaço no disco: Requer 60 GB de espaço livre",
@@ -309125,236 +309121,220 @@
                 ]
             },
             "hoster_links": {
-                "FileDitch": [
-                    {
-                        "file_name": "Ready.Or.Not.Build.10092026-OFME.part01.rar",
-                        "direct_link": "https://fileditchfiles.st/balpha19/51039dc857b09a4467ef/Ready.Or.Not.Build.10092026-OFME.part01.rar"
-                    },
-                    {
-                        "file_name": "Ready.Or.Not.Build.10092026-OFME.part02.rar",
-                        "direct_link": "https://fileditchfiles.st/balpha19/03feaa35e89938a5d861/Ready.Or.Not.Build.10092026-OFME.part02.rar"
-                    },
-                    {
-                        "file_name": "Ready.Or.Not.Build.10092026-OFME.part03.rar",
-                        "direct_link": "https://fileditchfiles.st/balpha19/8470f626f613a2bcd505/Ready.Or.Not.Build.10092026-OFME.part03.rar"
-                    },
-                    {
-                        "file_name": "Ready.Or.Not.Build.10092026-OFME.part04.rar",
-                        "direct_link": "https://fileditchfiles.st/balpha19/aebc49c695d08ed10272/Ready.Or.Not.Build.10092026-OFME.part04.rar"
-                    },
-                    {
-                        "file_name": "Ready.Or.Not.Build.10092026-OFME.part05.rar",
-                        "direct_link": "https://fileditchfiles.st/balpha19/30306dda744b2e75b1e7/Ready.Or.Not.Build.10092026-OFME.part05.rar"
-                    },
-                    {
-                        "file_name": "Ready.Or.Not.Build.10092026-OFME.part06.rar",
-                        "direct_link": "https://fileditchfiles.st/balpha19/b2390caa85d87bd2a6e4/Ready.Or.Not.Build.10092026-OFME.part06.rar"
-                    },
-                    {
-                        "file_name": "Ready.Or.Not.Build.10092026-OFME.part07.rar",
-                        "direct_link": "https://fileditchfiles.st/balpha19/da5b3f530970f9bd81a0/Ready.Or.Not.Build.10092026-OFME.part07.rar"
-                    },
-                    {
-                        "file_name": "Ready.Or.Not.Build.10092026-OFME.part08.rar",
-                        "direct_link": "https://fileditchfiles.st/balpha19/2fb29b4a072cf7cbfe55/Ready.Or.Not.Build.10092026-OFME.part08.rar"
-                    }
-                ],
                 "FileKeeper": [
                     {
-                        "file_name": "Ready.Or.Not.Build.10092026-OFME.part01.rar",
-                        "direct_link": "https://filekeeper.net/7gmosojyc1kw"
+                        "file_name": "ReadyOrNot_Fix_Repair_Steam_V6_Generic.rar",
+                        "direct_link": "https://filekeeper.net/ww7bog4q2rpc"
                     },
                     {
-                        "file_name": "Ready.Or.Not.Build.10092026-OFME.part02.rar",
-                        "direct_link": "https://filekeeper.net/1rugbie2qga0"
+                        "file_name": "Ready.Or.Not.Build.03122026-OFME.part01.rar",
+                        "direct_link": "https://filekeeper.net/be3anb1lu9kf"
                     },
                     {
-                        "file_name": "Ready.Or.Not.Build.10092026-OFME.part03.rar",
-                        "direct_link": "https://filekeeper.net/wcq5tpnq4zf2"
+                        "file_name": "Ready.Or.Not.Build.03122026-OFME.part02.rar",
+                        "direct_link": "https://filekeeper.net/3ek5s9agkcjp"
                     },
                     {
-                        "file_name": "Ready.Or.Not.Build.10092026-OFME.part04.rar",
-                        "direct_link": "https://filekeeper.net/hah05zt27qsx"
+                        "file_name": "Ready.Or.Not.Build.03122026-OFME.part03.rar",
+                        "direct_link": "https://filekeeper.net/v8ooz025iv73"
                     },
                     {
-                        "file_name": "Ready.Or.Not.Build.10092026-OFME.part05.rar",
-                        "direct_link": "https://filekeeper.net/6judwiu96e4d"
+                        "file_name": "Ready.Or.Not.Build.03122026-OFME.part04.rar",
+                        "direct_link": "https://filekeeper.net/2ff811vg71nu"
                     },
                     {
-                        "file_name": "Ready.Or.Not.Build.10092026-OFME.part06.rar",
-                        "direct_link": "https://filekeeper.net/vkjv46ahvax7"
+                        "file_name": "Ready.Or.Not.Build.03122026-OFME.part05.rar",
+                        "direct_link": "https://filekeeper.net/y59neha6mcg8"
                     },
                     {
-                        "file_name": "Ready.Or.Not.Build.10092026-OFME.part07.rar",
-                        "direct_link": "https://filekeeper.net/m47y5i1x9n3f"
+                        "file_name": "Ready.Or.Not.Build.03122026-OFME.part06.rar",
+                        "direct_link": "https://filekeeper.net/gg2e5d60ia2s"
                     },
                     {
-                        "file_name": "Ready.Or.Not.Build.10092026-OFME.part08.rar",
-                        "direct_link": "https://filekeeper.net/2nxolaxxb2xh"
+                        "file_name": "Ready.Or.Not.Build.03122026-OFME.part07.rar",
+                        "direct_link": "https://filekeeper.net/xbnlwflsje4h"
+                    },
+                    {
+                        "file_name": "Ready.Or.Not.Build.03122026-OFME.part08.rar",
+                        "direct_link": "https://filekeeper.net/vhgl8qtmmb3g"
+                    },
+                    {
+                        "file_name": "Ready.Or.Not.Build.03122026-OFME.part09.rar",
+                        "direct_link": "https://filekeeper.net/oaneeywrwl9x"
                     }
                 ],
                 "Pixeldrain": [
                     {
-                        "file_name": "ReadyOrNot_Fix_Repair_Steam_V5_Generic.rar",
-                        "direct_link": "https://pixeldrain.com/u/hJYWRdQM"
+                        "file_name": "ReadyOrNot_Fix_Repair_Steam_V6_Generic.rar",
+                        "direct_link": "https://pixeldrain.com/u/Ku8MHKD9"
                     },
                     {
-                        "file_name": "Ready.Or.Not.Build.10092026-OFME.part01.rar",
-                        "direct_link": "https://pixeldrain.com/u/W7PVrkLd"
+                        "file_name": "Ready.Or.Not.Build.03122026-OFME.part01.rar",
+                        "direct_link": "https://pixeldrain.com/u/VP64ksM3"
                     },
                     {
-                        "file_name": "Ready.Or.Not.Build.10092026-OFME.part02.rar",
-                        "direct_link": "https://pixeldrain.com/u/N2xFV5Uw"
+                        "file_name": "Ready.Or.Not.Build.03122026-OFME.part02.rar",
+                        "direct_link": "https://pixeldrain.com/u/fjGE14Ri"
                     },
                     {
-                        "file_name": "Ready.Or.Not.Build.10092026-OFME.part03.rar",
-                        "direct_link": "https://pixeldrain.com/u/4xRvN6Nw"
+                        "file_name": "Ready.Or.Not.Build.03122026-OFME.part03.rar",
+                        "direct_link": "https://pixeldrain.com/u/e8hszLUA"
                     },
                     {
-                        "file_name": "Ready.Or.Not.Build.10092026-OFME.part04.rar",
-                        "direct_link": "https://pixeldrain.com/u/t1GZKcs8"
+                        "file_name": "Ready.Or.Not.Build.03122026-OFME.part04.rar",
+                        "direct_link": "https://pixeldrain.com/u/L328k16E"
                     },
                     {
-                        "file_name": "Ready.Or.Not.Build.10092026-OFME.part05.rar",
-                        "direct_link": "https://pixeldrain.com/u/jnmf81YF"
+                        "file_name": "Ready.Or.Not.Build.03122026-OFME.part05.rar",
+                        "direct_link": "https://pixeldrain.com/u/a4K8veJj"
                     },
                     {
-                        "file_name": "Ready.Or.Not.Build.10092026-OFME.part06.rar",
-                        "direct_link": "https://pixeldrain.com/u/iU59GgvD"
+                        "file_name": "Ready.Or.Not.Build.03122026-OFME.part06.rar",
+                        "direct_link": "https://pixeldrain.com/u/w2uAQrGF"
                     },
                     {
-                        "file_name": "Ready.Or.Not.Build.10092026-OFME.part07.rar",
-                        "direct_link": "https://pixeldrain.com/u/Web9yzGY"
+                        "file_name": "Ready.Or.Not.Build.03122026-OFME.part07.rar",
+                        "direct_link": "https://pixeldrain.com/u/HqsztDbu"
                     },
                     {
-                        "file_name": "Ready.Or.Not.Build.10092026-OFME.part08.rar",
-                        "direct_link": "https://pixeldrain.com/u/LgsQ6cYT"
+                        "file_name": "Ready.Or.Not.Build.03122026-OFME.part08.rar",
+                        "direct_link": "https://pixeldrain.com/u/XvyUUucJ"
+                    },
+                    {
+                        "file_name": "Ready.Or.Not.Build.03122026-OFME.part09.rar",
+                        "direct_link": "https://pixeldrain.com/u/nbMerDVo"
                     }
                 ],
                 "Gofile": [
                     {
-                        "file_name": "ReadyOrNot_Fix_Repair_Steam_V5_Generic.rar",
-                        "direct_link": "https://gofile.io/d/ZQyofu"
+                        "file_name": "ReadyOrNot_Fix_Repair_Steam_V6_Generic.rar",
+                        "direct_link": "https://gofile.io/d/j8FHFh9V"
                     },
                     {
-                        "file_name": "Ready.Or.Not.Build.10092026-OFME.part01.rar",
-                        "direct_link": "https://gofile.io/d/7B5AEm9I"
+                        "file_name": "Ready.Or.Not.Build.03122026-OFME.part01.rar",
+                        "direct_link": "https://gofile.io/d/vCUv1oM1"
                     },
                     {
-                        "file_name": "Ready.Or.Not.Build.10092026-OFME.part02.rar",
-                        "direct_link": "https://gofile.io/d/Sog5dKVQ"
+                        "file_name": "Ready.Or.Not.Build.03122026-OFME.part02.rar",
+                        "direct_link": "https://gofile.io/d/aKyudT14"
                     },
                     {
-                        "file_name": "Ready.Or.Not.Build.10092026-OFME.part03.rar",
-                        "direct_link": "https://gofile.io/d/S9oVd7vo"
+                        "file_name": "Ready.Or.Not.Build.03122026-OFME.part03.rar",
+                        "direct_link": "https://gofile.io/d/KmY5Kb89"
                     },
                     {
-                        "file_name": "Ready.Or.Not.Build.10092026-OFME.part04.rar",
-                        "direct_link": "https://gofile.io/d/1HLzhofk"
+                        "file_name": "Ready.Or.Not.Build.03122026-OFME.part04.rar",
+                        "direct_link": "https://gofile.io/d/OCeMMRLQ"
                     },
                     {
-                        "file_name": "Ready.Or.Not.Build.10092026-OFME.part05.rar",
-                        "direct_link": "https://gofile.io/d/GWQUUAoT"
+                        "file_name": "Ready.Or.Not.Build.03122026-OFME.part05.rar",
+                        "direct_link": "https://gofile.io/d/GlIC2y7e"
                     },
                     {
-                        "file_name": "Ready.Or.Not.Build.10092026-OFME.part06.rar",
-                        "direct_link": "https://gofile.io/d/TZaxnZ9m"
+                        "file_name": "Ready.Or.Not.Build.03122026-OFME.part06.rar",
+                        "direct_link": "https://gofile.io/d/XxpNJ7DG"
                     },
                     {
-                        "file_name": "Ready.Or.Not.Build.10092026-OFME.part07.rar",
-                        "direct_link": "https://gofile.io/d/XwIWhk0D"
+                        "file_name": "Ready.Or.Not.Build.03122026-OFME.part07.rar",
+                        "direct_link": "https://gofile.io/d/tetdlwAO"
                     },
                     {
-                        "file_name": "Ready.Or.Not.Build.10092026-OFME.part08.rar",
-                        "direct_link": "https://gofile.io/d/oA5Vuu85"
-                    }
-                ],
-                "Rootz": [
+                        "file_name": "Ready.Or.Not.Build.03122026-OFME.part08.rar",
+                        "direct_link": "https://gofile.io/d/AkXzxgBe"
+                    },
                     {
-                        "file_name": "ReadyOrNot_Fix_Repair_Steam_V5_Generic.rar",
-                        "direct_link": "https://rootz.so/d/1NCTho"
+                        "file_name": "Ready.Or.Not.Build.03122026-OFME.part09.rar",
+                        "direct_link": "https://gofile.io/d/FXnu8sZZ"
                     }
                 ],
                 "VikingFile": [
                     {
-                        "file_name": "ReadyOrNot_Fix_Repair_Steam_V5_Generic.rar",
-                        "direct_link": "https://vikingfile.com/f/BPkH2eA6Qj"
+                        "file_name": "ReadyOrNot_Fix_Repair_Steam_V6_Generic.rar",
+                        "direct_link": "https://vikingfile.com/f/jEPFWfOXIB"
                     },
                     {
-                        "file_name": "Ready.Or.Not.Build.10092026-OFME.part01.rar",
-                        "direct_link": "https://vikingfile.com/f/LurxGK7Fke"
+                        "file_name": "Ready.Or.Not.Build.03122026-OFME.part01.rar",
+                        "direct_link": "https://vikingfile.com/f/o5LblkdKG1"
                     },
                     {
-                        "file_name": "Ready.Or.Not.Build.10092026-OFME.part02.rar",
-                        "direct_link": "https://vikingfile.com/f/H6bWbetaWI"
+                        "file_name": "Ready.Or.Not.Build.03122026-OFME.part02.rar",
+                        "direct_link": "https://vikingfile.com/f/lzYyrbsbEM"
                     },
                     {
-                        "file_name": "Ready.Or.Not.Build.10092026-OFME.part03.rar",
-                        "direct_link": "https://vikingfile.com/f/zvPsWfqxpR"
+                        "file_name": "Ready.Or.Not.Build.03122026-OFME.part03.rar",
+                        "direct_link": "https://vikingfile.com/f/pKL5eDHYNy"
                     },
                     {
-                        "file_name": "Ready.Or.Not.Build.10092026-OFME.part04.rar",
-                        "direct_link": "https://vikingfile.com/f/WG8qG2NXYB"
+                        "file_name": "Ready.Or.Not.Build.03122026-OFME.part04.rar",
+                        "direct_link": "https://vikingfile.com/f/tJ4ngXaxvc"
                     },
                     {
-                        "file_name": "Ready.Or.Not.Build.10092026-OFME.part05.rar",
-                        "direct_link": "https://vikingfile.com/f/zLiCRr4yF7"
+                        "file_name": "Ready.Or.Not.Build.03122026-OFME.part05.rar",
+                        "direct_link": "https://vikingfile.com/f/vkAwYpqHGP"
                     },
                     {
-                        "file_name": "Ready.Or.Not.Build.10092026-OFME.part06.rar",
-                        "direct_link": "https://vikingfile.com/f/iJgqQSWuAx"
+                        "file_name": "Ready.Or.Not.Build.03122026-OFME.part06.rar",
+                        "direct_link": "https://vikingfile.com/f/IcYnxBons8"
                     },
                     {
-                        "file_name": "Ready.Or.Not.Build.10092026-OFME.part07.rar",
-                        "direct_link": "https://vikingfile.com/f/BVU9Czus6l"
+                        "file_name": "Ready.Or.Not.Build.03122026-OFME.part07.rar",
+                        "direct_link": "https://vikingfile.com/f/DJg0TokPUM"
                     },
                     {
-                        "file_name": "Ready.Or.Not.Build.10092026-OFME.part08.rar",
-                        "direct_link": "https://vikingfile.com/f/7s1buBU64I"
+                        "file_name": "Ready.Or.Not.Build.03122026-OFME.part08.rar",
+                        "direct_link": "https://vikingfile.com/f/RBHh8pPUcZ"
+                    },
+                    {
+                        "file_name": "Ready.Or.Not.Build.03122026-OFME.part09.rar",
+                        "direct_link": "https://vikingfile.com/f/cYZ8Z0dDTK"
                     }
                 ]
             },
-            "unique_hash": "3aee17c1a359d8f48a97d34d8e71e56fe71f4865",
-            "fileSize": "38.43 GB",
-            "magnet": "magnet:?xt=urn:btih:3aee17c1a359d8f48a97d34d8e71e56fe71f4865&dn=Ready%20or%20Not&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337",
-            "torrent_file": "https://raw.githubusercontent.com/kauafpssx/The-Gaming-Rumble/games/torrents/batch_63/Ready.Or.Not.Build.10092026-OFME.torrent",
-            "created_at": "2026-09-14 09:54:13",
+            "unique_hash": "9c1fce0b9cbf188663d53bb91991c25474bd6b5a",
+            "fileSize": "41.45 GB",
+            "magnet": "magnet:?xt=urn:btih:9c1fce0b9cbf188663d53bb91991c25474bd6b5a&dn=Ready%20or%20Not&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337",
+            "torrent_file": "https://raw.githubusercontent.com/kauafpssx/The-Gaming-Rumble/games/torrents/batch_66/Ready.Or.Not.Build.03122026-OFME.torrent",
+            "created_at": "2026-12-09 14:41:16",
             "webdav_updated_at": "Unknown",
             "files": [
                 {
-                    "name": "Fix Repair/ReadyOrNot_Fix_Repair_Steam_V5_Generic.rar",
-                    "size": "22.76 MB"
+                    "name": "Fix Repair/ReadyOrNot_Fix_Repair_Steam_V6_Generic.rar",
+                    "size": "23.17 MB"
                 },
                 {
-                    "name": "Ready.Or.Not.Build.10092026-OFME.part06.rar",
+                    "name": "Ready.Or.Not.Build.03122026-OFME.part08.rar",
                     "size": "5.00 GB"
                 },
                 {
-                    "name": "Ready.Or.Not.Build.10092026-OFME.part07.rar",
+                    "name": "Ready.Or.Not.Build.03122026-OFME.part09.rar",
+                    "size": "1.43 GB"
+                },
+                {
+                    "name": "Ready.Or.Not.Build.03122026-OFME.part01.rar",
                     "size": "5.00 GB"
                 },
                 {
-                    "name": "Ready.Or.Not.Build.10092026-OFME.part08.rar",
-                    "size": "3.41 GB"
-                },
-                {
-                    "name": "Ready.Or.Not.Build.10092026-OFME.part01.rar",
+                    "name": "Ready.Or.Not.Build.03122026-OFME.part02.rar",
                     "size": "5.00 GB"
                 },
                 {
-                    "name": "Ready.Or.Not.Build.10092026-OFME.part02.rar",
+                    "name": "Ready.Or.Not.Build.03122026-OFME.part03.rar",
                     "size": "5.00 GB"
                 },
                 {
-                    "name": "Ready.Or.Not.Build.10092026-OFME.part03.rar",
+                    "name": "Ready.Or.Not.Build.03122026-OFME.part04.rar",
                     "size": "5.00 GB"
                 },
                 {
-                    "name": "Ready.Or.Not.Build.10092026-OFME.part04.rar",
+                    "name": "Ready.Or.Not.Build.03122026-OFME.part05.rar",
                     "size": "5.00 GB"
                 },
                 {
-                    "name": "Ready.Or.Not.Build.10092026-OFME.part05.rar",
+                    "name": "Ready.Or.Not.Build.03122026-OFME.part06.rar",
+                    "size": "5.00 GB"
+                },
+                {
+                    "name": "Ready.Or.Not.Build.03122026-OFME.part07.rar",
                     "size": "5.00 GB"
                 }
             ],
@@ -328078,6 +328058,280 @@
                 {
                     "name": "SEVERANCE.Build.12122025-OFME.rar",
                     "size": "2.97 GB"
+                }
+            ],
+            "comment": ""
+        },
+        {
+            "title": "SHRED A BILLION",
+            "page": 1,
+            "url": "https://online-fix.me/games/simulator/18318-shred-a-billion-po-seti.html",
+            "last_update": "2026-12-09T20:52:15+03:00",
+            "release_date": "24.11.2026",
+            "update_info": "",
+            "update_date": null,
+            "formatted_update_date": null,
+            "scraped_at": "2026-12-10 04:18:32",
+            "steam": {
+                "steam_appid": 5472080,
+                "match_score": 100,
+                "match_via": "canon",
+                "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5472080/4584864fda356b4d391b69cc2c0ea73bc286db3d/header.jpg?t=1796396945",
+                "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5472080/4241e6a58cf5461b96f9ed399e661fa16391d0fa/capsule_184x69.jpg?t=1796396945",
+                "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5472080?t=1796396945",
+                "screenshots": [
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5472080/ac0de7cdf6a9aa064000536aba49f7ea014cd44b/ss_ac0de7cdf6a9aa064000536aba49f7ea014cd44b.1920x1080.jpg?t=1796396945",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5472080/66703eecc8a0f6cc927218e0cf6aeb08582c0b15/ss_66703eecc8a0f6cc927218e0cf6aeb08582c0b15.1920x1080.jpg?t=1796396945",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5472080/6ad9bd8ad124ac4b627d82f71ebfc6a7519c53b4/ss_6ad9bd8ad124ac4b627d82f71ebfc6a7519c53b4.1920x1080.jpg?t=1796396945",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5472080/fdd88dbeb9e7c00f90dea08445f82ea8e51a2e7d/ss_fdd88dbeb9e7c00f90dea08445f82ea8e51a2e7d.1920x1080.jpg?t=1796396945",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5472080/60c0e14c39dfb0b3640116656291b696b8dc7af1/ss_60c0e14c39dfb0b3640116656291b696b8dc7af1.1920x1080.jpg?t=1796396945",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5472080/2dfab29f2dd023ac844cebc81add63e41e76483d/ss_2dfab29f2dd023ac844cebc81add63e41e76483d.1920x1080.jpg?t=1796396945"
+                ],
+                "movies": [
+                    {
+                        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257506107/6c88a31d224188aa21f8156617962aa026fe7f1b/movie_600x337.jpg?t=1794670533",
+                        "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/5472080/2007554247/91000633d302cd15221c2abcdf7f060fac9c091a/1794669860/dash_h264.mpd?t=1794670533",
+                        "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/5472080/2007554247/91000633d302cd15221c2abcdf7f060fac9c091a/1794669860/hls_264_master.m3u8?t=1794670533"
+                    }
+                ],
+                "achievements_total": 100,
+                "achievements_highlighted": [
+                    {
+                        "icon": "893dc6bbd856dc23072e41a896058f5501b3daa3.jpg",
+                        "localized_name": "Semanada",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Semanada",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5472080/893dc6bbd856dc23072e41a896058f5501b3daa3.jpg"
+                    },
+                    {
+                        "icon": "6da879d098d7ff5928e53de2ee94e066a7f8bdef.jpg",
+                        "localized_name": "Milionário",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Milionário",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5472080/6da879d098d7ff5928e53de2ee94e066a7f8bdef.jpg"
+                    },
+                    {
+                        "icon": "e47b9ddc318740cf2339d032b21c332c1765a66d.jpg",
+                        "localized_name": "Shred a Billion",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Shred a Billion",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5472080/e47b9ddc318740cf2339d032b21c332c1765a66d.jpg"
+                    },
+                    {
+                        "icon": "e5dd6e17c77ba84dc8d7dc88b79b63401fa2d1a6.jpg",
+                        "localized_name": "Bilionário",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Bilionário",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5472080/e5dd6e17c77ba84dc8d7dc88b79b63401fa2d1a6.jpg"
+                    },
+                    {
+                        "icon": "07c063beb507ef87ded21fd363d22567c9485dc3.jpg",
+                        "localized_name": "Clube dos Mil Biliões",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Clube dos Mil Biliões",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5472080/07c063beb507ef87ded21fd363d22567c9485dc3.jpg"
+                    },
+                    {
+                        "icon": "2b04ab430bdf1a3d0cbda54713cfca4c96719ff5.jpg",
+                        "localized_name": "Fora da Escala",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Fora da Escala",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5472080/2b04ab430bdf1a3d0cbda54713cfca4c96719ff5.jpg"
+                    },
+                    {
+                        "icon": "b67da817d46341709e3a5a9994d71e4795d17227.jpg",
+                        "localized_name": "Pé-de-Meia",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Pé-de-Meia",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5472080/b67da817d46341709e3a5a9994d71e4795d17227.jpg"
+                    },
+                    {
+                        "icon": "3722937c4eee83148eb4374f1ceae674e131c4a0.jpg",
+                        "localized_name": "Mãos Largas",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Mãos Largas",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5472080/3722937c4eee83148eb4374f1ceae674e131c4a0.jpg"
+                    },
+                    {
+                        "icon": "e8cf93e47b940875875b08fa266fb2d161dc7b7a.jpg",
+                        "localized_name": "Viciado em Compras",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Viciado em Compras",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5472080/e8cf93e47b940875875b08fa266fb2d161dc7b7a.jpg"
+                    },
+                    {
+                        "icon": "6fa8436e5382e755e1e89700b53ec7c33499b638.jpg",
+                        "localized_name": "Fluxo de Caixa",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Fluxo de Caixa",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5472080/6fa8436e5382e755e1e89700b53ec7c33499b638.jpg"
+                    }
+                ],
+                "ratings": {
+                    "pegi": null,
+                    "esrb": null
+                },
+                "release_date_steam": "24 nov. 2026",
+                "short_description": "SHRED A BILLION é um jogo incremental na primeira pessoa sobre uma montanha de dinheiro! Apanha notas à mão, recolhe-as com um balde, sobe de nível e atira mil milhões de dólares para a trituradora. Só faltam 999 999 999 notas!",
+                "short_description_native": "SHRED A BILLION é um jogo incremental na primeira pessoa sobre uma montanha de dinheiro! Apanha notas à mão, recolhe-as com um balde, sobe de nível e atira mil milhões de dólares para a trituradora. Só faltam 999 999 999 notas!",
+                "price_brl": "R$ 24,49",
+                "is_free": false,
+                "pc_requirements": {
+                    "minimum": "Mínimos:\n\nRequer um sistema operativo e processador de 64 bits\n\nSistema Operativo: Windows 11 de 64 bits\n\nProcessador: Intel Core i7-4790K / AMD Ryzen 5 1500X\n\nMemória: 8 GB de RAM\n\nPlaca gráfica: NVIDIA GeForce GTX 980 Ti 6GB / AMD Radeon RX 6500 XT\n\nDirectX: Versão 11\n\nEspaço no disco: Requer 1 GB de espaço livre",
+                    "recommended": "Recomendados:\n\nRequer um sistema operativo e processador de 64 bits\n\nSistema Operativo: Windows 11 de 64 bits\n\nProcessador: Intel Core i7-8700 / AMD Ryzen 5 3600\n\nMemória: 16 GB de RAM\n\nPlaca gráfica: NVIDIA GeForce GTX 1080 / AMD Radeon RX 5700 XT\n\nDirectX: Versão 11\n\nEspaço no disco: Requer 1 GB de espaço livre"
+                },
+                "controller_support": "full",
+                "categories": [
+                    {
+                        "id": 2,
+                        "description": "Um jogador"
+                    },
+                    {
+                        "id": 1,
+                        "description": "Multijogador"
+                    },
+                    {
+                        "id": 9,
+                        "description": "Co-op"
+                    },
+                    {
+                        "id": 38,
+                        "description": "Co-op online"
+                    },
+                    {
+                        "id": 22,
+                        "description": "Proezas Steam"
+                    },
+                    {
+                        "id": 28,
+                        "description": "Compatibilidade total com comando"
+                    },
+                    {
+                        "id": 64,
+                        "description": "Tamanho do texto ajustável"
+                    },
+                    {
+                        "id": 67,
+                        "description": "Conforto de câmara"
+                    },
+                    {
+                        "id": 68,
+                        "description": "Controlos de volume independentes"
+                    },
+                    {
+                        "id": 80,
+                        "description": "#category_playable_at_your_own_pace"
+                    },
+                    {
+                        "id": 74,
+                        "description": "Jogável sem necessitar de ações rápidas ou precisas"
+                    },
+                    {
+                        "id": 55,
+                        "description": "Compatibilidade com DUALSHOCK"
+                    },
+                    {
+                        "id": 57,
+                        "description": "Compatibilidade com DualSense"
+                    },
+                    {
+                        "id": 79,
+                        "description": "Guardar progresso a qualquer momento"
+                    },
+                    {
+                        "id": 69,
+                        "description": "Som estéreo"
+                    },
+                    {
+                        "id": 23,
+                        "description": "Steam Cloud"
+                    },
+                    {
+                        "id": 62,
+                        "description": "Partilha de Biblioteca"
+                    }
+                ],
+                "genres": [
+                    {
+                        "id": "4",
+                        "description": "Casual"
+                    },
+                    {
+                        "id": "23",
+                        "description": "Indie"
+                    },
+                    {
+                        "id": "28",
+                        "description": "Simulação"
+                    }
+                ]
+            },
+            "hoster_links": {
+                "FileKeeper": [
+                    {
+                        "file_name": "SHREDABILLION_Fix_Repair_Steam_Generic.rar",
+                        "direct_link": "https://filekeeper.net/z3kdpz14htlo"
+                    },
+                    {
+                        "file_name": "SHRED.A.BILLION.v1.0.26-OFME.rar",
+                        "direct_link": "https://filekeeper.net/el19dfgg6037"
+                    }
+                ],
+                "Pixeldrain": [
+                    {
+                        "file_name": "SHREDABILLION_Fix_Repair_Steam_Generic.rar",
+                        "direct_link": "https://pixeldrain.com/u/ZPwRH35J"
+                    },
+                    {
+                        "file_name": "SHRED.A.BILLION.v1.0.26-OFME.rar",
+                        "direct_link": "https://pixeldrain.com/u/wnEELgwE"
+                    }
+                ],
+                "Gofile": [
+                    {
+                        "file_name": "SHREDABILLION_Fix_Repair_Steam_Generic.rar",
+                        "direct_link": "https://gofile.io/d/3oQBFOYq"
+                    },
+                    {
+                        "file_name": "SHRED.A.BILLION.v1.0.26-OFME.rar",
+                        "direct_link": "https://gofile.io/d/llthuoT4"
+                    }
+                ],
+                "VikingFile": [
+                    {
+                        "file_name": "SHREDABILLION_Fix_Repair_Steam_Generic.rar",
+                        "direct_link": "https://vikingfile.com/f/j9AbLPfOxN"
+                    },
+                    {
+                        "file_name": "SHRED.A.BILLION.v1.0.26-OFME.rar",
+                        "direct_link": "https://vikingfile.com/f/e46V4YONLX"
+                    }
+                ]
+            },
+            "unique_hash": "78c14b8b9d6bad27ac6a629c0779b84f0a75baaa",
+            "fileSize": "245.22 MB",
+            "magnet": "magnet:?xt=urn:btih:78c14b8b9d6bad27ac6a629c0779b84f0a75baaa&dn=SHRED%20A%20BILLION&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337",
+            "torrent_file": "https://raw.githubusercontent.com/kauafpssx/The-Gaming-Rumble/games/torrents/batch_1/SHRED.A.BILLION.v1.0.26-OFME.torrent",
+            "created_at": "2026-12-09 14:54:43",
+            "webdav_updated_at": "Unknown",
+            "files": [
+                {
+                    "name": "Fix Repair/SHREDABILLION_Fix_Repair_Steam_Generic.rar",
+                    "size": "10.93 MB"
+                },
+                {
+                    "name": "SHRED.A.BILLION.v1.0.26-OFME.rar",
+                    "size": "234.29 MB"
                 }
             ],
             "comment": ""

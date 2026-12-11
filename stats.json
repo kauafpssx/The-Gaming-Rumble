@@ -12,26 +12,23 @@
   "pages_scraped_target": 100,
   "pages_present_in_json": 96,
   "last_page_in_json": 98,
-  "new_games_found_this_run": 157,
-  "new_games_added_to_json_this_run": 1,
-  "latest_run_new_game_names": [
-    "SHRED A BILLION"
-  ],
-  "updated_games_this_run": 5,
+  "new_games_found_this_run": 155,
+  "new_games_added_to_json_this_run": 0,
+  "latest_run_new_game_names": [],
+  "updated_games_this_run": 4,
   "latest_run_updated_game_names": [
-    "Minecraft Dungeons II",
+    "We Were Here Tomorrow",
     "Forza Horizon 6",
-    "PAYDAY 3",
     "Ready or Not",
-    "Phasmophobia"
+    "Barotrauma"
   ],
-  "processed_games_this_run": 7,
-  "torrent_files_total": 2073,
+  "processed_games_this_run": 5,
+  "torrent_files_total": 2075,
   "json_entries_with_torrent": 1925,
   "games_with_providers": 951,
-  "last_scrape_at": "2026-12-10 04:21:23",
-  "last_scrape_at_display": "10/12/2026",
+  "last_scrape_at": "2026-12-11 05:52:22",
+  "last_scrape_at_display": "11/12/2026",
   "last_game_update": "2026-12-09T20:52:15+03:00",
-  "generated_at": "2026-12-10 04:21:23",
-  "generated_at_display": "10/12/2026"
+  "generated_at": "2026-12-11 05:52:22",
+  "generated_at_display": "11/12/2026"
 }

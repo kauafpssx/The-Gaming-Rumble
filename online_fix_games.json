@@ -1,5 +1,5 @@
 {
-    "total": 1925,
+    "total": 1926,
     "downloads": [
         {
             "title": "10 Miles to Safety",
@@ -31657,10 +31657,10 @@
             "url": "https://online-fix.me/games/survival/16310-barotrauma-po-seti.html",
             "last_update": "2020-04-06T23:59:05+03:00",
             "release_date": "13.03.2023",
-            "update_info": "Обновлено Вчера, 20:23. Игра обновлена до версии 1.15.38.1.",
-            "update_date": null,
-            "formatted_update_date": null,
-            "scraped_at": "2026-12-11 05:51:15",
+            "update_info": "Обновлено 10 декабря 2026, 20:23. Игра обновлена до версии 1.15.38.1.",
+            "update_date": "2026-12-10T20:23:00+03:00",
+            "formatted_update_date": "2026-12-10 20:23:00",
+            "scraped_at": "2026-12-12 06:05:03",
             "steam": {
                 "steam_appid": 602960,
                 "match_score": 100,
@@ -31886,7 +31886,7 @@
                 "FileKeeper": [
                     {
                         "file_name": "Barotrauma.v1.15.38.1-OFME.rar",
-                        "direct_link": "https://filekeeper.net/397vhabx1wx5"
+                        "direct_link": "https://filekeeper.net/7sdbveuejlgn"
                     }
                 ],
                 "Pixeldrain": [
@@ -31896,7 +31896,7 @@
                     },
                     {
                         "file_name": "Barotrauma.v1.15.38.1-OFME.rar",
-                        "direct_link": "https://pixeldrain.com/u/gZL3NrPR"
+                        "direct_link": "https://pixeldrain.com/u/ehiCRCdr"
                     }
                 ],
                 "Gofile": [
@@ -31906,7 +31906,7 @@
                     },
                     {
                         "file_name": "Barotrauma.v1.15.38.1-OFME.rar",
-                        "direct_link": "https://gofile.io/d/bwX0qoJA"
+                        "direct_link": "https://gofile.io/d/XUg0qynH"
                     }
                 ],
                 "VikingFile": [
@@ -31916,24 +31916,24 @@
                     },
                     {
                         "file_name": "Barotrauma.v1.15.38.1-OFME.rar",
-                        "direct_link": "https://vikingfile.com/f/RNoRilqCRm"
+                        "direct_link": "https://vikingfile.com/f/sFcPgWhJG0"
                     }
                 ]
             },
-            "unique_hash": "c6ff7faa4c42c36a7c0d2f7ee2f24f496c7ee1b9",
-            "fileSize": "1.48 GB",
-            "magnet": "magnet:?xt=urn:btih:c6ff7faa4c42c36a7c0d2f7ee2f24f496c7ee1b9&dn=Barotrauma&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337",
+            "unique_hash": "120d89f364a89d5554e1875366f5c01d046806da",
+            "fileSize": "1.68 GB",
+            "magnet": "magnet:?xt=urn:btih:120d89f364a89d5554e1875366f5c01d046806da&dn=Barotrauma&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337",
             "torrent_file": "https://raw.githubusercontent.com/kauafpssx/The-Gaming-Rumble/games/torrents/batch_92/Barotrauma.v1.15.38.1-OFME.torrent",
-            "created_at": "2026-12-10 14:13:34",
+            "created_at": "2026-12-11 12:06:42",
             "webdav_updated_at": "Unknown",
             "files": [
                 {
-                    "name": "Barotrauma.v1.15.38.1-OFME.rar",
-                    "size": "1.47 GB"
-                },
-                {
                     "name": "Fix Repair/Barotrauma_Fix_Repair_Steam_V3_Generic.rar",
                     "size": "10.01 MB"
+                },
+                {
+                    "name": "Barotrauma.v1.15.38.1-OFME.rar",
+                    "size": "1.67 GB"
                 }
             ],
             "comment": ""
@@ -71413,7 +71413,7 @@
             "update_info": "",
             "update_date": null,
             "formatted_update_date": null,
-            "scraped_at": "2026-12-11 05:52:22",
+            "scraped_at": "2026-12-12 06:05:10",
             "steam": {
                 "steam_appid": 293780,
                 "match_score": 100,
@@ -72483,14 +72483,14 @@
         },
         {
             "title": "Cricket 26 The Official Game of the Ashes",
-            "page": 11,
+            "page": 14,
             "url": "https://online-fix.me/games/officialservers/18021-cricket-26-the-official-game-of-the-ashes-po-seti.html",
             "last_update": "2026-03-03T20:31:29+03:00",
             "release_date": "19.11.2025",
-            "update_info": "Обновлено 23 сентября 2026, 14:56. Игра обновлена до версии 1.0.3506. Обновлён фикс.",
-            "update_date": "2026-09-23T14:56:00+03:00",
-            "formatted_update_date": "2026-09-23 14:56:00",
-            "scraped_at": "2026-09-24 18:03:10",
+            "update_info": "Обновлено Вчера, 18:35. Игра обновлена до версии 1.0.3703. Обновлён фикс.",
+            "update_date": null,
+            "formatted_update_date": null,
+            "scraped_at": "2026-12-12 06:03:29",
             "steam": {
                 "steam_appid": 3468650,
                 "match_score": 100,
@@ -72688,527 +72688,461 @@
                 ]
             },
             "hoster_links": {
-                "FileDitch": [
-                    {
-                        "file_name": "Cricket26TheOfficialGameOfTheAshes_Fix_Repair_Steam.rar",
-                        "direct_link": "https://fileditchfiles.st/balpha21/3c006c4200133aa67efe/Cricket26TheOfficialGameOfTheAshes_Fix_Repair_Steam.rar"
-                    },
-                    {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part01.rar",
-                        "direct_link": "https://fileditchfiles.st/balpha21/981fcf9a1c4a3275b6d7/Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part01.rar"
-                    },
-                    {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part02.rar",
-                        "direct_link": "https://fileditchfiles.st/balpha21/864addd562a24559431c/Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part02.rar"
-                    },
-                    {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part03.rar",
-                        "direct_link": "https://fileditchfiles.st/balpha21/f617263ea4843226c7dd/Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part03.rar"
-                    },
-                    {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part04.rar",
-                        "direct_link": "https://fileditchfiles.st/balpha21/9b7249384901f0bd92c8/Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part04.rar"
-                    },
-                    {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part05.rar",
-                        "direct_link": "https://fileditchfiles.st/balpha21/22d7c4a860f95a902c8e/Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part05.rar"
-                    },
-                    {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part06.rar",
-                        "direct_link": "https://fileditchfiles.st/balpha21/5b76458ea01e1753b31d/Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part06.rar"
-                    },
-                    {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part07.rar",
-                        "direct_link": "https://fileditchfiles.st/balpha21/454da05b08ea079b4fdb/Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part07.rar"
-                    },
-                    {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part08.rar",
-                        "direct_link": "https://fileditchfiles.st/balpha21/58c1790208f2c53024e6/Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part08.rar"
-                    },
-                    {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part09.rar",
-                        "direct_link": "https://fileditchfiles.st/balpha21/5a65c2d445fe002f0b01/Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part09.rar"
-                    },
-                    {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part10.rar",
-                        "direct_link": "https://fileditchfiles.st/balpha21/dd2b3fc8cf4581edeca7/Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part10.rar"
-                    },
-                    {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part11.rar",
-                        "direct_link": "https://fileditchfiles.st/balpha21/c8b4027310ae7685d1d9/Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part11.rar"
-                    },
-                    {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part12.rar",
-                        "direct_link": "https://fileditchfiles.st/balpha21/24f67d4f1874f1ef81c9/Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part12.rar"
-                    },
-                    {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part13.rar",
-                        "direct_link": "https://fileditchfiles.st/balpha21/d6476ccf21c76dca1cda/Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part13.rar"
-                    },
-                    {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part14.rar",
-                        "direct_link": "https://fileditchfiles.st/balpha21/2fd97d2c02dde7a06813/Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part14.rar"
-                    },
-                    {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part15.rar",
-                        "direct_link": "https://fileditchfiles.st/balpha21/ce7d1e64ccda717ad884/Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part15.rar"
-                    },
-                    {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part16.rar",
-                        "direct_link": "https://fileditchfiles.st/balpha21/4911d6045ef884a64eb4/Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part16.rar"
-                    },
-                    {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part17.rar",
-                        "direct_link": "https://fileditchfiles.st/balpha21/6c7b5e7ad207edd742d6/Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part17.rar"
-                    },
-                    {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part18.rar",
-                        "direct_link": "https://fileditchfiles.st/balpha21/090e6baa0db81261d676/Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part18.rar"
-                    },
-                    {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part19.rar",
-                        "direct_link": "https://fileditchfiles.st/balpha21/719f5a823c065e2ff1b8/Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part19.rar"
-                    },
-                    {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part20.rar",
-                        "direct_link": "https://fileditchfiles.st/balpha21/e4636e2e10b6873e552b/Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part20.rar"
-                    }
-                ],
                 "FileKeeper": [
                     {
                         "file_name": "Cricket26TheOfficialGameOfTheAshes_Fix_Repair_Steam.rar",
-                        "direct_link": "https://filekeeper.net/jrflzmo2qorn"
+                        "direct_link": "https://filekeeper.net/ph1phdbytbdr"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part01.rar",
-                        "direct_link": "https://filekeeper.net/35e0l4uoycr9"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part01.rar",
+                        "direct_link": "https://filekeeper.net/ksu7zjrh2j8a"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part02.rar",
-                        "direct_link": "https://filekeeper.net/42v6gp6gauj2"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part02.rar",
+                        "direct_link": "https://filekeeper.net/3zm6uaqnhqph"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part03.rar",
-                        "direct_link": "https://filekeeper.net/zz2h872mjb7h"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part03.rar",
+                        "direct_link": "https://filekeeper.net/mtstnz8ae043"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part04.rar",
-                        "direct_link": "https://filekeeper.net/42pf4u48di2r"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part04.rar",
+                        "direct_link": "https://filekeeper.net/gyyuovs0ru0e"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part05.rar",
-                        "direct_link": "https://filekeeper.net/3zta2zow4yfl"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part05.rar",
+                        "direct_link": "https://filekeeper.net/ks669emx7oda"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part06.rar",
-                        "direct_link": "https://filekeeper.net/9kb0m7mhoedo"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part06.rar",
+                        "direct_link": "https://filekeeper.net/y4jyv1e24ccr"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part07.rar",
-                        "direct_link": "https://filekeeper.net/5ovj4a79adfh"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part07.rar",
+                        "direct_link": "https://filekeeper.net/933iavatz5kb"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part08.rar",
-                        "direct_link": "https://filekeeper.net/icv1etib0a1b"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part08.rar",
+                        "direct_link": "https://filekeeper.net/yp0om9vtbsue"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part09.rar",
-                        "direct_link": "https://filekeeper.net/1r2nnuovg22y"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part09.rar",
+                        "direct_link": "https://filekeeper.net/c8qcmoutprzw"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part10.rar",
-                        "direct_link": "https://filekeeper.net/gie5ddayjktd"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part10.rar",
+                        "direct_link": "https://filekeeper.net/0fsythrooc4j"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part11.rar",
-                        "direct_link": "https://filekeeper.net/o0tqekl085eb"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part11.rar",
+                        "direct_link": "https://filekeeper.net/vxlsvb4eaki4"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part12.rar",
-                        "direct_link": "https://filekeeper.net/vy2p0lpv00fc"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part12.rar",
+                        "direct_link": "https://filekeeper.net/mc01ctpf0h6n"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part13.rar",
-                        "direct_link": "https://filekeeper.net/jsabue7o5d8q"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part13.rar",
+                        "direct_link": "https://filekeeper.net/nlhg0bu11me5"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part14.rar",
-                        "direct_link": "https://filekeeper.net/s4m8fzp0xoiu"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part14.rar",
+                        "direct_link": "https://filekeeper.net/cq65inorkrgt"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part15.rar",
-                        "direct_link": "https://filekeeper.net/by72y9itxxha"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part15.rar",
+                        "direct_link": "https://filekeeper.net/xydbzizf1kk8"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part16.rar",
-                        "direct_link": "https://filekeeper.net/fqzd3bwyj804"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part16.rar",
+                        "direct_link": "https://filekeeper.net/7ayw6e3pzqsy"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part17.rar",
-                        "direct_link": "https://filekeeper.net/zeeb1invmenl"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part17.rar",
+                        "direct_link": "https://filekeeper.net/n6jedphf10t6"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part18.rar",
-                        "direct_link": "https://filekeeper.net/9exkncnzymzc"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part18.rar",
+                        "direct_link": "https://filekeeper.net/ush13tuuebta"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part19.rar",
-                        "direct_link": "https://filekeeper.net/hjkro2mt0ra0"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part19.rar",
+                        "direct_link": "https://filekeeper.net/gqswg1useotq"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part20.rar",
-                        "direct_link": "https://filekeeper.net/au4pkv52kc5z"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part20.rar",
+                        "direct_link": "https://filekeeper.net/1b0ql76vs9fs"
+                    },
+                    {
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part21.rar",
+                        "direct_link": "https://filekeeper.net/f6cu7ocwo5k7"
                     }
                 ],
                 "Pixeldrain": [
                     {
                         "file_name": "Cricket26TheOfficialGameOfTheAshes_Fix_Repair_Steam.rar",
-                        "direct_link": "https://pixeldrain.com/u/6XsNxMGj"
+                        "direct_link": "https://pixeldrain.com/u/KdrqgwyH"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part01.rar",
-                        "direct_link": "https://pixeldrain.com/u/3CeKfZJ8"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part01.rar",
+                        "direct_link": "https://pixeldrain.com/u/FbwikHC3"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part02.rar",
-                        "direct_link": "https://pixeldrain.com/u/ZUv5gdyt"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part02.rar",
+                        "direct_link": "https://pixeldrain.com/u/ncTCJ6ii"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part03.rar",
-                        "direct_link": "https://pixeldrain.com/u/FEiu9rUt"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part03.rar",
+                        "direct_link": "https://pixeldrain.com/u/zjh1jP5Q"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part04.rar",
-                        "direct_link": "https://pixeldrain.com/u/DFCGdWcU"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part04.rar",
+                        "direct_link": "https://pixeldrain.com/u/Yk5Zzddy"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part05.rar",
-                        "direct_link": "https://pixeldrain.com/u/dV5WXDFT"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part05.rar",
+                        "direct_link": "https://pixeldrain.com/u/g7NZq2QQ"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part06.rar",
-                        "direct_link": "https://pixeldrain.com/u/ZD8GCsBK"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part06.rar",
+                        "direct_link": "https://pixeldrain.com/u/4cwWEuzN"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part07.rar",
-                        "direct_link": "https://pixeldrain.com/u/hevSqpiK"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part07.rar",
+                        "direct_link": "https://pixeldrain.com/u/6utaVhGV"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part08.rar",
-                        "direct_link": "https://pixeldrain.com/u/27QGbw7p"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part08.rar",
+                        "direct_link": "https://pixeldrain.com/u/xJi5WHeb"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part09.rar",
-                        "direct_link": "https://pixeldrain.com/u/1rhnMF45"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part09.rar",
+                        "direct_link": "https://pixeldrain.com/u/KG9P6Jom"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part10.rar",
-                        "direct_link": "https://pixeldrain.com/u/PHu9HmaR"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part10.rar",
+                        "direct_link": "https://pixeldrain.com/u/63LJdD89"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part11.rar",
-                        "direct_link": "https://pixeldrain.com/u/jBfhy1iL"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part11.rar",
+                        "direct_link": "https://pixeldrain.com/u/9aQJ266w"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part12.rar",
-                        "direct_link": "https://pixeldrain.com/u/ZV6qFKcB"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part12.rar",
+                        "direct_link": "https://pixeldrain.com/u/cWacwbCN"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part13.rar",
-                        "direct_link": "https://pixeldrain.com/u/ZGkCqfRc"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part13.rar",
+                        "direct_link": "https://pixeldrain.com/u/AGUD1YsG"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part14.rar",
-                        "direct_link": "https://pixeldrain.com/u/16kYCoCr"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part14.rar",
+                        "direct_link": "https://pixeldrain.com/u/34Q5ujTb"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part15.rar",
-                        "direct_link": "https://pixeldrain.com/u/o13y8AwH"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part15.rar",
+                        "direct_link": "https://pixeldrain.com/u/eCCQQB4d"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part16.rar",
-                        "direct_link": "https://pixeldrain.com/u/ectf62kP"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part16.rar",
+                        "direct_link": "https://pixeldrain.com/u/nKY8HQiD"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part17.rar",
-                        "direct_link": "https://pixeldrain.com/u/x7M1ccXU"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part17.rar",
+                        "direct_link": "https://pixeldrain.com/u/8PoZzAnq"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part18.rar",
-                        "direct_link": "https://pixeldrain.com/u/iHQ7u5Zv"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part18.rar",
+                        "direct_link": "https://pixeldrain.com/u/1xHCbV6y"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part19.rar",
-                        "direct_link": "https://pixeldrain.com/u/8GXaWbc3"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part19.rar",
+                        "direct_link": "https://pixeldrain.com/u/5jRQiNvj"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part20.rar",
-                        "direct_link": "https://pixeldrain.com/u/r3Z5164Z"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part20.rar",
+                        "direct_link": "https://pixeldrain.com/u/NdaGNBB2"
+                    },
+                    {
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part21.rar",
+                        "direct_link": "https://pixeldrain.com/u/jQS4fWU4"
                     }
                 ],
                 "Gofile": [
                     {
                         "file_name": "Cricket26TheOfficialGameOfTheAshes_Fix_Repair_Steam.rar",
-                        "direct_link": "https://gofile.io/d/Zzo8DUIe"
+                        "direct_link": "https://gofile.io/d/NfgVBjxy"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part01.rar",
-                        "direct_link": "https://gofile.io/d/cHteOn9x"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part01.rar",
+                        "direct_link": "https://gofile.io/d/5zu0dZTN"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part02.rar",
-                        "direct_link": "https://gofile.io/d/7DNyf6Yi"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part02.rar",
+                        "direct_link": "https://gofile.io/d/PGKZdSDr"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part03.rar",
-                        "direct_link": "https://gofile.io/d/RR0RneqK"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part03.rar",
+                        "direct_link": "https://gofile.io/d/bpIh7sYQ"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part04.rar",
-                        "direct_link": "https://gofile.io/d/zP8v9xmE"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part04.rar",
+                        "direct_link": "https://gofile.io/d/o9etefUr"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part05.rar",
-                        "direct_link": "https://gofile.io/d/1abVavIh"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part05.rar",
+                        "direct_link": "https://gofile.io/d/ciVz3Wvp"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part06.rar",
-                        "direct_link": "https://gofile.io/d/okEJqMAO"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part06.rar",
+                        "direct_link": "https://gofile.io/d/HmPAnckL"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part07.rar",
-                        "direct_link": "https://gofile.io/d/z1ofc3od"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part07.rar",
+                        "direct_link": "https://gofile.io/d/liLn1C9b"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part08.rar",
-                        "direct_link": "https://gofile.io/d/F9a9LVc2"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part08.rar",
+                        "direct_link": "https://gofile.io/d/fteIq2YB"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part09.rar",
-                        "direct_link": "https://gofile.io/d/aVkPQtH9"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part09.rar",
+                        "direct_link": "https://gofile.io/d/SPR0DPUD"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part10.rar",
-                        "direct_link": "https://gofile.io/d/J8lZZR9t"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part10.rar",
+                        "direct_link": "https://gofile.io/d/2vUAVA3O"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part11.rar",
-                        "direct_link": "https://gofile.io/d/91jdGSao"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part11.rar",
+                        "direct_link": "https://gofile.io/d/xK9KrKG1"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part12.rar",
-                        "direct_link": "https://gofile.io/d/LaYsLPxP"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part12.rar",
+                        "direct_link": "https://gofile.io/d/nfl124Ip"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part13.rar",
-                        "direct_link": "https://gofile.io/d/1j4CR57d"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part13.rar",
+                        "direct_link": "https://gofile.io/d/JHvI21vG"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part14.rar",
-                        "direct_link": "https://gofile.io/d/X3xlyb6q"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part14.rar",
+                        "direct_link": "https://gofile.io/d/f8VReVJK"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part15.rar",
-                        "direct_link": "https://gofile.io/d/HOXLIgA2"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part15.rar",
+                        "direct_link": "https://gofile.io/d/LdD90OAN"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part16.rar",
-                        "direct_link": "https://gofile.io/d/ket3LwC9"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part16.rar",
+                        "direct_link": "https://gofile.io/d/yJJcfdpL"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part17.rar",
-                        "direct_link": "https://gofile.io/d/sdEaFBdc"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part17.rar",
+                        "direct_link": "https://gofile.io/d/wDBmUfas"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part18.rar",
-                        "direct_link": "https://gofile.io/d/cwE58Ch9"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part18.rar",
+                        "direct_link": "https://gofile.io/d/4vzSis10"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part19.rar",
-                        "direct_link": "https://gofile.io/d/X6m1xPEc"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part19.rar",
+                        "direct_link": "https://gofile.io/d/0QlmtDdG"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part20.rar",
-                        "direct_link": "https://gofile.io/d/CW9rHhnx"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part20.rar",
+                        "direct_link": "https://gofile.io/d/J9c6en0b"
+                    },
+                    {
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part21.rar",
+                        "direct_link": "https://gofile.io/d/kb1J9Sgy"
                     }
                 ],
                 "VikingFile": [
                     {
                         "file_name": "Cricket26TheOfficialGameOfTheAshes_Fix_Repair_Steam.rar",
-                        "direct_link": "https://vikingfile.com/f/OyNriHOdnA"
+                        "direct_link": "https://vikingfile.com/f/E9xVdvX3an"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part01.rar",
-                        "direct_link": "https://vikingfile.com/f/aduV3uaa6i"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part01.rar",
+                        "direct_link": "https://vikingfile.com/f/140ecGfOGD"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part02.rar",
-                        "direct_link": "https://vikingfile.com/f/fdvVqStIir"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part02.rar",
+                        "direct_link": "https://vikingfile.com/f/LQ8b9zKJRs"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part03.rar",
-                        "direct_link": "https://vikingfile.com/f/bihg5W5bfT"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part03.rar",
+                        "direct_link": "https://vikingfile.com/f/Js1LWsypy6"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part04.rar",
-                        "direct_link": "https://vikingfile.com/f/fiojgYTpVw"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part04.rar",
+                        "direct_link": "https://vikingfile.com/f/Qg83WQOVMz"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part05.rar",
-                        "direct_link": "https://vikingfile.com/f/IyVXhdoT8i"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part05.rar",
+                        "direct_link": "https://vikingfile.com/f/3emTJ7FGJQ"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part06.rar",
-                        "direct_link": "https://vikingfile.com/f/yfYdDHAzfF"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part06.rar",
+                        "direct_link": "https://vikingfile.com/f/IbrtWpV24p"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part07.rar",
-                        "direct_link": "https://vikingfile.com/f/HTGyZy1s6Z"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part07.rar",
+                        "direct_link": "https://vikingfile.com/f/bxNyWykGoc"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part08.rar",
-                        "direct_link": "https://vikingfile.com/f/V66Bedixhu"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part08.rar",
+                        "direct_link": "https://vikingfile.com/f/luWcCPXLU3"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part09.rar",
-                        "direct_link": "https://vikingfile.com/f/kI5YGlE5Dp"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part09.rar",
+                        "direct_link": "https://vikingfile.com/f/dAXYQPJuF9"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part10.rar",
-                        "direct_link": "https://vikingfile.com/f/V8ZjFirXXh"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part10.rar",
+                        "direct_link": "https://vikingfile.com/f/zsUxyBuzKD"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part11.rar",
-                        "direct_link": "https://vikingfile.com/f/mOAz7mn1DY"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part11.rar",
+                        "direct_link": "https://vikingfile.com/f/iIfi8xY1mp"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part12.rar",
-                        "direct_link": "https://vikingfile.com/f/mIKKAnDTuY"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part12.rar",
+                        "direct_link": "https://vikingfile.com/f/Dj83Q2JWlO"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part13.rar",
-                        "direct_link": "https://vikingfile.com/f/t4qlCibDdC"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part13.rar",
+                        "direct_link": "https://vikingfile.com/f/q4TaJU94s0"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part14.rar",
-                        "direct_link": "https://vikingfile.com/f/RUFVdhfEAa"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part14.rar",
+                        "direct_link": "https://vikingfile.com/f/1Rucpdqkrz"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part15.rar",
-                        "direct_link": "https://vikingfile.com/f/jVec2Yhblk"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part15.rar",
+                        "direct_link": "https://vikingfile.com/f/a1wxD322d5"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part16.rar",
-                        "direct_link": "https://vikingfile.com/f/0XHZ9YaOGW"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part16.rar",
+                        "direct_link": "https://vikingfile.com/f/3Hv9q5vBeI"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part17.rar",
-                        "direct_link": "https://vikingfile.com/f/Qnup4hKKPx"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part17.rar",
+                        "direct_link": "https://vikingfile.com/f/FZUdPSCEAR"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part18.rar",
-                        "direct_link": "https://vikingfile.com/f/uk56CdywFg"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part18.rar",
+                        "direct_link": "https://vikingfile.com/f/Rqytw5Rchw"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part19.rar",
-                        "direct_link": "https://vikingfile.com/f/RNRaA19lJv"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part19.rar",
+                        "direct_link": "https://vikingfile.com/f/pBma1mjO7b"
                     },
                     {
-                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part20.rar",
-                        "direct_link": "https://vikingfile.com/f/zu2mP59jCZ"
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part20.rar",
+                        "direct_link": "https://vikingfile.com/f/dXO3ME5IWZ"
+                    },
+                    {
+                        "file_name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part21.rar",
+                        "direct_link": "https://vikingfile.com/f/na4rSyFr5a"
                     }
                 ]
             },
-            "unique_hash": "556d3898b6b238486204866af27bb6b409d5a43e",
-            "fileSize": "99.90 GB",
-            "magnet": "magnet:?xt=urn:btih:556d3898b6b238486204866af27bb6b409d5a43e&dn=Cricket%2026%20The%20Official%20Game%20of%20the%20Ashes&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337",
-            "torrent_file": "https://raw.githubusercontent.com/kauafpssx/The-Gaming-Rumble/games/torrents/batch_11/Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.torrent",
-            "created_at": "2026-09-23 08:32:35",
+            "unique_hash": "b8634591dfd26856d745c57d9214668d225235e6",
+            "fileSize": "101.16 GB",
+            "magnet": "magnet:?xt=urn:btih:b8634591dfd26856d745c57d9214668d225235e6&dn=Cricket%2026%20The%20Official%20Game%20of%20the%20Ashes&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337",
+            "torrent_file": "https://raw.githubusercontent.com/kauafpssx/The-Gaming-Rumble/games/torrents/batch_14/Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.torrent",
+            "created_at": "2026-12-11 12:07:49",
             "webdav_updated_at": "Unknown",
             "files": [
                 {
-                    "name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part03.rar",
+                    "name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part06.rar",
                     "size": "5.00 GB"
                 },
                 {
-                    "name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part04.rar",
+                    "name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part07.rar",
                     "size": "5.00 GB"
                 },
                 {
-                    "name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part05.rar",
+                    "name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part08.rar",
                     "size": "5.00 GB"
                 },
                 {
-                    "name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part06.rar",
+                    "name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part09.rar",
                     "size": "5.00 GB"
                 },
                 {
-                    "name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part12.rar",
+                    "name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part10.rar",
                     "size": "5.00 GB"
                 },
                 {
-                    "name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part13.rar",
+                    "name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part16.rar",
                     "size": "5.00 GB"
                 },
                 {
-                    "name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part14.rar",
+                    "name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part17.rar",
                     "size": "5.00 GB"
                 },
                 {
-                    "name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part18.rar",
+                    "name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part18.rar",
                     "size": "5.00 GB"
                 },
                 {
-                    "name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part19.rar",
+                    "name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part19.rar",
                     "size": "5.00 GB"
                 },
                 {
                     "name": "Fix Repair/Cricket26TheOfficialGameOfTheAshes_Fix_Repair_Steam.rar",
-                    "size": "29.19 MB"
+                    "size": "30.51 MB"
                 },
                 {
-                    "name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part01.rar",
+                    "name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part01.rar",
                     "size": "5.00 GB"
                 },
                 {
-                    "name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part02.rar",
+                    "name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part02.rar",
                     "size": "5.00 GB"
                 },
                 {
-                    "name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part07.rar",
+                    "name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part03.rar",
                     "size": "5.00 GB"
                 },
                 {
-                    "name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part08.rar",
+                    "name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part04.rar",
                     "size": "5.00 GB"
                 },
                 {
-                    "name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part09.rar",
+                    "name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part05.rar",
                     "size": "5.00 GB"
                 },
                 {
-                    "name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part10.rar",
+                    "name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part11.rar",
                     "size": "5.00 GB"
                 },
                 {
-                    "name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part11.rar",
+                    "name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part12.rar",
                     "size": "5.00 GB"
                 },
                 {
-                    "name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part15.rar",
+                    "name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part13.rar",
                     "size": "5.00 GB"
                 },
                 {
-                    "name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part16.rar",
+                    "name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part14.rar",
                     "size": "5.00 GB"
                 },
                 {
-                    "name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part17.rar",
+                    "name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part15.rar",
                     "size": "5.00 GB"
                 },
                 {
-                    "name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3506-OFME.part20.rar",
-                    "size": "4.87 GB"
+                    "name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part20.rar",
+                    "size": "5.00 GB"
+                },
+                {
+                    "name": "Cricket.26.The.Official.Game.of.the.Ashes.v1.0.3703-OFME.part21.rar",
+                    "size": "1.13 GB"
                 }
             ],
             "comment": ""
@@ -187501,6 +187435,274 @@
             "comment": ""
         },
         {
+            "title": "How They Built the Pyramids",
+            "page": 1,
+            "url": "https://online-fix.me/games/simulator/18319-how-they-built-the-pyramids-online.html",
+            "last_update": "2026-12-11T18:36:43+03:00",
+            "release_date": null,
+            "update_info": "",
+            "update_date": null,
+            "formatted_update_date": null,
+            "scraped_at": "2026-12-12 06:03:22",
+            "steam": {
+                "steam_appid": 5458210,
+                "match_score": 100,
+                "match_via": "canon",
+                "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5458210/599d916ffb86b5b08f77205dff6b762d4a9ed836/header.jpg?t=1796980171",
+                "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5458210/f31c9674bd5815072cf534dffb64cad5a1a03456/capsule_184x69.jpg?t=1796980171",
+                "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5458210/08f83ce93d3aedb0838aeb5b4d95a75282627b4a/page_bg_raw.jpg?t=1796980171",
+                "screenshots": [
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5458210/1843efe1288f88415a109fa250d5294bcf5de7c4/ss_1843efe1288f88415a109fa250d5294bcf5de7c4.1920x1080.jpg?t=1796980171",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5458210/1112b6725f85df2fefb7f5e9bed47d25957f1346/ss_1112b6725f85df2fefb7f5e9bed47d25957f1346.1920x1080.jpg?t=1796980171",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5458210/70929358ae26ba652c62d47bf1deaaaf25dbf034/ss_70929358ae26ba652c62d47bf1deaaaf25dbf034.1920x1080.jpg?t=1796980171",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5458210/6e59863996858acfc65c7f2589b16cf15dfe5047/ss_6e59863996858acfc65c7f2589b16cf15dfe5047.1920x1080.jpg?t=1796980171",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5458210/646ce924b55a2663cd0daec0947da225a14aba76/ss_646ce924b55a2663cd0daec0947da225a14aba76.1920x1080.jpg?t=1796980171",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5458210/7a40bdbf0e6e8c9b6e568eacaf76e5f9a0399445/ss_7a40bdbf0e6e8c9b6e568eacaf76e5f9a0399445.1920x1080.jpg?t=1796980171",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5458210/3e04281858cfd0e52686685bc6369f2f4967e11f/ss_3e04281858cfd0e52686685bc6369f2f4967e11f.1920x1080.jpg?t=1796980171",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5458210/6e080eec608c1687b57534ce5827aaaf9f819429/ss_6e080eec608c1687b57534ce5827aaaf9f819429.1920x1080.jpg?t=1796980171"
+                ],
+                "movies": [
+                    {
+                        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257469577/e12ac2a5af085f3134cc72d9b9f3dd56e9dfff97/movie_600x337.jpg?t=1792562013",
+                        "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/5458210/877080143/d500ac68d6751cf98bc49bb9c8697b62b8483d32/1792434274/dash_h264.mpd?t=1792562013",
+                        "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/5458210/877080143/d500ac68d6751cf98bc49bb9c8697b62b8483d32/1792434274/hls_264_master.m3u8?t=1792562013"
+                    }
+                ],
+                "achievements_total": 18,
+                "achievements_highlighted": [
+                    {
+                        "icon": "4764be0919c5fe1f13443740556d09713c6d9f18.jpg",
+                        "localized_name": "Tijolo Número Um",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Tijolo Número Um",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5458210/4764be0919c5fe1f13443740556d09713c6d9f18.jpg"
+                    },
+                    {
+                        "icon": "2abe511bbcf6af9201a2daabd5b0f5583fa04d54.jpg",
+                        "localized_name": "Tocado por Rá",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Tocado por Rá",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5458210/2abe511bbcf6af9201a2daabd5b0f5583fa04d54.jpg"
+                    },
+                    {
+                        "icon": "89b7df71b569193652452733d4838596a69f485c.jpg",
+                        "localized_name": "Alicerces",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Alicerces",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5458210/89b7df71b569193652452733d4838596a69f485c.jpg"
+                    },
+                    {
+                        "icon": "904533542ed63a29e760505096a4d25c9c21811f.jpg",
+                        "localized_name": "Dez Camadas Acima",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Dez Camadas Acima",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5458210/904533542ed63a29e760505096a4d25c9c21811f.jpg"
+                    },
+                    {
+                        "icon": "37a8b4d50286507aa1b5d8d5b15017ea7ee3a5e2.jpg",
+                        "localized_name": "Acima das Palmeiras",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Acima das Palmeiras",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5458210/37a8b4d50286507aa1b5d8d5b15017ea7ee3a5e2.jpg"
+                    },
+                    {
+                        "icon": "6106b3f61c1caa668919050d35cd8db2b31266c0.jpg",
+                        "localized_name": "Escriba",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Escriba",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5458210/6106b3f61c1caa668919050d35cd8db2b31266c0.jpg"
+                    },
+                    {
+                        "icon": "19c70001ed48ca0ae82c4ebc6a7a50e7c3634019.jpg",
+                        "localized_name": "Cinzel Firme",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Cinzel Firme",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5458210/19c70001ed48ca0ae82c4ebc6a7a50e7c3634019.jpg"
+                    },
+                    {
+                        "icon": "e6c649637df927a9e4488f89ee6ef08a38086012.jpg",
+                        "localized_name": "Ajuda Contratada",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Ajuda Contratada",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5458210/e6c649637df927a9e4488f89ee6ef08a38086012.jpg"
+                    },
+                    {
+                        "icon": "4a257160c84ad30f22843d63ceb4997e4249371e.jpg",
+                        "localized_name": "Vale Ouro",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Vale Ouro",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5458210/4a257160c84ad30f22843d63ceb4997e4249371e.jpg"
+                    },
+                    {
+                        "icon": "eb3eba1f9e5fabd47750baaa9925583e6368fa02.jpg",
+                        "localized_name": "Pelo Nilo Abaixo",
+                        "archived": 0,
+                        "hidden": 0,
+                        "name": "Pelo Nilo Abaixo",
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5458210/eb3eba1f9e5fabd47750baaa9925583e6368fa02.jpg"
+                    }
+                ],
+                "ratings": {
+                    "pegi": null,
+                    "esrb": null
+                },
+                "release_date_steam": "13 nov. 2026",
+                "short_description": "Um jogo de construção cooperativo online para 1–8 jogadores. Fabrica tijolos, constrói uma pirâmide gigante e automatiza a produção. Junta os teus amigos, contrata ajudantes e descobre formas cada vez mais absurdas de levar os tijolos até ao topo.",
+                "short_description_native": "Um jogo de construção cooperativo online para 1–8 jogadores. Fabrica tijolos, constrói uma pirâmide gigante e automatiza a produção. Junta os teus amigos, contrata ajudantes e descobre formas cada vez mais absurdas de levar os tijolos até ao topo.",
+                "price_brl": "R$ 21,49",
+                "is_free": false,
+                "pc_requirements": {
+                    "minimum": "Mínimos:\n\nSistema Operativo: Windows 10 64-bit\n\nProcessador: Intel Core i3 3.0 GHz or Ryzen 3xxx\n\nMemória: 4 GB de RAM\n\nPlaca gráfica: Nvidia GeForce GTX 960\n\nRede: Ligação à Internet de banda larga\n\nEspaço no disco: Requer 2 GB de espaço livre",
+                    "recommended": null
+                },
+                "controller_support": null,
+                "categories": [
+                    {
+                        "id": 2,
+                        "description": "Um jogador"
+                    },
+                    {
+                        "id": 1,
+                        "description": "Multijogador"
+                    },
+                    {
+                        "id": 9,
+                        "description": "Co-op"
+                    },
+                    {
+                        "id": 38,
+                        "description": "Co-op online"
+                    },
+                    {
+                        "id": 22,
+                        "description": "Proezas Steam"
+                    },
+                    {
+                        "id": 64,
+                        "description": "Tamanho do texto ajustável"
+                    },
+                    {
+                        "id": 67,
+                        "description": "Conforto de câmara"
+                    },
+                    {
+                        "id": 68,
+                        "description": "Controlos de volume independentes"
+                    },
+                    {
+                        "id": 80,
+                        "description": "#category_playable_at_your_own_pace"
+                    },
+                    {
+                        "id": 74,
+                        "description": "Jogável sem necessitar de ações rápidas ou precisas"
+                    },
+                    {
+                        "id": 79,
+                        "description": "Guardar progresso a qualquer momento"
+                    },
+                    {
+                        "id": 69,
+                        "description": "Som estéreo"
+                    },
+                    {
+                        "id": 70,
+                        "description": "Som surround"
+                    },
+                    {
+                        "id": 23,
+                        "description": "Steam Cloud"
+                    },
+                    {
+                        "id": 62,
+                        "description": "Partilha de Biblioteca"
+                    }
+                ],
+                "genres": [
+                    {
+                        "id": "4",
+                        "description": "Casual"
+                    },
+                    {
+                        "id": "23",
+                        "description": "Indie"
+                    },
+                    {
+                        "id": "28",
+                        "description": "Simulação"
+                    }
+                ]
+            },
+            "hoster_links": {
+                "FileKeeper": [
+                    {
+                        "file_name": "HowTheyBuiltthePyramids_Fix_Repair_Steam_Generic.rar",
+                        "direct_link": "https://filekeeper.net/r1zqx86tu3wv"
+                    },
+                    {
+                        "file_name": "How.They.Built.the.Pyramids.v0.44.0-OFME.rar",
+                        "direct_link": "https://filekeeper.net/yolfcau2ncf9"
+                    }
+                ],
+                "Pixeldrain": [
+                    {
+                        "file_name": "HowTheyBuiltthePyramids_Fix_Repair_Steam_Generic.rar",
+                        "direct_link": "https://pixeldrain.com/u/LwHorRT9"
+                    },
+                    {
+                        "file_name": "How.They.Built.the.Pyramids.v0.44.0-OFME.rar",
+                        "direct_link": "https://pixeldrain.com/u/pTxpgJzT"
+                    }
+                ],
+                "Gofile": [
+                    {
+                        "file_name": "HowTheyBuiltthePyramids_Fix_Repair_Steam_Generic.rar",
+                        "direct_link": "https://gofile.io/d/QXV1WIpB"
+                    },
+                    {
+                        "file_name": "How.They.Built.the.Pyramids.v0.44.0-OFME.rar",
+                        "direct_link": "https://gofile.io/d/Ni4kO1E5"
+                    }
+                ],
+                "VikingFile": [
+                    {
+                        "file_name": "HowTheyBuiltthePyramids_Fix_Repair_Steam_Generic.rar",
+                        "direct_link": "https://vikingfile.com/f/p17rKt1sbo"
+                    },
+                    {
+                        "file_name": "How.They.Built.the.Pyramids.v0.44.0-OFME.rar",
+                        "direct_link": "https://vikingfile.com/f/f3k2NvowuP"
+                    }
+                ]
+            },
+            "unique_hash": "9b329b06eb896d37f0a854c7a8082247b88c18ce",
+            "fileSize": "592.80 MB",
+            "magnet": "magnet:?xt=urn:btih:9b329b06eb896d37f0a854c7a8082247b88c18ce&dn=How%20They%20Built%20the%20Pyramids&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337",
+            "torrent_file": "https://raw.githubusercontent.com/kauafpssx/The-Gaming-Rumble/games/torrents/batch_1/How.They.Built.the.Pyramids.v0.44.0-OFME.torrent",
+            "created_at": "2026-12-11 12:35:10",
+            "webdav_updated_at": "Unknown",
+            "files": [
+                {
+                    "name": "Fix Repair/HowTheyBuiltthePyramids_Fix_Repair_Steam_Generic.rar",
+                    "size": "10.93 MB"
+                },
+                {
+                    "name": "How.They.Built.the.Pyramids.v0.44.0-OFME.rar",
+                    "size": "581.87 MB"
+                }
+            ],
+            "comment": ""
+        },
+        {
             "title": "How To Train Your Cock",
             "page": 1,
             "url": "https://online-fix.me/games/simulator/18236-how-to-train-your-cock-po-seti.html",
@@ -190118,75 +190320,75 @@
         },
         {
             "title": "Hytale",
-            "page": 10,
+            "page": 16,
             "url": "https://online-fix.me/games/adventures/17984-hytale-po-seti.html",
             "last_update": "2026-01-14T04:33:05+03:00",
             "release_date": "13.01.2026",
-            "update_info": "Обновлено 28 мая 2026, 17:02. Игра обновлена до версии 0.5.2. Обновлён фикс.",
-            "update_date": "2026-05-28T17:02:00+03:00",
-            "formatted_update_date": "2026-05-28 17:02:00",
-            "scraped_at": "2026-07-27 11:39:13",
+            "update_info": "Обновлено Сегодня, 00:16. Игра обновлена до версии 0.8.1. Обновлён фикс.",
+            "update_date": null,
+            "formatted_update_date": null,
+            "scraped_at": "2026-12-12 06:03:29",
             "steam": {
                 "not_found": true,
                 "reason": "not_on_steam",
                 "search_url": "https://store.steampowered.com/api/storesearch/?term=hytale&l=portuguese&cc=BR"
             },
             "hoster_links": {
-                "Pixeldrain": [
+                "FileKeeper": [
                     {
-                        "file_name": "Hytale_Fix_Repair.rar",
-                        "direct_link": "https://pixeldrain.com/u/bmbv3wz6"
+                        "file_name": "Hytale_Fix_Repair (1).rar",
+                        "direct_link": "https://filekeeper.net/zvuyjxyq9lkj"
                     },
                     {
-                        "file_name": "Hytale.v0.5.2-OFME.rar",
-                        "direct_link": "https://pixeldrain.com/u/ZypHPqF5"
+                        "file_name": "Hytale.v0.8.1-OFME.rar",
+                        "direct_link": "https://filekeeper.net/6o0nmo18pqu4"
+                    }
+                ],
+                "Pixeldrain": [
+                    {
+                        "file_name": "Hytale_Fix_Repair (1).rar",
+                        "direct_link": "https://pixeldrain.com/u/VT9DPzy9"
+                    },
+                    {
+                        "file_name": "Hytale.v0.8.1-OFME.rar",
+                        "direct_link": "https://pixeldrain.com/u/NV7LNR87"
                     }
                 ],
                 "Gofile": [
                     {
-                        "file_name": "Hytale_Fix_Repair.rar",
-                        "direct_link": "https://gofile.io/d/UlROJC"
+                        "file_name": "Hytale_Fix_Repair (1).rar",
+                        "direct_link": "https://gofile.io/d/WUlbSoNO"
                     },
                     {
-                        "file_name": "Hytale.v0.5.2-OFME.rar",
-                        "direct_link": "https://gofile.io/d/zcYHjk"
+                        "file_name": "Hytale.v0.8.1-OFME.rar",
+                        "direct_link": "https://gofile.io/d/19b7KtTM"
                     }
                 ],
                 "VikingFile": [
                     {
-                        "file_name": "Hytale_Fix_Repair.rar",
-                        "direct_link": "https://vikingfile.com/f/QGNTMuArTm"
+                        "file_name": "Hytale_Fix_Repair (1).rar",
+                        "direct_link": "https://vikingfile.com/f/YszgOUnDSK"
                     },
                     {
-                        "file_name": "Hytale.v0.5.2-OFME.rar",
-                        "direct_link": "https://vikingfile.com/f/eyvPEiEETF"
-                    }
-                ],
-                "Rootz": [
-                    {
-                        "file_name": "Hytale_Fix_Repair.rar",
-                        "direct_link": "https://rootz.so/d/GY58C"
-                    },
-                    {
-                        "file_name": "Hytale.v0.5.2-OFME.rar",
-                        "direct_link": "https://rootz.so/d/2FaY7s"
+                        "file_name": "Hytale.v0.8.1-OFME.rar",
+                        "direct_link": "https://vikingfile.com/f/Hb8JdeX96W"
                     }
                 ]
             },
-            "unique_hash": "d8d9a5ab40a1d18066c15411b5aaac5c613f2ad2",
-            "fileSize": "1.84 GB",
-            "magnet": "magnet:?xt=urn:btih:d8d9a5ab40a1d18066c15411b5aaac5c613f2ad2&dn=Hytale&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337",
-            "torrent_file": "https://raw.githubusercontent.com/kauafpssx/The-Gaming-Rumble/games/torrents/batch_10/Hytale.v0.5.2-OFME.torrent",
-            "created_at": "2026-05-28 11:46:27",
+            "unique_hash": "5563535943896085383201d71e7a0ec87a105634",
+            "fileSize": "2.01 GB",
+            "magnet": "magnet:?xt=urn:btih:5563535943896085383201d71e7a0ec87a105634&dn=Hytale&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337",
+            "torrent_file": "https://raw.githubusercontent.com/kauafpssx/The-Gaming-Rumble/games/torrents/batch_16/Hytale.v0.8.1-OFME.torrent",
+            "created_at": "2026-12-11 18:11:45",
             "webdav_updated_at": "Unknown",
             "files": [
                 {
                     "name": "Fix Repair/Hytale_Fix_Repair.rar",
-                    "size": "122.84 MB"
+                    "size": "121.18 MB"
                 },
                 {
-                    "name": "Hytale.v0.5.2-OFME.rar",
-                    "size": "1.72 GB"
+                    "name": "Hytale.v0.8.1-OFME.rar",
+                    "size": "1.89 GB"
                 }
             ],
             "comment": ""
@@ -277780,36 +277982,36 @@
             "url": "https://online-fix.me/games/sandbox/18314-pc-store-together-po-seti.html",
             "last_update": "2026-12-01T04:21:38+03:00",
             "release_date": "24.11.2026",
-            "update_info": "",
+            "update_info": "Обновлено Вчера, 18:36. Игра обновлена до версии 1.4.5. Добавлен Steam-Fix V2.",
             "update_date": null,
             "formatted_update_date": null,
-            "scraped_at": "2026-12-01 05:17:02",
+            "scraped_at": "2026-12-12 06:03:23",
             "steam": {
                 "steam_appid": 4990940,
                 "match_score": 100,
                 "match_via": "canon",
-                "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/ed4ad9ac6b819d4ea1a94ea3cbfdc919713ab0da/header.jpg?t=1796060965",
-                "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/231e8e02afc6d376338d5ae21426112ab8b05f9e/capsule_184x69.jpg?t=1796060965",
-                "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/4990940?t=1796060965",
+                "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/ed4ad9ac6b819d4ea1a94ea3cbfdc919713ab0da/header.jpg?t=1796861983",
+                "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/231e8e02afc6d376338d5ae21426112ab8b05f9e/capsule_184x69.jpg?t=1796861983",
+                "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/4990940?t=1796861983",
                 "screenshots": [
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/265fd7b72e4629fe122b7499d9dddedfe0907a8e/ss_265fd7b72e4629fe122b7499d9dddedfe0907a8e.1920x1080.jpg?t=1796060965",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/1a844870097a3178d35f5c9c9a0330683066b141/ss_1a844870097a3178d35f5c9c9a0330683066b141.1920x1080.jpg?t=1796060965",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/08a498c39374bcf18a02a8f3116b762529a2146e/ss_08a498c39374bcf18a02a8f3116b762529a2146e.1920x1080.jpg?t=1796060965",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/c4778897a79aeb7db268d63ea5e7c9bfae1d7293/ss_c4778897a79aeb7db268d63ea5e7c9bfae1d7293.1920x1080.jpg?t=1796060965",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/4882554e63011966031530eb4b5720b37d63b8e8/ss_4882554e63011966031530eb4b5720b37d63b8e8.1920x1080.jpg?t=1796060965",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/e2e2b6acb2607cae05807147be4dd1592ce92fed/ss_e2e2b6acb2607cae05807147be4dd1592ce92fed.1920x1080.jpg?t=1796060965",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/79ea10171f6fa3817327cbb3fa276aad56da5330/ss_79ea10171f6fa3817327cbb3fa276aad56da5330.1920x1080.jpg?t=1796060965",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/2663bef34ffee9832f236195a8ac3f74b1dea56f/ss_2663bef34ffee9832f236195a8ac3f74b1dea56f.1920x1080.jpg?t=1796060965",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/71379f735b2f324845ae2ab348e2c258dd44b30d/ss_71379f735b2f324845ae2ab348e2c258dd44b30d.1920x1080.jpg?t=1796060965",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/5d4cc3263530cdea37a7bf5f64ca2752a8e22c69/ss_5d4cc3263530cdea37a7bf5f64ca2752a8e22c69.1920x1080.jpg?t=1796060965",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/d5c48538c45224dbde1a1a535f60f6f80f5e1020/ss_d5c48538c45224dbde1a1a535f60f6f80f5e1020.1920x1080.jpg?t=1796060965",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/a777579dc55d8227d205e3d4a75225cef9cef495/ss_a777579dc55d8227d205e3d4a75225cef9cef495.1920x1080.jpg?t=1796060965",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/febbeff45a6e497816f55627732225d4954b012e/ss_febbeff45a6e497816f55627732225d4954b012e.1920x1080.jpg?t=1796060965",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/e3711023896f0b4c3eaa30e26d7062bcab4d7846/ss_e3711023896f0b4c3eaa30e26d7062bcab4d7846.1920x1080.jpg?t=1796060965",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/6ecbb7ae6488d91afe539bc50249544d559155be/ss_6ecbb7ae6488d91afe539bc50249544d559155be.1920x1080.jpg?t=1796060965",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/1db41694646d6a51fc48c0bf8be1ba2d9e00bf50/ss_1db41694646d6a51fc48c0bf8be1ba2d9e00bf50.1920x1080.jpg?t=1796060965",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/4d6122e8ff3cedfd77abe34823dfa322fcfc63d6/ss_4d6122e8ff3cedfd77abe34823dfa322fcfc63d6.1920x1080.jpg?t=1796060965",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/c7d489bd24fa61da5dece373c0e9b6fcbf2fd74e/ss_c7d489bd24fa61da5dece373c0e9b6fcbf2fd74e.1920x1080.jpg?t=1796060965"
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/265fd7b72e4629fe122b7499d9dddedfe0907a8e/ss_265fd7b72e4629fe122b7499d9dddedfe0907a8e.1920x1080.jpg?t=1796861983",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/1a844870097a3178d35f5c9c9a0330683066b141/ss_1a844870097a3178d35f5c9c9a0330683066b141.1920x1080.jpg?t=1796861983",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/08a498c39374bcf18a02a8f3116b762529a2146e/ss_08a498c39374bcf18a02a8f3116b762529a2146e.1920x1080.jpg?t=1796861983",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/c4778897a79aeb7db268d63ea5e7c9bfae1d7293/ss_c4778897a79aeb7db268d63ea5e7c9bfae1d7293.1920x1080.jpg?t=1796861983",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/4882554e63011966031530eb4b5720b37d63b8e8/ss_4882554e63011966031530eb4b5720b37d63b8e8.1920x1080.jpg?t=1796861983",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/e2e2b6acb2607cae05807147be4dd1592ce92fed/ss_e2e2b6acb2607cae05807147be4dd1592ce92fed.1920x1080.jpg?t=1796861983",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/79ea10171f6fa3817327cbb3fa276aad56da5330/ss_79ea10171f6fa3817327cbb3fa276aad56da5330.1920x1080.jpg?t=1796861983",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/2663bef34ffee9832f236195a8ac3f74b1dea56f/ss_2663bef34ffee9832f236195a8ac3f74b1dea56f.1920x1080.jpg?t=1796861983",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/71379f735b2f324845ae2ab348e2c258dd44b30d/ss_71379f735b2f324845ae2ab348e2c258dd44b30d.1920x1080.jpg?t=1796861983",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/5d4cc3263530cdea37a7bf5f64ca2752a8e22c69/ss_5d4cc3263530cdea37a7bf5f64ca2752a8e22c69.1920x1080.jpg?t=1796861983",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/d5c48538c45224dbde1a1a535f60f6f80f5e1020/ss_d5c48538c45224dbde1a1a535f60f6f80f5e1020.1920x1080.jpg?t=1796861983",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/a777579dc55d8227d205e3d4a75225cef9cef495/ss_a777579dc55d8227d205e3d4a75225cef9cef495.1920x1080.jpg?t=1796861983",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/febbeff45a6e497816f55627732225d4954b012e/ss_febbeff45a6e497816f55627732225d4954b012e.1920x1080.jpg?t=1796861983",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/e3711023896f0b4c3eaa30e26d7062bcab4d7846/ss_e3711023896f0b4c3eaa30e26d7062bcab4d7846.1920x1080.jpg?t=1796861983",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/6ecbb7ae6488d91afe539bc50249544d559155be/ss_6ecbb7ae6488d91afe539bc50249544d559155be.1920x1080.jpg?t=1796861983",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/1db41694646d6a51fc48c0bf8be1ba2d9e00bf50/ss_1db41694646d6a51fc48c0bf8be1ba2d9e00bf50.1920x1080.jpg?t=1796861983",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/4d6122e8ff3cedfd77abe34823dfa322fcfc63d6/ss_4d6122e8ff3cedfd77abe34823dfa322fcfc63d6.1920x1080.jpg?t=1796861983",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/c7d489bd24fa61da5dece373c0e9b6fcbf2fd74e/ss_c7d489bd24fa61da5dece373c0e9b6fcbf2fd74e.1920x1080.jpg?t=1796861983"
                 ],
                 "movies": [
                     {
@@ -277908,7 +278110,7 @@
                 "release_date_steam": "24 nov. 2026",
                 "short_description": "Administre sua própria loja de PCs com amigos! Construa e repare computadores, diagnostique peças defeituosas, armazene prateleiras, defina preços, venda hardware e PCs personalizados, atenda clientes, gerencie pedidos, atualize sua loja, desbloqueie novos componentes e expanda seus negócios juntos.",
                 "short_description_native": "Run your own PC shop with friends! Build and repair computers, diagnose faulty parts, stock shelves, set prices, sell hardware and custom PCs, serve customers, manage orders, upgrade your store, unlock new components and grow your business together.",
-                "price_brl": "R$ 36,96",
+                "price_brl": "R$ 43,49",
                 "is_free": false,
                 "pc_requirements": {
                     "minimum": "Mínimos:\n\nSistema Operativo: Windows 10 (64-bit)\n\nProcessador: Intel Core i5 @ 2.5 GHz or equivalent\n\nMemória: 8 GB de RAM\n\nPlaca gráfica: NVIDIA GeForce GTX 1060 or AMD Radeon RX 6600 XT\n\nDirectX: Versão 11\n\nEspaço no disco: Requer 2 GB de espaço livre",
@@ -277991,59 +278193,59 @@
             "hoster_links": {
                 "FileKeeper": [
                     {
-                        "file_name": "PCStoreTogether_Fix_Repair_Steam_Generic.rar",
-                        "direct_link": "https://filekeeper.net/85azsno80kbf"
+                        "file_name": "PCStoreTogether_Fix_Repair_Steam_V2_Generic.rar",
+                        "direct_link": "https://filekeeper.net/684z7pwsjlmw"
                     },
                     {
-                        "file_name": "PC.Store.Together.v1.2.2-OFME.rar",
-                        "direct_link": "https://filekeeper.net/mcjkyzaua7tl"
+                        "file_name": "PC.Store.Together.v1.4.5-OFME.rar",
+                        "direct_link": "https://filekeeper.net/kkewozoljase"
                     }
                 ],
                 "Pixeldrain": [
                     {
-                        "file_name": "PCStoreTogether_Fix_Repair_Steam_Generic.rar",
-                        "direct_link": "https://pixeldrain.com/u/roQbyaN9"
+                        "file_name": "PCStoreTogether_Fix_Repair_Steam_V2_Generic.rar",
+                        "direct_link": "https://pixeldrain.com/u/uGJ1DGiU"
                     },
                     {
-                        "file_name": "PC.Store.Together.v1.2.2-OFME.rar",
-                        "direct_link": "https://pixeldrain.com/u/p69MkXHX"
+                        "file_name": "PC.Store.Together.v1.4.5-OFME.rar",
+                        "direct_link": "https://pixeldrain.com/u/1hY9PeWU"
                     }
                 ],
                 "Gofile": [
                     {
-                        "file_name": "PCStoreTogether_Fix_Repair_Steam_Generic.rar",
-                        "direct_link": "https://gofile.io/d/naKrKhQ3"
+                        "file_name": "PCStoreTogether_Fix_Repair_Steam_V2_Generic.rar",
+                        "direct_link": "https://gofile.io/d/HrghtTRd"
                     },
                     {
-                        "file_name": "PC.Store.Together.v1.2.2-OFME.rar",
-                        "direct_link": "https://gofile.io/d/Q9X5UDcf"
+                        "file_name": "PC.Store.Together.v1.4.5-OFME.rar",
+                        "direct_link": "https://gofile.io/d/XKp5tGJI"
                     }
                 ],
                 "VikingFile": [
                     {
-                        "file_name": "PCStoreTogether_Fix_Repair_Steam_Generic.rar",
-                        "direct_link": "https://vikingfile.com/f/N2ZJ6ffXr5"
+                        "file_name": "PCStoreTogether_Fix_Repair_Steam_V2_Generic.rar",
+                        "direct_link": "https://vikingfile.com/f/7W291ODvF7"
                     },
                     {
-                        "file_name": "PC.Store.Together.v1.2.2-OFME.rar",
-                        "direct_link": "https://vikingfile.com/f/PnrJoHz8oD"
+                        "file_name": "PC.Store.Together.v1.4.5-OFME.rar",
+                        "direct_link": "https://vikingfile.com/f/PfvpCM0xCG"
                     }
                 ]
             },
-            "unique_hash": "1d6ab461d3f156d427ef004e30c83272464e4788",
-            "fileSize": "1.81 GB",
-            "magnet": "magnet:?xt=urn:btih:1d6ab461d3f156d427ef004e30c83272464e4788&dn=PC%20Store%20Together&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337",
-            "torrent_file": "https://raw.githubusercontent.com/kauafpssx/The-Gaming-Rumble/games/torrents/batch_1/PC.Store.Together.v1.2.2-OFME.torrent",
-            "created_at": "2026-11-30 21:56:13",
+            "unique_hash": "48e692da8b79b1527b809f9f637597247bb090cd",
+            "fileSize": "1.92 GB",
+            "magnet": "magnet:?xt=urn:btih:48e692da8b79b1527b809f9f637597247bb090cd&dn=PC%20Store%20Together&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337",
+            "torrent_file": "https://raw.githubusercontent.com/kauafpssx/The-Gaming-Rumble/games/torrents/batch_1/PC.Store.Together.v1.4.5-OFME.torrent",
+            "created_at": "2026-12-11 12:35:47",
             "webdav_updated_at": "Unknown",
             "files": [
                 {
-                    "name": "Fix Repair/PCStoreTogether_Fix_Repair_Steam_Generic.rar",
+                    "name": "Fix Repair/PCStoreTogether_Fix_Repair_Steam_V2_Generic.rar",
                     "size": "11.51 MB"
                 },
                 {
-                    "name": "PC.Store.Together.v1.2.2-OFME.rar",
-                    "size": "1.80 GB"
+                    "name": "PC.Store.Together.v1.4.5-OFME.rar",
+                    "size": "1.91 GB"
                 }
             ],
             "comment": ""
@@ -444219,10 +444421,10 @@
             "url": "https://online-fix.me/games/adventures/18287-we-were-here-tomorrow-po-seti.html",
             "last_update": "2026-10-21T13:39:33+03:00",
             "release_date": "20.10.2026",
-            "update_info": "Обновлено Вчера, 20:23. Игра обновлена до версии 1.3.0.",
-            "update_date": null,
-            "formatted_update_date": null,
-            "scraped_at": "2026-12-11 05:49:34",
+            "update_info": "Обновлено 10 декабря 2026, 20:23. Игра обновлена до версии 1.3.0.",
+            "update_date": "2026-12-10T20:23:00+03:00",
+            "formatted_update_date": "2026-12-10 20:23:00",
+            "scraped_at": "2026-12-12 06:03:23",
             "steam": {
                 "steam_appid": 2315050,
                 "match_score": 100,

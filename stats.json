@@ -12,28 +12,23 @@
   "pages_scraped_target": 100,
   "pages_present_in_json": 96,
   "last_page_in_json": 98,
-  "new_games_found_this_run": 159,
-  "new_games_added_to_json_this_run": 3,
-  "latest_run_new_game_names": [
-    "Meltdown Crew",
-    "Guns of Eschaton",
-    "SONIC PICO PARK"
-  ],
-  "updated_games_this_run": 5,
+  "new_games_found_this_run": 155,
+  "new_games_added_to_json_this_run": 0,
+  "latest_run_new_game_names": [],
+  "updated_games_this_run": 4,
   "latest_run_updated_game_names": [
     "Hell Let Loose Vietnam",
     "Lies of P",
     "GUILTY GEAR STRIVE",
-    "Escape the Backrooms",
-    "Elden Ring"
+    "Escape the Backrooms"
   ],
-  "processed_games_this_run": 9,
+  "processed_games_this_run": 5,
   "torrent_files_total": 2087,
   "json_entries_with_torrent": 1929,
   "games_with_providers": 955,
-  "last_scrape_at": "2026-12-16 05:22:21",
+  "last_scrape_at": "2026-12-16 20:46:23",
   "last_scrape_at_display": "16/12/2026",
   "last_game_update": "2026-12-16T05:46:51+03:00",
-  "generated_at": "2026-12-16 05:22:21",
+  "generated_at": "2026-12-16 20:46:24",
   "generated_at_display": "16/12/2026"
 }

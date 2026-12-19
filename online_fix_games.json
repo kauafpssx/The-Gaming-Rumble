@@ -1,5 +1,5 @@
 {
-    "total": 1929,
+    "total": 1930,
     "downloads": [
         {
             "title": "10 Miles to Safety",
@@ -71413,7 +71413,7 @@
             "update_info": "",
             "update_date": null,
             "formatted_update_date": null,
-            "scraped_at": "2026-12-16 20:46:23",
+            "scraped_at": "2026-12-19 17:50:37",
             "steam": {
                 "steam_appid": 293780,
                 "match_score": 100,
@@ -93777,6 +93777,179 @@
                 {
                     "name": "Fix Repair/DeepRockGalacticRogueCore_Fix_Repair_Steam_Generic.rar",
                     "size": "23.03 MB"
+                }
+            ],
+            "comment": ""
+        },
+        {
+            "title": "Defilade",
+            "page": 1,
+            "url": "https://online-fix.me/games/simulator/18323-defilade-po-seti.html",
+            "last_update": "2026-12-18T21:46:50+03:00",
+            "release_date": "15.12.2026",
+            "update_info": "",
+            "update_date": null,
+            "formatted_update_date": null,
+            "scraped_at": "2026-12-19 17:48:45",
+            "steam": {
+                "steam_appid": 5246700,
+                "match_score": 100,
+                "match_via": "canon",
+                "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246700/318c61bb0156ded3e25429d95f92d09a50b56f8c/header.jpg?t=1797346593",
+                "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246700/f458f42ddd411d9afcea778648d79fbbeff4a6b2/capsule_184x69.jpg?t=1797346593",
+                "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5246700?t=1797346593",
+                "screenshots": [
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246700/dcdf6374da09a4a4caab50d65a958af6ec5d3d08/ss_dcdf6374da09a4a4caab50d65a958af6ec5d3d08.1920x1080.jpg?t=1797346593",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246700/4b692157c16ef8aa9d166a6968fe899e40264208/ss_4b692157c16ef8aa9d166a6968fe899e40264208.1920x1080.jpg?t=1797346593",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246700/56a83dc93d4e201cada30bcedc1aeecdd4d642b0/ss_56a83dc93d4e201cada30bcedc1aeecdd4d642b0.1920x1080.jpg?t=1797346593",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246700/a2bdbd49cb7181e24b979155892f30eec5eb35d5/ss_a2bdbd49cb7181e24b979155892f30eec5eb35d5.1920x1080.jpg?t=1797346593",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246700/6e7dac5b69113ba1ea7d3104f4a1fb2b091b3c26/ss_6e7dac5b69113ba1ea7d3104f4a1fb2b091b3c26.1920x1080.jpg?t=1797346593",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246700/0f3adc32fb9480fb5d09192af68cd6a880cdb669/ss_0f3adc32fb9480fb5d09192af68cd6a880cdb669.1920x1080.jpg?t=1797346593",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246700/1738bfe8ded2e85e37cceb00807e3bc4f2e35eca/ss_1738bfe8ded2e85e37cceb00807e3bc4f2e35eca.1920x1080.jpg?t=1797346593",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246700/0c71b5943cff656df522438aba2e120d2ce2f3b4/ss_0c71b5943cff656df522438aba2e120d2ce2f3b4.1920x1080.jpg?t=1797346593",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246700/481b5699321b42ec401d9dc60df9ba55d400e6a6/ss_481b5699321b42ec401d9dc60df9ba55d400e6a6.1920x1080.jpg?t=1797346593",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246700/4f23ad596f66e76c01f3f247ec8ef6030e0f1444/ss_4f23ad596f66e76c01f3f247ec8ef6030e0f1444.1920x1080.jpg?t=1797346593"
+                ],
+                "movies": [
+                    {
+                        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257430914/3b54be64c1bc6d341678497a3596c730439a0c11/movie_600x337.jpg?t=1795175587",
+                        "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/5246700/1835851434/febac3880c1e3ff512a5c94425698c4d8a10a1a5/1795173929/dash_h264.mpd?t=1795175587",
+                        "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/5246700/1835851434/febac3880c1e3ff512a5c94425698c4d8a10a1a5/1795173929/hls_264_master.m3u8?t=1795175587"
+                    }
+                ],
+                "achievements_total": null,
+                "achievements_highlighted": [],
+                "ratings": {
+                    "pegi": null,
+                    "esrb": null
+                },
+                "release_date_steam": "15 dez. 2026",
+                "short_description": "Defilade is an ambitious real-time strategy game that brings a never-before-seen smart AI soldier system to the genre. Set in the modern day, it has three factions (West, East and Rebels) fighting it out from advanced trench warfare to urban combat to the desert plains.",
+                "short_description_native": "Defilade is an ambitious real-time strategy game that brings a never-before-seen smart AI soldier system to the genre. Set in the modern day, it has three factions (West, East and Rebels) fighting it out from advanced trench warfare to urban combat to the desert plains.",
+                "price_brl": "R$ 60,83",
+                "is_free": false,
+                "pc_requirements": {
+                    "minimum": "Mínimos:\n\nRequer um sistema operativo e processador de 64 bits\n\nSistema Operativo: Windows 10 (64-bit)\n\nProcessador: \tIntel Core i5-6500 / AMD Ryzen 3 1300X (4 cores)\n\nMemória: \t8 GB de RAM\n\nPlaca gráfica: 4 GB VRAM, Vulkan support: NVIDIA GeForce GTX 1650 / AMD Radeon RX 570\n\nEspaço no disco: Requer 10 GB de espaço livre",
+                    "recommended": "Recomendados:\n\nRequer um sistema operativo e processador de 64 bits\n\nSistema Operativo: Windows 11 (64-bit)\n\nProcessador: Intel Core i7-10700 / AMD Ryzen 7 5800X\n\nMemória: 16 GB de RAM\n\nPlaca gráfica: NVIDIA RTX 3060 / AMD RX 6700 XT, 8 GB\n\nEspaço no disco: Requer 10 GB de espaço livre"
+                },
+                "controller_support": null,
+                "categories": [
+                    {
+                        "id": 2,
+                        "description": "Um jogador"
+                    },
+                    {
+                        "id": 1,
+                        "description": "Multijogador"
+                    },
+                    {
+                        "id": 49,
+                        "description": "PvP"
+                    },
+                    {
+                        "id": 36,
+                        "description": "PvP online"
+                    },
+                    {
+                        "id": 9,
+                        "description": "Co-op"
+                    },
+                    {
+                        "id": 38,
+                        "description": "Co-op online"
+                    },
+                    {
+                        "id": 62,
+                        "description": "Partilha de Biblioteca"
+                    }
+                ],
+                "genres": [
+                    {
+                        "id": "2",
+                        "description": "Estratégia"
+                    },
+                    {
+                        "id": "70",
+                        "description": "Acesso Antecipado"
+                    }
+                ]
+            },
+            "hoster_links": {
+                "FileKeeper": [
+                    {
+                        "file_name": "Defilade_Fix_Repair_Steam_Generic.rar",
+                        "direct_link": "https://filekeeper.net/b6hiwc8vxxe8"
+                    },
+                    {
+                        "file_name": "Defilade.v0.1.249-OFME.part1.rar",
+                        "direct_link": "https://filekeeper.net/k7eyymzs8upo"
+                    },
+                    {
+                        "file_name": "Defilade.v0.1.249-OFME.part2.rar",
+                        "direct_link": "https://filekeeper.net/qmhnrvtp13mm"
+                    }
+                ],
+                "Pixeldrain": [
+                    {
+                        "file_name": "Defilade_Fix_Repair_Steam_Generic.rar",
+                        "direct_link": "https://pixeldrain.com/u/STiEpN9M"
+                    },
+                    {
+                        "file_name": "Defilade.v0.1.249-OFME.part1.rar",
+                        "direct_link": "https://pixeldrain.com/u/zgMW9fba"
+                    },
+                    {
+                        "file_name": "Defilade.v0.1.249-OFME.part2.rar",
+                        "direct_link": "https://pixeldrain.com/u/9ouPUiUi"
+                    }
+                ],
+                "Gofile": [
+                    {
+                        "file_name": "Defilade_Fix_Repair_Steam_Generic.rar",
+                        "direct_link": "https://gofile.io/d/y4LVB27T"
+                    },
+                    {
+                        "file_name": "Defilade.v0.1.249-OFME.part1.rar",
+                        "direct_link": "https://gofile.io/d/p34t5D9M"
+                    },
+                    {
+                        "file_name": "Defilade.v0.1.249-OFME.part2.rar",
+                        "direct_link": "https://gofile.io/d/vj6L8oxj"
+                    }
+                ],
+                "VikingFile": [
+                    {
+                        "file_name": "Defilade_Fix_Repair_Steam_Generic.rar",
+                        "direct_link": "https://vikingfile.com/f/RocbgJfTH3"
+                    },
+                    {
+                        "file_name": "Defilade.v0.1.249-OFME.part1.rar",
+                        "direct_link": "https://vikingfile.com/f/2nL7hr2R9l"
+                    },
+                    {
+                        "file_name": "Defilade.v0.1.249-OFME.part2.rar",
+                        "direct_link": "https://vikingfile.com/f/ylCqksmIeJ"
+                    }
+                ]
+            },
+            "unique_hash": "03fd6e749cf2af2829bb9b497ada1729c2acb9bf",
+            "fileSize": "6.18 GB",
+            "magnet": "magnet:?xt=urn:btih:03fd6e749cf2af2829bb9b497ada1729c2acb9bf&dn=Defilade&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337",
+            "torrent_file": "https://raw.githubusercontent.com/kauafpssx/The-Gaming-Rumble/games/torrents/batch_1/Defilade.v0.1.249-OFME.torrent",
+            "created_at": "2026-12-18 15:44:02",
+            "webdav_updated_at": "Unknown",
+            "files": [
+                {
+                    "name": "Defilade.v0.1.249-OFME.part1.rar",
+                    "size": "5.00 GB"
+                },
+                {
+                    "name": "Defilade.v0.1.249-OFME.part2.rar",
+                    "size": "1.17 GB"
+                },
+                {
+                    "name": "Fix Repair/Defilade_Fix_Repair_Steam_Generic.rar",
+                    "size": "10.93 MB"
                 }
             ],
             "comment": ""
@@ -121676,46 +121849,54 @@
             "url": "https://online-fix.me/games/officialservers/17070-escape-the-backrooms-po-seti.html",
             "last_update": "2022-08-16T17:47:31+03:00",
             "release_date": "23.10.2025",
-            "update_info": "Обновлено Вчера, 05:45. Игра обновлена до версии 1.5.0.4277. Добавлен Steam-Fix V3.",
-            "update_date": null,
-            "formatted_update_date": null,
-            "scraped_at": "2026-12-16 20:44:42",
+            "update_info": "Обновлено 16 декабря 2026, 05:45. Игра обновлена до версии 1.5.0.4277. Добавлен Steam-Fix V3.",
+            "update_date": "2026-12-16T05:45:00+03:00",
+            "formatted_update_date": "2026-12-16 05:45:00",
+            "scraped_at": "2026-12-19 17:49:14",
             "steam": {
                 "steam_appid": 1943950,
                 "match_score": 100,
                 "match_via": "canon",
-                "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/f3dac53a5d3e68a4bb67786872b4693260049b26/header.jpg?t=1796376003",
-                "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/28626087167f428b92a79d4c319e19707fe22dae/capsule_184x69.jpg?t=1796376003",
-                "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/6ca0cd4b8c69568dc378e40c301d57c5f3f8bf21/page_bg_raw.jpg?t=1796376003",
+                "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/573a8df204049db3a8b4a9b06d8dd964a30ad0d6/header_alt_assets_5.jpg?t=1797512811",
+                "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/e9eb5c14648f3986e3d25d128b669b043b7d8856/capsule_184x69_alt_assets_5.jpg?t=1797512811",
+                "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/6ca0cd4b8c69568dc378e40c301d57c5f3f8bf21/page_bg_raw.jpg?t=1797512811",
                 "screenshots": [
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/ss_391a7c8a4ff906726977d9d72f82c0336be46bfd.1920x1080.jpg?t=1796376003",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/7ec4526ee8cf906377d44ff5e0284e2f9191dcaa/ss_7ec4526ee8cf906377d44ff5e0284e2f9191dcaa.1920x1080.jpg?t=1796376003",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/31c55970a7cc9a08c6ff72ba165cc0124e2224f9/ss_31c55970a7cc9a08c6ff72ba165cc0124e2224f9.1920x1080.jpg?t=1796376003",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/de0d406d4946b22d174bb9ce1e64317516d92b5a/ss_de0d406d4946b22d174bb9ce1e64317516d92b5a.1920x1080.jpg?t=1796376003",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/ss_bd0c8faa3e219d4a8489a9e9f8c69dae3f5653d1.1920x1080.jpg?t=1796376003",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/ss_be8a2441bfd9c6853c9e8091ce0c146ec6bea6ae.1920x1080.jpg?t=1796376003",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/f660fbae0d7b6aae223449cf102fa575ca1fd297/ss_f660fbae0d7b6aae223449cf102fa575ca1fd297.1920x1080.jpg?t=1796376003",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/fcad6110fc59ef9179e72ce0e463a537f727885c/ss_fcad6110fc59ef9179e72ce0e463a537f727885c.1920x1080.jpg?t=1796376003",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/ss_a582a7fee375b1ab58807e7c2e465cdf61a06e0b.1920x1080.jpg?t=1796376003",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/ss_5ef562a26e2ec3b0de06b5ecb9a550cbfc0d5252.1920x1080.jpg?t=1796376003",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/ss_380d956ed0ee76073c4e9ac2253d4696686bd516.1920x1080.jpg?t=1796376003",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/ss_112ce5bc48c036512e4c0fa6d30b30080613ebc1.1920x1080.jpg?t=1796376003",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/ss_25d710355b4cb6e49c88eaf7f84148cf16a9a735.1920x1080.jpg?t=1796376003",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/ss_fb9340fc996c63763225a15b694603ec7c913f97.1920x1080.jpg?t=1796376003",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/e9949e27f31fb9fae96d9af5c7cb2d301de11f3e/ss_e9949e27f31fb9fae96d9af5c7cb2d301de11f3e.1920x1080.jpg?t=1796376003",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/d34b582dd87d45b49776d18bb0036965b2252058/ss_d34b582dd87d45b49776d18bb0036965b2252058.1920x1080.jpg?t=1796376003",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/ad1f9fb4451a40e1c74ca49c708036773f180306/ss_ad1f9fb4451a40e1c74ca49c708036773f180306.1920x1080.jpg?t=1796376003",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/9d9c4970737fc9726f5398e31f637abc9d7f0aeb/ss_9d9c4970737fc9726f5398e31f637abc9d7f0aeb.1920x1080.jpg?t=1796376003",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/23aac3deac97b103f1393714db85297d2dda156c/ss_23aac3deac97b103f1393714db85297d2dda156c.1920x1080.jpg?t=1796376003",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/72faac770a62634ae120bcdb91db50d0b50da84f/ss_72faac770a62634ae120bcdb91db50d0b50da84f.1920x1080.jpg?t=1796376003",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/e632afab4493f3c8f272a544ce4b808a2a5529c3/ss_e632afab4493f3c8f272a544ce4b808a2a5529c3.1920x1080.jpg?t=1796376003",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/9a9ee73e4218926ca9c9283aa38a314d25e21b9b/ss_9a9ee73e4218926ca9c9283aa38a314d25e21b9b.1920x1080.jpg?t=1796376003",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/5110fc9e551a47f2131cc33201616821a321af18/ss_5110fc9e551a47f2131cc33201616821a321af18.1920x1080.jpg?t=1796376003",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/b38e592ce66a4010641d3c3f1d016ed71508f93b/ss_b38e592ce66a4010641d3c3f1d016ed71508f93b.1920x1080.jpg?t=1796376003",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/f97365ec7e32794c9c2142973b5dad1b2a405690/ss_f97365ec7e32794c9c2142973b5dad1b2a405690.1920x1080.jpg?t=1796376003",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/b21818edf99e04f854ed10d745bf396a0311f269/ss_b21818edf99e04f854ed10d745bf396a0311f269.1920x1080.jpg?t=1796376003"
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/ss_391a7c8a4ff906726977d9d72f82c0336be46bfd.1920x1080.jpg?t=1797512811",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/7ec4526ee8cf906377d44ff5e0284e2f9191dcaa/ss_7ec4526ee8cf906377d44ff5e0284e2f9191dcaa.1920x1080.jpg?t=1797512811",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/31c55970a7cc9a08c6ff72ba165cc0124e2224f9/ss_31c55970a7cc9a08c6ff72ba165cc0124e2224f9.1920x1080.jpg?t=1797512811",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/de0d406d4946b22d174bb9ce1e64317516d92b5a/ss_de0d406d4946b22d174bb9ce1e64317516d92b5a.1920x1080.jpg?t=1797512811",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/ss_bd0c8faa3e219d4a8489a9e9f8c69dae3f5653d1.1920x1080.jpg?t=1797512811",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/ss_be8a2441bfd9c6853c9e8091ce0c146ec6bea6ae.1920x1080.jpg?t=1797512811",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/f660fbae0d7b6aae223449cf102fa575ca1fd297/ss_f660fbae0d7b6aae223449cf102fa575ca1fd297.1920x1080.jpg?t=1797512811",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/fcad6110fc59ef9179e72ce0e463a537f727885c/ss_fcad6110fc59ef9179e72ce0e463a537f727885c.1920x1080.jpg?t=1797512811",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/ss_a582a7fee375b1ab58807e7c2e465cdf61a06e0b.1920x1080.jpg?t=1797512811",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/ss_5ef562a26e2ec3b0de06b5ecb9a550cbfc0d5252.1920x1080.jpg?t=1797512811",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/ss_380d956ed0ee76073c4e9ac2253d4696686bd516.1920x1080.jpg?t=1797512811",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/ss_112ce5bc48c036512e4c0fa6d30b30080613ebc1.1920x1080.jpg?t=1797512811",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/ss_25d710355b4cb6e49c88eaf7f84148cf16a9a735.1920x1080.jpg?t=1797512811",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/ss_fb9340fc996c63763225a15b694603ec7c913f97.1920x1080.jpg?t=1797512811",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/a60654f665887f2314a2025d75c2ad13a2541248/ss_a60654f665887f2314a2025d75c2ad13a2541248.1920x1080.jpg?t=1797512811",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/8ef404ef776420491f447605b1f47571e3f68098/ss_8ef404ef776420491f447605b1f47571e3f68098.1920x1080.jpg?t=1797512811",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/7ba1b5c099d741ddf4e496e92b1092245aea2edc/ss_7ba1b5c099d741ddf4e496e92b1092245aea2edc.1920x1080.jpg?t=1797512811",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/e9949e27f31fb9fae96d9af5c7cb2d301de11f3e/ss_e9949e27f31fb9fae96d9af5c7cb2d301de11f3e.1920x1080.jpg?t=1797512811",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/d34b582dd87d45b49776d18bb0036965b2252058/ss_d34b582dd87d45b49776d18bb0036965b2252058.1920x1080.jpg?t=1797512811",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/ad1f9fb4451a40e1c74ca49c708036773f180306/ss_ad1f9fb4451a40e1c74ca49c708036773f180306.1920x1080.jpg?t=1797512811",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/9d9c4970737fc9726f5398e31f637abc9d7f0aeb/ss_9d9c4970737fc9726f5398e31f637abc9d7f0aeb.1920x1080.jpg?t=1797512811",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/23aac3deac97b103f1393714db85297d2dda156c/ss_23aac3deac97b103f1393714db85297d2dda156c.1920x1080.jpg?t=1797512811",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/72faac770a62634ae120bcdb91db50d0b50da84f/ss_72faac770a62634ae120bcdb91db50d0b50da84f.1920x1080.jpg?t=1797512811",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/e632afab4493f3c8f272a544ce4b808a2a5529c3/ss_e632afab4493f3c8f272a544ce4b808a2a5529c3.1920x1080.jpg?t=1797512811",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/9a9ee73e4218926ca9c9283aa38a314d25e21b9b/ss_9a9ee73e4218926ca9c9283aa38a314d25e21b9b.1920x1080.jpg?t=1797512811",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/5110fc9e551a47f2131cc33201616821a321af18/ss_5110fc9e551a47f2131cc33201616821a321af18.1920x1080.jpg?t=1797512811",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/b38e592ce66a4010641d3c3f1d016ed71508f93b/ss_b38e592ce66a4010641d3c3f1d016ed71508f93b.1920x1080.jpg?t=1797512811",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/f97365ec7e32794c9c2142973b5dad1b2a405690/ss_f97365ec7e32794c9c2142973b5dad1b2a405690.1920x1080.jpg?t=1797512811",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/b21818edf99e04f854ed10d745bf396a0311f269/ss_b21818edf99e04f854ed10d745bf396a0311f269.1920x1080.jpg?t=1797512811"
                 ],
                 "movies": [
+                    {
+                        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257565439/368d2f219d7361b6fd4623125c1a45813f45b6ec/movie_600x337.jpg?t=1797512719",
+                        "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1943950/64644888/017ae158a92dc1befc1deadce0c254e316c3513e/1797503297/dash_h264.mpd?t=1797512719",
+                        "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1943950/64644888/017ae158a92dc1befc1deadce0c254e316c3513e/1797503297/hls_264_master.m3u8?t=1797512719"
+                    },
                     {
                         "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257344391/0c55d1a32689d9c93ef623f8a3d1742001a85960/movie_600x337.jpg?t=1791478912",
                         "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1943950/741381522/bcfac8d0abfb5f1ed19df6b7387f8ae630ec2d2a/1779912789/dash_h264.mpd?t=1791478912",
@@ -180474,29 +180655,29 @@
             "url": "https://online-fix.me/games/officialservers/18233-hell-let-loose-vietnam-online.html",
             "last_update": "2026-09-07T18:51:29+03:00",
             "release_date": null,
-            "update_info": "Обновлено Вчера, 05:46. Игра обновлена до версии 2.0.2.1211642. Добавлен Epic-Fix V2.",
-            "update_date": null,
-            "formatted_update_date": null,
-            "scraped_at": "2026-12-16 20:43:32",
+            "update_info": "Обновлено 16 декабря 2026, 05:46. Игра обновлена до версии 2.0.2.1211642. Добавлен Epic-Fix V2.",
+            "update_date": "2026-12-16T05:46:00+03:00",
+            "formatted_update_date": "2026-12-16 05:46:00",
+            "scraped_at": "2026-12-19 17:48:47",
             "steam": {
                 "steam_appid": 3079210,
                 "match_score": 100,
                 "match_via": "canon",
-                "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/eb1ac3445b65758453e2ad7fddb1c0853a7a0b84/header_alt_assets_0.jpg?t=1796664401",
-                "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/22df0066f2d5c0d6757c53f7e35d505dee2f41c2/capsule_184x69_alt_assets_0.jpg?t=1796664401",
-                "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/f7241279ca1898e5d60a44254951603427410600/page_bg_raw.jpg?t=1796664401",
+                "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/eb1ac3445b65758453e2ad7fddb1c0853a7a0b84/header_alt_assets_0.jpg?t=1797604621",
+                "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/22df0066f2d5c0d6757c53f7e35d505dee2f41c2/capsule_184x69_alt_assets_0.jpg?t=1797604621",
+                "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/f7241279ca1898e5d60a44254951603427410600/page_bg_raw.jpg?t=1797604621",
                 "screenshots": [
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/090dd86eb5a4b1666806a62a34eea2d958ef949d/ss_090dd86eb5a4b1666806a62a34eea2d958ef949d.1920x1080.jpg?t=1796664401",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/f9f9b8ba13630c7e64391024744a6f3ee44f5062/ss_f9f9b8ba13630c7e64391024744a6f3ee44f5062.1920x1080.jpg?t=1796664401",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/85083f54b86c63785cc58865e66478f9f0c78fab/ss_85083f54b86c63785cc58865e66478f9f0c78fab.1920x1080.jpg?t=1796664401",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/51ae9f115e9e785d268dfd7c82836fd308655194/ss_51ae9f115e9e785d268dfd7c82836fd308655194.1920x1080.jpg?t=1796664401",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/e1d146573b2c021d304470e86546dae48d39e7fb/ss_e1d146573b2c021d304470e86546dae48d39e7fb.1920x1080.jpg?t=1796664401",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/fb21816a2c0ca32baad5ed87638ba524062ca128/ss_fb21816a2c0ca32baad5ed87638ba524062ca128.1920x1080.jpg?t=1796664401",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/4bcb4e8760ec1e0eeb201ba070578c426395ae9c/ss_4bcb4e8760ec1e0eeb201ba070578c426395ae9c.1920x1080.jpg?t=1796664401",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/7062aaf95e4f4d1226bdb0b870400875623654d9/ss_7062aaf95e4f4d1226bdb0b870400875623654d9.1920x1080.jpg?t=1796664401",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/b703734d9ab6347e4e4251bdc935ffc04e46a9bb/ss_b703734d9ab6347e4e4251bdc935ffc04e46a9bb.1920x1080.jpg?t=1796664401",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/b7f18a7fbb021fd5c6a82dc9f30a3799c36a39b8/ss_b7f18a7fbb021fd5c6a82dc9f30a3799c36a39b8.1920x1080.jpg?t=1796664401",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/3ee9943a47378ede4fa486a6a33f98caed9d80af/ss_3ee9943a47378ede4fa486a6a33f98caed9d80af.1920x1080.jpg?t=1796664401"
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/090dd86eb5a4b1666806a62a34eea2d958ef949d/ss_090dd86eb5a4b1666806a62a34eea2d958ef949d.1920x1080.jpg?t=1797604621",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/f9f9b8ba13630c7e64391024744a6f3ee44f5062/ss_f9f9b8ba13630c7e64391024744a6f3ee44f5062.1920x1080.jpg?t=1797604621",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/85083f54b86c63785cc58865e66478f9f0c78fab/ss_85083f54b86c63785cc58865e66478f9f0c78fab.1920x1080.jpg?t=1797604621",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/51ae9f115e9e785d268dfd7c82836fd308655194/ss_51ae9f115e9e785d268dfd7c82836fd308655194.1920x1080.jpg?t=1797604621",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/e1d146573b2c021d304470e86546dae48d39e7fb/ss_e1d146573b2c021d304470e86546dae48d39e7fb.1920x1080.jpg?t=1797604621",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/fb21816a2c0ca32baad5ed87638ba524062ca128/ss_fb21816a2c0ca32baad5ed87638ba524062ca128.1920x1080.jpg?t=1797604621",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/4bcb4e8760ec1e0eeb201ba070578c426395ae9c/ss_4bcb4e8760ec1e0eeb201ba070578c426395ae9c.1920x1080.jpg?t=1797604621",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/7062aaf95e4f4d1226bdb0b870400875623654d9/ss_7062aaf95e4f4d1226bdb0b870400875623654d9.1920x1080.jpg?t=1797604621",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/b703734d9ab6347e4e4251bdc935ffc04e46a9bb/ss_b703734d9ab6347e4e4251bdc935ffc04e46a9bb.1920x1080.jpg?t=1797604621",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/b7f18a7fbb021fd5c6a82dc9f30a3799c36a39b8/ss_b7f18a7fbb021fd5c6a82dc9f30a3799c36a39b8.1920x1080.jpg?t=1797604621",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/3ee9943a47378ede4fa486a6a33f98caed9d80af/ss_3ee9943a47378ede4fa486a6a33f98caed9d80af.1920x1080.jpg?t=1797604621"
                 ],
                 "movies": [
                     {
@@ -441805,39 +441986,44 @@
         },
         {
             "title": "Wartales",
-            "page": 36,
+            "page": 43,
             "url": "https://online-fix.me/games/rpg/17407-wartales-po-seti.html",
             "last_update": "2023-12-09T22:59:11+03:00",
             "release_date": "12.04.2023",
-            "update_info": "Обновлено 10 ноября 2025, 15:02. Игра обновлена до версии 1.0.42273.0. Добавлен GDK-Fix V2.",
-            "update_date": "2025-11-10T15:02:00+03:00",
-            "formatted_update_date": "2025-11-10 15:02:00",
-            "scraped_at": "2026-07-27 11:54:59",
+            "update_info": "Обновлено Вчера, 21:46. Игра обновлена до версии 1.0.48333.0. Добавлен GDK-Fix V3.",
+            "update_date": null,
+            "formatted_update_date": null,
+            "scraped_at": "2026-12-19 17:49:04",
             "steam": {
                 "steam_appid": 1527950,
                 "match_score": 100,
                 "match_via": "canon",
-                "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527950/header.jpg?t=1779375249",
-                "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527950/capsule_184x69.jpg?t=1779375249",
-                "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527950/page_bg_raw.jpg?t=1779375249",
+                "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527950/132ee94bb0582556c0882c9576f4bdddddc158bd/header_alt_assets_11.jpg?t=1796825500",
+                "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527950/651ba0b6deb3c87de010e48c5459661095462cbd/capsule_184x69_alt_assets_11.jpg?t=1796825500",
+                "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527950/page_bg_raw.jpg?t=1796825500",
                 "screenshots": [
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527950/ss_09714a62ca142a8a1eb27fa5a408cfc168d9e786.1920x1080.jpg?t=1779375249",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527950/ss_184553d9a5ca514c9fcb11cd8931d5e2f6635223.1920x1080.jpg?t=1779375249",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527950/ss_e407391b8719bb941b74f6edec9f95f91e9c043b.1920x1080.jpg?t=1779375249",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527950/ss_6654e16f9b86732b1be46f246bef63359219c02a.1920x1080.jpg?t=1779375249",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527950/ss_1bfaa045d41a258ee7072078a55738f78a42cbf9.1920x1080.jpg?t=1779375249",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527950/ss_70c3ff89b9d7552bf92d36e9abbdeca7ba9fd1e5.1920x1080.jpg?t=1779375249",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527950/ss_901ee7fb10d41c69baf9c85e5c53ffa2cd01d83f.1920x1080.jpg?t=1779375249",
-                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527950/ss_ac248f82d77ff03b33e4412ff7d9ffc74f89d803.1920x1080.jpg?t=1779375249"
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527950/ss_09714a62ca142a8a1eb27fa5a408cfc168d9e786.1920x1080.jpg?t=1796825500",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527950/ss_184553d9a5ca514c9fcb11cd8931d5e2f6635223.1920x1080.jpg?t=1796825500",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527950/ss_e407391b8719bb941b74f6edec9f95f91e9c043b.1920x1080.jpg?t=1796825500",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527950/ss_6654e16f9b86732b1be46f246bef63359219c02a.1920x1080.jpg?t=1796825500",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527950/ss_1bfaa045d41a258ee7072078a55738f78a42cbf9.1920x1080.jpg?t=1796825500",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527950/ss_70c3ff89b9d7552bf92d36e9abbdeca7ba9fd1e5.1920x1080.jpg?t=1796825500",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527950/ss_901ee7fb10d41c69baf9c85e5c53ffa2cd01d83f.1920x1080.jpg?t=1796825500",
+                    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527950/ss_ac248f82d77ff03b33e4412ff7d9ffc74f89d803.1920x1080.jpg?t=1796825500"
                 ],
                 "movies": [
+                    {
+                        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257510340/42192ed14b2653825cb386d764d777780fff308c/movie_600x337.jpg?t=1794926826",
+                        "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1527950/502094976/f353662ea18b50bf8728220b4091d4f123cfda0b/1794924925/dash_h264.mpd?t=1794926826",
+                        "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1527950/502094976/f353662ea18b50bf8728220b4091d4f123cfda0b/1794924925/hls_264_master.m3u8?t=1794926826"
+                    },
                     {
                         "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256940103/movie.293x165.jpg?t=1686821004",
                         "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1527950/556057/8fca391a3dce894b1a29a1b11ff9e47b4b81ea2d/1750697971/dash_h264.mpd?t=1686821004",
                         "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1527950/556057/8fca391a3dce894b1a29a1b11ff9e47b4b81ea2d/1750697971/hls_264_master.m3u8?t=1686821004"
                     }
                 ],
-                "achievements_total": 235,
+                "achievements_total": 256,
                 "achievements_highlighted": [
                     {
                         "icon": "b3ba81fa8b8f4839bdb7b09bcb398296586683f7.jpg",
@@ -441925,9 +442111,9 @@
                     "esrb": null
                 },
                 "release_date_steam": "12 abr. 2023",
-                "short_description": "Wartales é um RPG de mundo aberto no qual você lidera um grupo de mercenários em busca de riqueza em um enorme universo medieval. Explore o mundo, recrute companheiros, colete recompensas e desvende os segredos das tumbas dos antigos!",
+                "short_description": "Wartales is an open world RPG in which you lead a group of mercenaries in their search for wealth across a massive medieval universe. Explore the world, recruit companions, collect bounties and unravel the secrets of the tombs of the ancients!",
                 "short_description_native": "Wartales is an open world RPG in which you lead a group of mercenaries in their search for wealth across a massive medieval universe. Explore the world, recruit companions, collect bounties and unravel the secrets of the tombs of the ancients!",
-                "price_brl": "R$ 129,99",
+                "price_brl": "R$ 36,39",
                 "is_free": false,
                 "pc_requirements": {
                     "minimum": "Mínimos:\n\nRequer um sistema operativo e processador de 64 bits\n\nSistema Operativo *: Windows 7 64bit\n\nProcessador: Intel Core i5 2.5 GHz / AMD Ryzen 5\n\nMemória: 8 GB de RAM\n\nPlaca gráfica: NVidia GTX 1050 / AMD RX550\n\nDirectX: Versão 10\n\nEspaço no disco: Requer 30 GB de espaço livre",
@@ -441988,121 +442174,121 @@
                 ]
             },
             "hoster_links": {
+                "FileKeeper": [
+                    {
+                        "file_name": "Wartales_Fix_Repair_GDK_V3_Generic.rar",
+                        "direct_link": "https://filekeeper.net/v7j5uczru33x"
+                    },
+                    {
+                        "file_name": "Wartales.v1.0.48333.0-OFME.part1.rar",
+                        "direct_link": "https://filekeeper.net/078a51ls1o9p"
+                    },
+                    {
+                        "file_name": "Wartales.v1.0.48333.0-OFME.part2.rar",
+                        "direct_link": "https://filekeeper.net/gmr76myz5iag"
+                    },
+                    {
+                        "file_name": "Wartales.v1.0.48333.0-OFME.part3.rar",
+                        "direct_link": "https://filekeeper.net/1oea890gp6m7"
+                    },
+                    {
+                        "file_name": "Wartales.v1.0.48333.0-OFME.part4.rar",
+                        "direct_link": "https://filekeeper.net/ie7iprz6kxil"
+                    }
+                ],
                 "Pixeldrain": [
                     {
-                        "file_name": "Wartales_Fix_Repair_GDK_V2_Generic (1).rar",
-                        "direct_link": "https://pixeldrain.com/u/3oY1oNb5"
+                        "file_name": "Wartales_Fix_Repair_GDK_V3_Generic.rar",
+                        "direct_link": "https://pixeldrain.com/u/CxQJAq6y"
                     },
                     {
-                        "file_name": "Wartales.v1.0.42273 (1).0-OFME.part01.rar",
-                        "direct_link": "https://pixeldrain.com/u/GY13iDuW"
+                        "file_name": "Wartales.v1.0.48333.0-OFME.part1.rar",
+                        "direct_link": "https://pixeldrain.com/u/8e3YVJp2"
                     },
                     {
-                        "file_name": "Wartales.v1.0.42273 (1).0-OFME.part02.rar",
-                        "direct_link": "https://pixeldrain.com/u/RqMdXkor"
+                        "file_name": "Wartales.v1.0.48333.0-OFME.part2.rar",
+                        "direct_link": "https://pixeldrain.com/u/RBKSNUGG"
                     },
                     {
-                        "file_name": "Wartales.v1.0.42273 (1).0-OFME.part03.rar",
-                        "direct_link": "https://pixeldrain.com/u/KqR2ZxPj"
+                        "file_name": "Wartales.v1.0.48333.0-OFME.part3.rar",
+                        "direct_link": "https://pixeldrain.com/u/PLhMQPU7"
                     },
                     {
-                        "file_name": "Wartales.v1.0.42273 (1).0-OFME.part04.rar",
-                        "direct_link": "https://pixeldrain.com/u/Kgx6gfCi"
+                        "file_name": "Wartales.v1.0.48333.0-OFME.part4.rar",
+                        "direct_link": "https://pixeldrain.com/u/1nxd1oQ7"
                     }
                 ],
                 "Gofile": [
                     {
-                        "file_name": "Wartales_Fix_Repair_GDK_V2_Generic (1).rar",
-                        "direct_link": "https://gofile.io/d/tt2ZRL"
+                        "file_name": "Wartales_Fix_Repair_GDK_V3_Generic.rar",
+                        "direct_link": "https://gofile.io/d/nkokxgim"
                     },
                     {
-                        "file_name": "Wartales.v1.0.42273 (1).0-OFME.part01.rar",
-                        "direct_link": "https://gofile.io/d/43dzRj"
+                        "file_name": "Wartales.v1.0.48333.0-OFME.part1.rar",
+                        "direct_link": "https://gofile.io/d/LsBRzKGq"
                     },
                     {
-                        "file_name": "Wartales.v1.0.42273 (1).0-OFME.part02.rar",
-                        "direct_link": "https://gofile.io/d/n1a64v"
+                        "file_name": "Wartales.v1.0.48333.0-OFME.part2.rar",
+                        "direct_link": "https://gofile.io/d/zOoU6jcI"
                     },
                     {
-                        "file_name": "Wartales.v1.0.42273 (1).0-OFME.part03.rar",
-                        "direct_link": "https://gofile.io/d/V9lVS1"
+                        "file_name": "Wartales.v1.0.48333.0-OFME.part3.rar",
+                        "direct_link": "https://gofile.io/d/NjLJdwve"
                     },
                     {
-                        "file_name": "Wartales.v1.0.42273 (1).0-OFME.part04.rar",
-                        "direct_link": "https://gofile.io/d/UL6d28"
+                        "file_name": "Wartales.v1.0.48333.0-OFME.part4.rar",
+                        "direct_link": "https://gofile.io/d/BSwUyx0v"
                     }
                 ],
                 "VikingFile": [
                     {
-                        "file_name": "Wartales_Fix_Repair_GDK_V2_Generic (1).rar",
-                        "direct_link": "https://vikingfile.com/f/iNL3S07oYi"
+                        "file_name": "Wartales_Fix_Repair_GDK_V3_Generic.rar",
+                        "direct_link": "https://vikingfile.com/f/OmlnHZecCp"
                     },
                     {
-                        "file_name": "Wartales.v1.0.42273 (1).0-OFME.part01.rar",
-                        "direct_link": "https://vikingfile.com/f/AVD3GuHR5Z"
+                        "file_name": "Wartales.v1.0.48333.0-OFME.part1.rar",
+                        "direct_link": "https://vikingfile.com/f/ONg2EcmoPd"
                     },
                     {
-                        "file_name": "Wartales.v1.0.42273 (1).0-OFME.part02.rar",
-                        "direct_link": "https://vikingfile.com/f/gi4jzjdB1H"
+                        "file_name": "Wartales.v1.0.48333.0-OFME.part2.rar",
+                        "direct_link": "https://vikingfile.com/f/sCAqWynut9"
                     },
                     {
-                        "file_name": "Wartales.v1.0.42273 (1).0-OFME.part03.rar",
-                        "direct_link": "https://vikingfile.com/f/6lG9vIdMfm"
+                        "file_name": "Wartales.v1.0.48333.0-OFME.part3.rar",
+                        "direct_link": "https://vikingfile.com/f/pPmfwwLZys"
                     },
                     {
-                        "file_name": "Wartales.v1.0.42273 (1).0-OFME.part04.rar",
-                        "direct_link": "https://vikingfile.com/f/Dq81G2Hqbu"
-                    }
-                ],
-                "Rootz": [
-                    {
-                        "file_name": "Wartales_Fix_Repair_GDK_V2_Generic (1).rar",
-                        "direct_link": "https://rootz.so/d/Pqo9Q"
-                    },
-                    {
-                        "file_name": "Wartales.v1.0.42273 (1).0-OFME.part01.rar",
-                        "direct_link": "https://rootz.so/d/nlzQe"
-                    },
-                    {
-                        "file_name": "Wartales.v1.0.42273 (1).0-OFME.part02.rar",
-                        "direct_link": "https://rootz.so/d/vph9k"
-                    },
-                    {
-                        "file_name": "Wartales.v1.0.42273 (1).0-OFME.part03.rar",
-                        "direct_link": "https://rootz.so/d/jk8Z6"
-                    },
-                    {
-                        "file_name": "Wartales.v1.0.42273 (1).0-OFME.part04.rar",
-                        "direct_link": "https://rootz.so/d/XuVsW"
+                        "file_name": "Wartales.v1.0.48333.0-OFME.part4.rar",
+                        "direct_link": "https://vikingfile.com/f/0nWUFhiUkt"
                     }
                 ]
             },
-            "unique_hash": "6853c4b867794a18736af566728a42d199176727",
-            "fileSize": "16.09 GB",
-            "magnet": "magnet:?xt=urn:btih:6853c4b867794a18736af566728a42d199176727&dn=Wartales&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337",
-            "torrent_file": "https://raw.githubusercontent.com/kauafpssx/The-Gaming-Rumble/games/torrents/batch_36/Wartales.v1.0.42273.0-OFME.torrent",
-            "created_at": "2026-05-25 10:18:19",
+            "unique_hash": "602acb5a536c02183679dc293c70e970d19fbc1e",
+            "fileSize": "18.54 GB",
+            "magnet": "magnet:?xt=urn:btih:602acb5a536c02183679dc293c70e970d19fbc1e&dn=Wartales&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337",
+            "torrent_file": "https://raw.githubusercontent.com/kauafpssx/The-Gaming-Rumble/games/torrents/batch_43/Wartales.v1.0.48333.0-OFME.torrent",
+            "created_at": "2026-12-18 15:45:44",
             "webdav_updated_at": "Unknown",
             "files": [
                 {
-                    "name": "Fix Repair/Wartales_Fix_Repair_GDK_V2_Generic.rar",
+                    "name": "Fix Repair/Wartales_Fix_Repair_GDK_V3_Generic.rar",
                     "size": "9.65 MB"
                 },
                 {
-                    "name": "Wartales.v1.0.42273.0-OFME.part01.rar",
+                    "name": "Wartales.v1.0.48333.0-OFME.part1.rar",
                     "size": "5.00 GB"
                 },
                 {
-                    "name": "Wartales.v1.0.42273.0-OFME.part02.rar",
+                    "name": "Wartales.v1.0.48333.0-OFME.part2.rar",
                     "size": "5.00 GB"
                 },
                 {
-                    "name": "Wartales.v1.0.42273.0-OFME.part03.rar",
+                    "name": "Wartales.v1.0.48333.0-OFME.part3.rar",
                     "size": "5.00 GB"
                 },
                 {
-                    "name": "Wartales.v1.0.42273.0-OFME.part04.rar",
-                    "size": "1.09 GB"
+                    "name": "Wartales.v1.0.48333.0-OFME.part4.rar",
+                    "size": "3.53 GB"
                 }
             ],
             "comment": ""
@@ -460919,10 +461105,10 @@
             "url": "https://online-fix.me/games/simulator/18312-just-volleyball-po-seti.html",
             "last_update": "2026-12-01T04:21:35+03:00",
             "release_date": "16.11.2026",
-            "update_info": "Обновлено 3 декабря 2026, 15:33. Игра обновлена до версии 1.0.6.",
-            "update_date": "2026-12-03T15:33:00+03:00",
-            "formatted_update_date": "2026-12-03 15:33:00",
-            "scraped_at": "2026-12-04 21:30:30",
+            "update_info": "Обновлено Вчера, 21:46. Игра обновлена до версии 1.1.7.",
+            "update_date": null,
+            "formatted_update_date": null,
+            "scraped_at": "2026-12-19 17:48:45",
             "steam": {
                 "steam_appid": 5037200,
                 "match_score": 100,
@@ -461038,9 +461224,9 @@
                     "esrb": null
                 },
                 "release_date_steam": "16 nov. 2026",
-                "short_description": "Just Voleibol é um jogo de vôlei online e offline com controles únicos, porém intuitivos, e profunda expressão do jogador. enfrente outros em qualquer coisa, desde 1v1s e 2v2s até partidas completas de 6v6 baseadas em equipes. não tem jeito certo de jogar, é só vôlei!",
+                "short_description": "just volleyball is an online and offline volleyball game with unique yet intuitive controls and deep player expression. take on others in anything from 1v1s &amp; 2v2s to full team-based 6v6 matches. there's no right way to play, it's just volleyball!",
                 "short_description_native": "just volleyball is an online and offline volleyball game with unique yet intuitive controls and deep player expression. take on others in anything from 1v1s &amp; 2v2s to full team-based 6v6 matches. there's no right way to play, it's just volleyball!",
-                "price_brl": "R$ 27,49",
+                "price_brl": "R$ 19,24",
                 "is_free": false,
                 "pc_requirements": {
                     "minimum": "Mínimos:\n\nRequer um sistema operativo e processador de 64 bits\n\nSistema Operativo: Windows 10 64-bit\n\nProcessador: Intel Core i5-7600 or equivalent\n\nMemória: 8 GB de RAM\n\nPlaca gráfica:  Intel HD Graphics 630 or equivalent (OpenGL 3.3)\n\nRede: Ligação à Internet de banda larga\n\nEspaço no disco: Requer 500 MB de espaço livre\n\nNotas adicionais: In the case of issues on certain hardware, try the launch options provided. Total storage use increases with saved replay files.",
@@ -461171,50 +461357,50 @@
             "hoster_links": {
                 "FileKeeper": [
                     {
-                        "file_name": "justvolleyball_Fix_Repair_Steam_Generic (1).rar",
-                        "direct_link": "https://filekeeper.net/l2yh0l7onn4m"
+                        "file_name": "justvolleyball_Fix_Repair_Steam_Generic.rar",
+                        "direct_link": "https://filekeeper.net/xasfo61yvw6o"
                     },
                     {
-                        "file_name": "just.volleyball.v1.0.6-OFME.rar",
-                        "direct_link": "https://filekeeper.net/wswpkm4ornkt"
+                        "file_name": "just.volleyball.v1.1.7-OFME.rar",
+                        "direct_link": "https://filekeeper.net/gycc73n1598j"
                     }
                 ],
                 "Pixeldrain": [
                     {
-                        "file_name": "justvolleyball_Fix_Repair_Steam_Generic (1).rar",
-                        "direct_link": "https://pixeldrain.com/u/qPbTT2H5"
+                        "file_name": "justvolleyball_Fix_Repair_Steam_Generic.rar",
+                        "direct_link": "https://pixeldrain.com/u/g64Y6CrX"
                     },
                     {
-                        "file_name": "just.volleyball.v1.0.6-OFME.rar",
-                        "direct_link": "https://pixeldrain.com/u/E2S6sYFB"
+                        "file_name": "just.volleyball.v1.1.7-OFME.rar",
+                        "direct_link": "https://pixeldrain.com/u/1Wv4QnQ2"
                     }
                 ],
                 "Gofile": [
                     {
-                        "file_name": "justvolleyball_Fix_Repair_Steam_Generic (1).rar",
-                        "direct_link": "https://gofile.io/d/H9uV9taz"
+                        "file_name": "justvolleyball_Fix_Repair_Steam_Generic.rar",
+                        "direct_link": "https://gofile.io/d/cIVultIY"
                     },
                     {
-                        "file_name": "just.volleyball.v1.0.6-OFME.rar",
-                        "direct_link": "https://gofile.io/d/ODWgDR89"
+                        "file_name": "just.volleyball.v1.1.7-OFME.rar",
+                        "direct_link": "https://gofile.io/d/n2B5qM5W"
                     }
                 ],
                 "VikingFile": [
                     {
-                        "file_name": "justvolleyball_Fix_Repair_Steam_Generic (1).rar",
-                        "direct_link": "https://vikingfile.com/f/9vLAyQTRe2"
+                        "file_name": "justvolleyball_Fix_Repair_Steam_Generic.rar",
+                        "direct_link": "https://vikingfile.com/f/jGCKEDssiQ"
                     },
                     {
-                        "file_name": "just.volleyball.v1.0.6-OFME.rar",
-                        "direct_link": "https://vikingfile.com/f/4TO3oq7jE9"
+                        "file_name": "just.volleyball.v1.1.7-OFME.rar",
+                        "direct_link": "https://vikingfile.com/f/LPXOyxymdS"
                     }
                 ]
             },
-            "unique_hash": "85a32318c164553b840919ac53917af5f66c5bb9",
-            "fileSize": "254.08 MB",
-            "magnet": "magnet:?xt=urn:btih:85a32318c164553b840919ac53917af5f66c5bb9&dn=just%20volleyball&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337",
-            "torrent_file": "https://raw.githubusercontent.com/kauafpssx/The-Gaming-Rumble/games/torrents/batch_1/just.volleyball.v1.0.6-OFME.torrent",
-            "created_at": "2026-12-03 09:33:24",
+            "unique_hash": "7643f02f10af31efaca3d05995425bd89c6ad46d",
+            "fileSize": "255.36 MB",
+            "magnet": "magnet:?xt=urn:btih:7643f02f10af31efaca3d05995425bd89c6ad46d&dn=just%20volleyball&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337",
+            "torrent_file": "https://raw.githubusercontent.com/kauafpssx/The-Gaming-Rumble/games/torrents/batch_1/just.volleyball.v1.1.7-OFME.torrent",
+            "created_at": "2026-12-18 15:45:13",
             "webdav_updated_at": "Unknown",
             "files": [
                 {
@@ -461222,8 +461408,8 @@
                     "size": "10.69 MB"
                 },
                 {
-                    "name": "just.volleyball.v1.0.6-OFME.rar",
-                    "size": "243.39 MB"
+                    "name": "just.volleyball.v1.1.7-OFME.rar",
+                    "size": "244.67 MB"
                 }
             ],
             "comment": ""

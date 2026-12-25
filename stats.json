@@ -12,24 +12,22 @@
   "pages_scraped_target": 100,
   "pages_present_in_json": 96,
   "last_page_in_json": 98,
-  "new_games_found_this_run": 155,
-  "new_games_added_to_json_this_run": 1,
-  "latest_run_new_game_names": [
-    "Standard Procedures"
-  ],
+  "new_games_found_this_run": 154,
+  "new_games_added_to_json_this_run": 0,
+  "latest_run_new_game_names": [],
   "updated_games_this_run": 3,
   "latest_run_updated_game_names": [
     "REANIMAL",
-    "Nuclear Option",
-    "Palworld"
+    "Palworld",
+    "Nuclear Option"
   ],
-  "processed_games_this_run": 5,
+  "processed_games_this_run": 4,
   "torrent_files_total": 2094,
   "json_entries_with_torrent": 1931,
   "games_with_providers": 957,
-  "last_scrape_at": "2026-12-24 19:28:40",
-  "last_scrape_at_display": "24/12/2026",
+  "last_scrape_at": "2026-12-25 19:26:00",
+  "last_scrape_at_display": "25/12/2026",
   "last_game_update": "2026-12-24T14:51:34+03:00",
-  "generated_at": "2026-12-24 19:28:41",
-  "generated_at_display": "24/12/2026"
+  "generated_at": "2026-12-25 19:26:01",
+  "generated_at_display": "25/12/2026"
 }
